@@ -44,3 +44,6 @@
 [submodule "miraca-book/usecases/UC1"]
 	path = miraca-book/usecases/UC1
 	url = https://github.com/miracaEU/UC1
+[submodule "miraca-book/background/Uncertainty-Modelling"]
+	path = miraca-book/background/Uncertainty-Modelling
+	url = https://github.com/miracaEU/Uncertainty-Modelling
