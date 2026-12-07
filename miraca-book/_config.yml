@@ -18,6 +18,9 @@ latex:
 sphinx:
   extra_extensions:
     - sphinx_design
+  config:
+    html_extra_path: ["CNAME"]
+
 
 # Add a bibtex file so that we can create citations
 bibtex_bibfiles:
