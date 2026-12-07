@@ -40,6 +40,9 @@ dependencies:
   - gdal
   - proj
   - pyproj
+  - libgdal-arrow-parquet
+  - ipympl
+  - mplcursors
 
   - pip:
       - damagescanner==1.0.0
