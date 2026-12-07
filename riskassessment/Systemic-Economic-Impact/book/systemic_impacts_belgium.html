@@ -540,12 +540,13 @@ Finally, we visualise the regional production losses across different NUTS-2 reg
 <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span><span class="mi">6</span><span class="p">))</span>
 <span class="n">nuts_be</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span> <span class="o">=</span> <span class="s1">&#39;#9A7AA0&#39;</span><span class="p">,</span>  <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;k&#39;</span><span class="p">,</span> <span class="n">alpha</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">)</span>
 <span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Belgium NUTS-2 Regions&quot;</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../../_images/6e6d83a0b267358cac58212f81d5c720f71bc395b8e1168e88d0cff0ecf76273.png" src="../../../_images/6e6d83a0b267358cac58212f81d5c720f71bc395b8e1168e88d0cff0ecf76273.png" />
+<img alt="../../../_images/7583210d0c2cfec84e7cb3cd37ccf34402235a0da87939e672800138833c4a4f.png" src="../../../_images/7583210d0c2cfec84e7cb3cd37ccf34402235a0da87939e672800138833c4a4f.png" />
 </div>
 </div>
 </section>
@@ -584,15 +585,15 @@ Finally, we visualise the regional production losses across different NUTS-2 reg
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 26 s, sys: 11.8 s, total: 37.8 s
-Wall time: 1min 41s
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 18.5 s, sys: 10.5 s, total: 29 s
+Wall time: 1min 16s
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">roads</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">roads</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -671,34 +672,6 @@ Wall time: 1min 41s
       <td>"destination"=&gt;"Hannut;Hingeon","destination:r...</td>
       <td>LINESTRING (5.00917 50.53085, 5.01038 50.53093...</td>
     </tr>
-    <tr>
-      <th>3</th>
-      <td>197574</td>
-      <td>NaN</td>
-      <td>trunk</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>8</td>
-      <td>"junction"=&gt;"roundabout","lanes"=&gt;"3","lit"=&gt;"...</td>
-      <td>LINESTRING (4.52797 50.45663, 4.52794 50.45655...</td>
-    </tr>
-    <tr>
-      <th>4</th>
-      <td>197576</td>
-      <td>Rue du Bois des Loges</td>
-      <td>residential</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>NaN</td>
-      <td>3</td>
-      <td>"lanes"=&gt;"2","lit"=&gt;"yes","maxspeed"=&gt;"30","su...</td>
-      <td>LINESTRING (4.96795 50.33742, 4.96782 50.33746...</td>
-    </tr>
   </tbody>
 </table>
 </div></div></div>
@@ -756,7 +729,7 @@ Wall time: 1min 41s
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Building road graph: 100%|██████████| 2207519/2207519 [01:10&lt;00:00, 31217.87it/s]
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Building road graph: 100%|██████████| 2203003/2203003 [01:08&lt;00:00, 32079.81it/s]
 </pre></div>
 </div>
 </div>
@@ -774,21 +747,22 @@ Wall time: 1min 41s
 <span class="c1"># Extracting edges and creating a GeoDataFrame</span>
 <span class="n">edges</span> <span class="o">=</span> <span class="p">[(</span><span class="n">G</span><span class="p">[</span><span class="n">u</span><span class="p">][</span><span class="n">v</span><span class="p">][</span><span class="s2">&quot;geometry&quot;</span><span class="p">])</span> <span class="k">for</span> <span class="n">u</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">G</span><span class="o">.</span><span class="n">edges</span><span class="p">()]</span>
 <span class="n">edge_gdf</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">GeoDataFrame</span><span class="p">({</span><span class="s2">&quot;geometry&quot;</span><span class="p">:</span> <span class="n">edges</span><span class="p">},</span> <span class="n">crs</span><span class="o">=</span><span class="s2">&quot;EPSG:4326&quot;</span><span class="p">)</span>
-
-<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
-<span class="n">nuts_be</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span> <span class="o">=</span> <span class="s1">&#39;#9A7AA0&#39;</span><span class="p">,</span>  <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;k&#39;</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">alpha</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">)</span>
-<span class="n">edge_gdf</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">alpha</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">edge_gdf</span> <span class="o">=</span> <span class="n">edge_gdf</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">nuts_be</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
+<span class="n">nuts_be</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span> <span class="o">=</span> <span class="s1">&#39;#9A7AA0&#39;</span><span class="p">,</span>  <span class="n">edgecolor</span><span class="o">=</span><span class="s1">&#39;k&#39;</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">alpha</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;NUTS-2 Region&quot;</span><span class="p">)</span>
+<span class="n">edge_gdf</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;gray&quot;</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">alpha</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Road edges&quot;</span><span class="p">)</span>
 <span class="n">ax</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">loc</span><span class="o">=</span><span class="s2">&quot;lower left&quot;</span><span class="p">,</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Nodes: 639628
-Edges: 756518
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Nodes: 638560
+Edges: 755191
 </pre></div>
 </div>
-<img alt="../../../_images/4b8c2cbb6d1cdb69c9bd19f8568a3062b7a872c5097a89b54271f5a76e7f2d88.png" src="../../../_images/4b8c2cbb6d1cdb69c9bd19f8568a3062b7a872c5097a89b54271f5a76e7f2d88.png" />
+<img alt="../../../_images/1b0594fc72aa2ba11948ee3e2c497d65f78e7940b7762bf111dda90f5770e00d.png" src="../../../_images/1b0594fc72aa2ba11948ee3e2c497d65f78e7940b7762bf111dda90f5770e00d.png" />
 </div>
 </div>
 <p>Next, we create a stylised representation of the road network between NUTS-2 regions of Belgium.</p>
