@@ -1,0 +1,852 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Future versions &#8212; MIRACA Technical Workbench</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- So that users can add custom icons -->
+  <script src="../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+
+    <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'background/Uncertainty-Modelling/FUTURE_WORK';</script>
+    <link rel="icon" href="../../_static/favicon.ico"/>
+    <link rel="author" title="About these documents" href="../../about.html" />
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt="MIRACA Technical Workbench - Home"/>
+    <img src="../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="MIRACA Technical Workbench - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../intro.html">
+                    Welcome to the MIRACA Book
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">About</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../about.html">The MIRACA Project</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../mission_adaptation.html">EU Mission on Adaptation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../setup.html">How to Start</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">The MIRACA Approach</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../riskassessment/miraca_approach.html">Description of the Framework</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../riskassessment/example.html">Example: Belgium Road Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../riskassessment/AssetRiskModelling/book/risk_assessment_belgium.html">Climate Risk Assessment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../riskassessment/Systemic-Economic-Impact/book/systemic_impacts_belgium.html">Systemic Economic Impacts</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Use Cases</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../usecases/introduction.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../usecases/UC1/book/TENT_corridors_disruption_analysis.html">Use Case 1 - Flooding and Windstorms in the TEN-T corridor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../usecases/UC2/book/Use_Case_2_Risk.html">Use Case 2 - Wildfires in Catalonia</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../usecases/UC3/book/Use_Case_3.html">Use Case 3 - Flooding in Zuid-Holland</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../usecases/UC4/book/Use%20Case%204%20Notebook.html">Use Case 4 - Flooding &amp; Earthquakes in Greece</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../usecases/UC5/book/Use_Case_5_v1.html">Use Case 5 - Flooding &amp; Landslides in Slovenia</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Technical Background</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Exposure_Miraca/book/intro.html">Exposure Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Vulnerability/book/intro.html">Vulnerability Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../Vulnerability/book/Vulnerability_workbench.html">Explore the Vulnerability Database</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../CBAmodelling/book/miraca_cba.html">Cost-Benefit Analysis</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation Model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../Transport-Flows-Allocation/book/Air_Flow_Assignment.html">Air Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Transport-Flows-Allocation/book/IWW_Flow_Assignment.html">Inland Waterways Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Transport-Flows-Allocation/book/Maritime_Flow_Assignment.html">Maritime Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Transport-Flows-Allocation/book/Rail_Flow_Assignment.html">Railway Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../Transport-Flows-Allocation/book/Road_Flow_Assignment.html">Road Flow Visualisation by Country</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../AdaptationModelling/book/introduction.html">Adaptation Strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../AdaptationModelling/book/01_direct_damages_baseline.html">Direct Damages</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../AdaptationModelling/book/02_indirect_damages_baseline.html">Indirect Losses</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../AdaptationModelling/book/03_batch_process_adaptations.html">Cost of Adaptation Strategies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../AdaptationModelling/book/04_results_summary.html">Avoided Damages and Adaptation Costs</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="book/Notebook%20Uncertainty%20Modelling.html">Uncertainty Modelling</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/miracaEU/miraca-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/miracaEU/miraca-book/issues/new?title=Issue%20on%20page%20%2Fbackground/Uncertainty-Modelling/FUTURE_WORK.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../_sources/background/Uncertainty-Modelling/FUTURE_WORK.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Future versions</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hazard-and-asset-coverage">Hazard and asset coverage</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#windstorm-damage-to-ports">Windstorm damage to ports</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#windstorm-damage-to-roads">Windstorm damage to roads</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#vulnerability-curves">Vulnerability curves</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ports-flood-risk-has-only-one-curve">Ports flood risk has only one curve</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cost-values">Cost values</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#reconstruction-costs-carry-an-undocumented-uplift-applied-unevenly">Reconstruction costs carry an undocumented uplift, applied unevenly</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#protection-standards">Protection standards</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#coastal-try-the-other-coastpros-layers-before-falling-back-to-a-country-mean">Coastal: try the other COASTPROS layers before falling back to a country mean</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#river-and-coastal-treat-no-recorded-standard-differently">River and coastal treat “no recorded standard” differently</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hazard-representation">Hazard representation</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flood-extent-uncertainty-is-not-sampled">Flood extent uncertainty is not sampled</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#no-damage-beyond-the-largest-mapped-return-period">No damage beyond the largest mapped return period</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#open-questions">Open questions</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#combinations-are-exposed-but-never-damaged">85 combinations are exposed but never damaged</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sampling">Sampling</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sobol-sample-size-and-convergence">Sobol sample size and convergence</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="future-versions">
+<h1>Future versions<a class="headerlink" href="#future-versions" title="Link to this heading">#</a></h1>
+<p>Candidate changes for a later version of this study. Each entry says what the
+current version does, why it might change, and what the change would take.</p>
+<p>This is not a plan and nothing here is committed. It exists so that gaps found
+while running the study are written down at the moment they are found, rather
+than surviving as something somebody once said in a meeting.</p>
+<p>Three neighbouring documents, so entries land in the right place:</p>
+<ul class="simple">
+<li><p>a choice that is <strong>settled and expected to stay</strong> belongs in README,
+“Method notes / deliberate choices”;</p></li>
+<li><p><strong>how</strong> to extend the pipeline mechanically belongs in README, “Extending”;</p></li>
+<li><p><strong>what</strong> might be worth extending, and why, belongs here.</p></li>
+</ul>
+<p>An entry that gets decided against moves to the README method notes with the
+reasoning. An entry that gets done is deleted.</p>
+<hr class="docutils" />
+<section id="hazard-and-asset-coverage">
+<h2>Hazard and asset coverage<a class="headerlink" href="#hazard-and-asset-coverage" title="Link to this heading">#</a></h2>
+<section id="windstorm-damage-to-ports">
+<h3>Windstorm damage to ports<a class="headerlink" href="#windstorm-damage-to-ports" title="Link to this heading">#</a></h3>
+<p><strong>Now.</strong> Not modelled. <code class="docutils literal notranslate"><span class="pre">ports</span></code> is deliberately absent from <code class="docutils literal notranslate"><span class="pre">WIND_CURVES_RAW</span></code>
+(<code class="docutils literal notranslate"><span class="pre">src/curves.py</span></code>): the only MIRACA wind curve for the asset is <code class="docutils literal notranslate"><span class="pre">W7.2</span></code>
+(port/harbour), which is identically zero in the table, so
+<code class="docutils literal notranslate"><span class="pre">AssetConfig.supports_windstorm</span></code> is False and windstorm is skipped for ports
+entirely. Every ports x windstorm cell in the heatmaps is blank as a result.</p>
+<p><strong>Why it might change.</strong> That zero comes from a missing curve, not from
+evidence that gust damage to port infrastructure is negligible. Eight of the
+ten asset types do take wind damage, so ports sitting at exactly zero across
+36 countries is an assumption the study currently states nowhere.</p>
+<p><strong>Candidate source.</strong> Jasper Verschuur’s port multi-hazard work, which ships
+fragility curves as spreadsheets:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Port_specific_risk/Input/Fragility_curves/curves_TC.xlsx</span></code> —
+<a class="github reference external" href="https://github.com/jasperverschuur/Port_multi_hazard_risk/blob/main/Port_specific_risk/Input/Fragility_curves/curves_TC.xlsx">jasperverschuur/Port_multi_hazard_risk</a></p></li>
+<li><p>the same directory also holds <code class="docutils literal notranslate"><span class="pre">curves_flooding.xlsx</span></code> and
+<code class="docutils literal notranslate"><span class="pre">curves_earthquake.xlsx</span></code> (see the next entry)</p></li>
+<li><p>dataset: <a class="reference external" href="https://data.mendeley.com/datasets/kdyt24tsh5">https://data.mendeley.com/datasets/kdyt24tsh5</a></p></li>
+<li><p>paper: Verschuur et al., “Multi-hazard risk to global port infrastructure and
+resulting trade and logistics losses”, <em>Communications Earth &amp; Environment</em></p></li>
+</ul>
+<p><strong>What it would take.</strong></p>
+<ol class="arabic simple">
+<li><p><strong>Check the intensity variable first.</strong> Our windstorm hazard is a 3-second
+gust at 10 m in m/s (WISC rasters; MIRACA sheet <code class="docutils literal notranslate"><span class="pre">W_Vuln_V10m_3sec</span></code>, 0-120
+m/s, damage fraction 0-1). The Verschuur curves are <strong>tropical cyclone</strong>
+curves and European windstorms are extratropical. Gust speed may well
+transfer, but if the curves are keyed to sustained wind or a different
+averaging period they have to be converted before use, and the provenance
+has to be stated in the write-up either way.</p></li>
+<li><p><strong>Get the curve into the curve database.</strong> <code class="docutils literal notranslate"><span class="pre">load_wind_curves()</span></code> reads curves
+by ID out of the MIRACA workbook sheet, so naming an external curve in
+<code class="docutils literal notranslate"><span class="pre">WIND_CURVES_RAW</span></code> is not enough on its own - the curve has to be added to
+that sheet (or to a merged local copy) with its own ID first.</p></li>
+<li><p><strong>Map it to the object types ports actually carries</strong>: <code class="docutils literal notranslate"><span class="pre">port</span></code> and <code class="docutils literal notranslate"><span class="pre">harbour</span></code>.</p></li>
+<li><p><strong>Give the group more than one curve</strong> if the source offers alternatives. A
+single-curve group is held fixed and contributes no curve uncertainty, which
+in an uncertainty study is the part that matters.</p></li>
+<li><p>Everything downstream is already generic: <code class="docutils literal notranslate"><span class="pre">supports_windstorm</span></code> flips by
+itself, <code class="docutils literal notranslate"><span class="pre">applicable_hazards</span></code> picks windstorm up, and the blank cells fill in.</p></li>
+</ol>
+<p><strong>Scope note.</strong> This adds a new (asset, hazard) family, so it is 36 countries x
+the windstorm scenarios of new cluster runs, not a figure regeneration.</p>
+</section>
+<section id="windstorm-damage-to-roads">
+<h3>Windstorm damage to roads<a class="headerlink" href="#windstorm-damage-to-roads" title="Link to this heading">#</a></h3>
+<p>Same shape as ports and the same cause - the sole roads wind curve is the
+identically-zero <code class="docutils literal notranslate"><span class="pre">W7.2</span></code>, so roads are excluded from windstorm. No candidate
+source identified. Worth deciding explicitly rather than inheriting: road
+damage from windstorm is plausibly small, and if that is the position, it
+belongs in the README method notes instead of here.</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="vulnerability-curves">
+<h2>Vulnerability curves<a class="headerlink" href="#vulnerability-curves" title="Link to this heading">#</a></h2>
+<section id="ports-flood-risk-has-only-one-curve">
+<h3>Ports flood risk has only one curve<a class="headerlink" href="#ports-flood-risk-has-only-one-curve" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">FLOOD_CURVES_RAW[&quot;ports&quot;]</span></code> maps both <code class="docutils literal notranslate"><span class="pre">port</span></code> and <code class="docutils literal notranslate"><span class="pre">harbour</span></code> to <code class="docutils literal notranslate"><span class="pre">[&quot;F9.1&quot;]</span></code> alone.
+A single-curve group is held fixed, so <code class="docutils literal notranslate"><span class="pre">flood_curve_group</span></code> cannot vary for
+ports and its Sobol decomposition carries one factor fewer than the other
+assets’. Earthquake already has three curves for ports (<code class="docutils literal notranslate"><span class="pre">E9.2</span></code>-<code class="docutils literal notranslate"><span class="pre">E9.4</span></code>), so the
+asymmetry is specific to flood. <code class="docutils literal notranslate"><span class="pre">curves_flooding.xlsx</span></code> in the repository linked
+above is the obvious place to look for alternatives.</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="cost-values">
+<h2>Cost values<a class="headerlink" href="#cost-values" title="Link to this heading">#</a></h2>
+<section id="reconstruction-costs-carry-an-undocumented-uplift-applied-unevenly">
+<h3>Reconstruction costs carry an undocumented uplift, applied unevenly<a class="headerlink" href="#reconstruction-costs-carry-an-undocumented-uplift-applied-unevenly" title="Link to this heading">#</a></h3>
+<p><strong>Now.</strong> <code class="docutils literal notranslate"><span class="pre">MAXDAM_RAW</span></code> in <code class="docutils literal notranslate"><span class="pre">src/curves.py</span></code> holds a <code class="docutils literal notranslate"><span class="pre">[min,</span> <span class="pre">mean,</span> <span class="pre">max]</span></code> cost per
+object type. The table is hard-coded, not loaded from a file the way the curves
+are, and it is byte-identical to <code class="docutils literal notranslate"><span class="pre">INFRASTRUCTURE_DAMAGE_VALUES</span></code> in
+AssetRisk_PanEU’s <code class="docutils literal notranslate"><span class="pre">src/constants.py</span></code> - which carries no citations either. The
+only statement of where any of it comes from is the prose in README, “Data”.
+Nothing about it is machine-checkable.</p>
+<p><strong>What an audit found (October 2026).</strong> Checked against the primary source,
+<code class="docutils literal notranslate"><span class="pre">Table_D3_Costs_V1.1.0.xlsx</span></code> (Nirandjan et al. 2024), whose <code class="docutils literal notranslate"><span class="pre">Cost_Database</span></code>
+sheet gives a Source per value keyed to curve ID, and whose <code class="docutils literal notranslate"><span class="pre">Reference_List</span></code>
+names 22 primary references. The values do trace back - but through an
+uplift of roughly 14% that is recorded nowhere, and that is not applied
+consistently. Table_D3 states its own basis: all values in <strong>2020 euros</strong>, CPI
+converted, USD to EUR at historical rates.</p>
+<p>Where the rule holds, it holds exactly - min and max span the candidate rows,
+the middle value is the row that actually describes the asset:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>ours</p></th>
+<th class="head"><p>Table_D3 row</p></th>
+<th class="head"><p>source</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>airports <code class="docutils literal notranslate"><span class="pre">aerodrome</span></code> 113 / 135 / 165</p></td>
+<td><p>98.97 / 118.72 / 144.48 x1.140</p></td>
+<td><p>Vanneuville 2006; Kok 2005 + Briene 2002; de Bruijn 2015</p></td>
+</tr>
+<tr class="row-odd"><td><p>healthcare <code class="docutils literal notranslate"><span class="pre">hospital</span></code> 591 / 1294 / 2227</p></td>
+<td><p>517.92 / 1134.72 / 1953.39 x1.140</p></td>
+<td><p>Batica 2018; Vanneuville 2006; de Bruijn 2015</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Where it does not:</p>
+<ul class="simple">
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">education</span></code></strong> takes its minimum (267) from Djordjevic (2014)’s 267.30
+<strong>raw</strong>, and its maximum (1294) from Vanneuville (2006)’s 1134.72
+<strong>uplifted</strong>. Two conventions inside one triple.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">rail</span></code></strong> takes its minimum (491) from Vanneuville’s 491.21 raw, no uplift.</p></li>
+<li><p><strong>power <code class="docutils literal notranslate"><span class="pre">tower</span></code></strong> takes its maximum (275,472) from Quanta Technology (2009)’s
+245,717 at a factor of <strong>1.121</strong>, different again.</p></li>
+<li><p><strong>power <code class="docutils literal notranslate"><span class="pre">line</span></code>/<code class="docutils literal notranslate"><span class="pre">cable</span></code>/<code class="docutils literal notranslate"><span class="pre">pole</span></code> and all of <code class="docutils literal notranslate"><span class="pre">telecom</span></code></strong> cannot be reached from
+Table_D3 through their curve IDs at all. The only row those IDs hit is a FEMA
+aggregate quoted in bare “euro” with no unit basis. ICF Consulting (2002) and
+Quanta Technology (2009) are both in the reference list at plausible
+magnitudes, but the link could not be established.</p></li>
+<li><p><strong>roads <code class="docutils literal notranslate"><span class="pre">motorway</span></code></strong> <code class="docutils literal notranslate"><span class="pre">[1106,</span> <span class="pre">2895,</span> <span class="pre">3931]</span></code>: the minimum is Kok/Briene’s Dutch
+motorway reconstruction cost (969.58) uplifted by 1.14, and the mean is
+<strong>2.99x that same row</strong> - not any row in the database. Meanwhile the van
+Ginkel et al. (2021) construction-cost rows that Table_D3 keys to our
+F7.4-F7.7 curves start at 3,470 EUR/m and run to 34,702, so the whole
+modelled range sits below where that source begins.</p></li>
+</ul>
+<p><strong>Why it matters more here than in a deterministic study.</strong> <code class="docutils literal notranslate"><span class="pre">cost_level</span></code> is a
+pure per-segment multiplier sampled over exactly this min-max span, so the span
+is not a detail of the central estimate - it <em>is</em> the cost uncertainty the
+study reports. A span assembled by two different conventions does not just
+shift a number, it misstates how uncertain that number is.</p>
+<p><strong>What it would take.</strong></p>
+<ol class="arabic simple">
+<li><p><strong>Settle the uplift.</strong> Which index, which base year, and whether it applies
+to every value or none. Then apply it once, and record it next to the table.</p></li>
+<li><p><strong>Record provenance per value.</strong> The Table_D3 cost ID and source belong in
+<code class="docutils literal notranslate"><span class="pre">MAXDAM_RAW</span></code> as comments, so the chain stops living only in README prose and
+a later reader can check a number without redoing this audit.</p></li>
+<li><p><strong>Resolve <code class="docutils literal notranslate"><span class="pre">motorway</span></code>.</strong> It is the one value with a factor of three that no
+source accounts for, and it is the highest-value road class.</p></li>
+<li><p><strong>Find or replace the power and telecom point-asset costs</strong>, which are
+currently untraceable.</p></li>
+<li><p><strong>Check for a newer cost table.</strong> Table_D2 is at V3.0.0 locally while
+Table_D3 is still V1.1.0, so a later release may exist.</p></li>
+</ol>
+<p>Until at least (1) and (3) are done, <code class="docutils literal notranslate"><span class="pre">cost_level</span></code> results for high-class roads
+should not be used in a decision context - which is what README, “Data”,
+already says, for narrower reasons than now apply.</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="protection-standards">
+<h2>Protection standards<a class="headerlink" href="#protection-standards" title="Link to this heading">#</a></h2>
+<section id="coastal-try-the-other-coastpros-layers-before-falling-back-to-a-country-mean">
+<h3>Coastal: try the other COASTPROS layers before falling back to a country mean<a class="headerlink" href="#coastal-try-the-other-coastpros-layers-before-falling-back-to-a-country-mean" title="Link to this heading">#</a></h3>
+<p><strong>Now.</strong> <code class="docutils literal notranslate"><span class="pre">src/coastal.py</span></code> assigns a NUTS2 region its <code class="docutils literal notranslate"><span class="pre">MODELLED</span> <span class="pre">RETURN</span> <span class="pre">PERIOD</span></code>,
+falls back to the country mean where that is blank, and to 0 where the country
+has no record at all. Recorded policy standards are patched in for Finland’s
+four coastal NUTS2 regions.</p>
+<p><strong>Why it might change.</strong> COASTPROS-EU carries GEOSPATIAL, POLICY and SUMMARY
+layers besides MODELLED, and where MODELLED is blank one of the others often is
+not. A published value from another layer is better evidence than this study’s
+own national average.</p>
+<p><strong>Status.</strong> Scoped in October 2026 as option (b) and deliberately deferred: the
+rerun that was actually carried out was option (a), the regions that were
+clearly wrong, plus Finland. Deferred on cost, not rejected - and the cost is a
+coastal rerun of the affected regions, not of the whole hazard.</p>
+</section>
+<section id="river-and-coastal-treat-no-recorded-standard-differently">
+<h3>River and coastal treat “no recorded standard” differently<a class="headerlink" href="#river-and-coastal-treat-no-recorded-standard-differently" title="Link to this heading">#</a></h3>
+<p>River flood takes FLOPROS at face value: no record means unprotected. Coastal
+substitutes the country mean. The asymmetry is deliberate (October 2026) - in
+an uncertainty analysis, giving river flood a national-average standard
+mid-study would introduce a new assumption rather than measure an existing one.</p>
+<p>It is still an inconsistency between two hazards in one study, and a future
+version should settle it as a deliberate pair, in whichever direction, rather
+than leave it as the residue of two separate decisions.</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="hazard-representation">
+<h2>Hazard representation<a class="headerlink" href="#hazard-representation" title="Link to this heading">#</a></h2>
+<section id="flood-extent-uncertainty-is-not-sampled">
+<h3>Flood extent uncertainty is not sampled<a class="headerlink" href="#flood-extent-uncertainty-is-not-sampled" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">depth_offset</span></code> perturbs only cells the hazard map already marks as inundated: a
+positive offset deepens water but cannot push the flood outside the map’s
+footprint (a negative one can shrink it). Extent is therefore treated as
+certain, which it is not. Sampling it needs more than one hazard map per return
+period, which is a data question before it is a code question.</p>
+</section>
+<section id="no-damage-beyond-the-largest-mapped-return-period">
+<h3>No damage beyond the largest mapped return period<a class="headerlink" href="#no-damage-beyond-the-largest-mapped-return-period" title="Link to this heading">#</a></h3>
+<p>EAD is a trapezoid over p = 1/RP between the smallest and largest mapped RP,
+with no tail beyond and no damage for more frequent events - following
+AssetRisk_PanEU. README “Extending” already lists an EAD tail assumption as a
+candidate factor; it would make the truncation visible as uncertainty instead
+of silent.</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="open-questions">
+<h2>Open questions<a class="headerlink" href="#open-questions" title="Link to this heading">#</a></h2>
+<section id="combinations-are-exposed-but-never-damaged">
+<h3>85 combinations are exposed but never damaged<a class="headerlink" href="#combinations-are-exposed-but-never-damaged" title="Link to this heading">#</a></h3>
+<p>85 (country, asset, scenario) combinations have <code class="docutils literal notranslate"><span class="pre">exposed_qty_RP100_*</span> <span class="pre">&gt;</span> <span class="pre">0</span></code>,
+often very large, yet <code class="docutils literal notranslate"><span class="pre">max(total_EAD)</span> <span class="pre">==</span> <span class="pre">0</span></code> across every draw, so every Sobol
+index is exactly zero. Split: windstorm 38, coastal 32, river flood 15; by
+asset, airports 33, gas 28, oil 16. The worst cases are FIN, GRC, CZE, ROU and
+HUN airports, each carrying roughly 2e8 m2 inside the windstorm footprint with
+deterministically zero damage.</p>
+<p>The figures handle this already - <code class="docutils literal notranslate"><span class="pre">plot_drivers.exposure_flags</span></code> and the
+<code class="docutils literal notranslate"><span class="pre">no_variance</span></code> guard label them “Exposed, never damaged” (hatched) and
+distinguish them from the 188 combinations with no exposure. So they are
+visible. They are not explained.</p>
+<p><strong>Check this first.</strong> Airports map <code class="docutils literal notranslate"><span class="pre">aerodrome</span></code>, <code class="docutils literal notranslate"><span class="pre">apron</span></code> and <code class="docutils literal notranslate"><span class="pre">runway</span></code> to the
+zero placeholder <code class="docutils literal notranslate"><span class="pre">W7.2</span></code>, and only <code class="docutils literal notranslate"><span class="pre">terminal</span></code> to real wind curves - so an
+airport whose exposure is mostly surface area reports zero by construction,
+which would account for the windstorm cases without any bug. Confirm it before
+looking further: take FIN/airports/windstorm, pull the gust profile from
+<code class="docutils literal notranslate"><span class="pre">data/intermediate/FIN_airports_windstorm_profiles.parquet</span></code>, and compare its
+range against the damage onset of the curves <code class="docutils literal notranslate"><span class="pre">applicable_hazards</span></code> selects.</p>
+<p>This matters because it is the difference between “correctly nothing to model”
+and “the model cannot see damage it should see”, and only the second needs
+fixing. A whole asset class silently reporting zero is the shape a bug takes.</p>
+</section>
+</section>
+<hr class="docutils" />
+<section id="sampling">
+<h2>Sampling<a class="headerlink" href="#sampling" title="Link to this heading">#</a></h2>
+<section id="sobol-sample-size-and-convergence">
+<h3>Sobol sample size and convergence<a class="headerlink" href="#sobol-sample-size-and-convergence" title="Link to this heading">#</a></h3>
+<p>The study is standardised on N = 8192. A handful of combinations were rerun at
+N = 32768; both sets of archives are on disk and <code class="docutils literal notranslate"><span class="pre">src/restore_sobol_n.py</span></code> moves
+the indices CSVs between them in either direction without re-running anything,
+so neither N is lost.</p>
+<p><code class="docutils literal notranslate"><span class="pre">src/adaptive_sobol.py</span></code> accepts a combination once every relevant factor’s
+ST_conf/ST is below <code class="docutils literal notranslate"><span class="pre">DEFAULT_THRESHOLD</span> <span class="pre">=</span> <span class="pre">0.2</span></code>. Combinations that never got
+under it are the candidates for a higher N in a future version - they are the
+only ones where the extra compute buys precision that the study currently
+lacks.</p>
+</section>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./background/Uncertainty-Modelling"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hazard-and-asset-coverage">Hazard and asset coverage</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#windstorm-damage-to-ports">Windstorm damage to ports</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#windstorm-damage-to-roads">Windstorm damage to roads</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#vulnerability-curves">Vulnerability curves</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ports-flood-risk-has-only-one-curve">Ports flood risk has only one curve</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#cost-values">Cost values</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#reconstruction-costs-carry-an-undocumented-uplift-applied-unevenly">Reconstruction costs carry an undocumented uplift, applied unevenly</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#protection-standards">Protection standards</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#coastal-try-the-other-coastpros-layers-before-falling-back-to-a-country-mean">Coastal: try the other COASTPROS layers before falling back to a country mean</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#river-and-coastal-treat-no-recorded-standard-differently">River and coastal treat “no recorded standard” differently</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hazard-representation">Hazard representation</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flood-extent-uncertainty-is-not-sampled">Flood extent uncertainty is not sampled</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#no-damage-beyond-the-largest-mapped-return-period">No damage beyond the largest mapped return period</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#open-questions">Open questions</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#combinations-are-exposed-but-never-damaged">85 combinations are exposed but never damaged</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sampling">Sampling</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sobol-sample-size-and-convergence">Sobol sample size and convergence</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By MIRACA
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

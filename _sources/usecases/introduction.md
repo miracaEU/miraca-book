@@ -1,6 +1,6 @@
 # Introduction to the Use Cases
 
-One of the goals of the Miraca project is to address climate risks and adaptation strategies for different types of critical infrastructure in Europe exposed to different climate hazards. Therefore, 5 Use Cases have been developed, showcasing different tools and methods to carry out asset, network and system level climate risk and adaptation assessments.
+One of the goals of the MIRACA project is to address climate risks and adaptation strategies for different types of critical infrastructure in Europe exposed to different climate hazards. Therefore, 5 Use Cases have been developed, showcasing different tools and methods to carry out asset, network and system level climate risk and adaptation assessments.
 
 Each Use Case focuses on a region, critical infrastructure and hazard. The Cases are being implemented in collaboration with relevant partners in each region, ensuring that the work is relevant to different users, from local stakeholders, operators of critical infrastructure, emergency services or policy regulators.
 

@@ -1,13 +1,13 @@
 
-
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="" >
+<html lang="en" data-content_root="../../../" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>Climate risk assessment for transport infrastructure &#8212; MIRACA Technical Workbench</title>
   
   
@@ -16,49 +16,52 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
-  
-  <link href="../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
   
+  <!-- So that users can add custom icons -->
+  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
 
-    <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
-    <script src="../../../_static/jquery.js"></script>
-    <script src="../../../_static/underscore.js"></script>
-    <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="../../../_static/doctools.js"></script>
-    <script src="../../../_static/clipboard.min.js"></script>
-    <script src="../../../_static/copybutton.js"></script>
-    <script src="../../../_static/scripts/sphinx-book-theme.js"></script>
+    <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../../_static/togglebutton.js"></script>
+    <script src="../../../_static/togglebutton.js?v=4a39c7ea"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../../_static/design-tabs.js"></script>
+    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script async="async" src="../../../_static/sphinx-thebe.js"></script>
+    <script async="async" src="../../../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'riskassessment/AssetRiskModelling/book/risk_assessment_belgium';</script>
-    <link rel="shortcut icon" href="../../../_static/favicon.ico"/>
+    <link rel="icon" href="../../../_static/favicon.ico"/>
     <link rel="author" title="About these documents" href="../../../about.html" />
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
@@ -66,6 +69,7 @@
     <link rel="prev" title="Exploring the MIRACA approach through a real case example in Belgium" href="../../example.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
   </head>
   
   
@@ -81,19 +85,8 @@
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
 
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
-  
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
-  
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../../../search.html"
       method="get">
@@ -101,7 +94,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -109,8 +101,8 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
@@ -126,7 +118,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -156,21 +149,17 @@
     
     
     <img src="../../../_static/logo.png" class="logo__image only-light" alt="MIRACA Technical Workbench - Home"/>
-    <script>document.write(`<img src="../../../_static/logo.png" class="logo__image only-dark" alt="MIRACA Technical Workbench - Home"/>`);</script>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="MIRACA Technical Workbench - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -200,24 +189,22 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../../../usecases/introduction.html">Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC1/book/TENT_corridors_disruption_analysis.html">Use Case 1 - Flooding and Windstorms in the TEN-T corridor</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC2/book/Use_Case_2.html">Use Case 2 - Wildfires in Catalonia</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC2/book/Use_Case_2_Risk.html">Use Case 2 - Wildfires in Catalonia</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC3/book/Use_Case_3.html">Use Case 3 - Flooding in Zuid-Holland</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC4/book/Use%20Case%204%20Notebook.html">Use Case 4 - Flooding &amp; Earthquakes in Greece</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC5/book/Use_Case_5_v1.html">Use Case 5 - Flooding &amp; Landslides in Slovenia</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Technical Background</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Exposure_Miraca/book/intro.html">Exposure database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../background/Exposure_Miraca/book/Exposure_Miraca.html">Exploring the Critical Infrastructure Exposure Database</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Exposure_Miraca/book/intro.html">Exposure Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Vulnerability/book/intro.html">Vulnerability Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Vulnerability/book/Vulnerability_workbench.html">Explore the Vulnerability Database</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../background/RoadFlowModelling/book/miraca_roads.html">Network Modelling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../background/CBAmodelling/book/miraca_cba.html">Cost-Benefit Analysis</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation Model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/Air_Flow_Assignment.html">Air Flow Visualisation by Country</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/IWW_Flow_Assignment.html">Inland Waterways Flow Visualisation by Country</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/Maritime_Flow_Assignment.html">Maritime Flow Visualisation by Country</a></li>
@@ -225,13 +212,14 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/Road_Flow_Assignment.html">Road Flow Visualisation by Country</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/AdaptationModelling/book/introduction.html">Adaptation strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/AdaptationModelling/book/introduction.html">Adaptation Strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/AdaptationModelling/book/01_direct_damages_baseline.html">Direct Damages</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/AdaptationModelling/book/02_indirect_damages_baseline.html">Indirect Losses</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/AdaptationModelling/book/03_batch_process_adaptations.html">Cost of Adaptation Strategies</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/AdaptationModelling/book/04_results_summary.html">Avoided Damages and Adaptation Costs</a></li>
 </ul>
 </details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../background/Uncertainty-Modelling/book/Notebook%20Uncertainty%20Modelling.html">Uncertainty Modelling</a></li>
 </ul>
 
     </div>
@@ -240,9 +228,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -386,24 +379,16 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
+</button>
 <button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
@@ -444,12 +429,12 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#performing-a-vulnerability-assessment">5. Performing a Vulnerability Assessment</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#performing-the-damage-assessment">6. Performing the Damage Assessment</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#save-the-results">7. Save the Results</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualizing-the-results">8. Visualizing the Results</a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualising-the-results">8. Visualising the Results</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-map-with-damages-and-the-distribution">Plot map with damages and the distribution</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#performing-the-risk-assessment">9. Performing the Risk Assessment</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualize-the-risk-assessment">10. Visualize the Risk Assessment</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualise-the-risk-assessment">10. Visualise the Risk Assessment</a></li>
 </ul>
             </nav>
         </div>
@@ -461,13 +446,13 @@ document.write(`
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <div class="tex2jax_ignore mathjax_ignore section" id="climate-risk-assessment-for-transport-infrastructure">
-<h1>Climate risk assessment for transport infrastructure<a class="headerlink" href="#climate-risk-assessment-for-transport-infrastructure" title="Permalink to this heading">#</a></h1>
-<p>In this notebook, we will perform a <strong>damage and risk assessment</strong> for transportation infrastructure, specifically focusing on <strong>roads</strong>. The assessment is based on combining hazard data (e.g., flood depths) with vulnerability curves to estimate the potential damage to infrastructure.</p>
+  <section class="tex2jax_ignore mathjax_ignore" id="climate-risk-assessment-for-transport-infrastructure">
+<h1>Climate risk assessment for transport infrastructure<a class="headerlink" href="#climate-risk-assessment-for-transport-infrastructure" title="Link to this heading">#</a></h1>
+<p>In this notebook, we will perform a <strong>damage and risk assessment</strong> for transport infrastructure, specifically focusing on <strong>roads</strong>. The assessment is based on combining hazard data (e.g., flood depths) with vulnerability curves to estimate the potential damage to infrastructure.</p>
 <p>We will follow the steps outlined below to conduct the assessment:</p>
 <ol class="arabic simple">
 <li><p><strong>Loading the necessary packages:</strong><br />
-We will import the Python libraries required for data handling, analysis, and visualization.</p></li>
+We will import the Python libraries required for data handling, analysis, and visualisation.</p></li>
 <li><p><strong>Loading the data:</strong><br />
 The infrastructure data (e.g., roads) and hazard data (e.g., flood depths) will be loaded into the notebook.</p></li>
 <li><p><strong>Preparing the data:</strong><br />
@@ -475,15 +460,16 @@ The infrastructure and hazard data will be processed and data gaps can be filled
 <li><p><strong>Performing the damage assessment:</strong><br />
 We will apply vulnerability curves to estimate the potential damage based on the intensity of the hazard.</p></li>
 <li><p><strong>Visualizing the results:</strong><br />
-Finally, we will visualize the estimated damage using graphs and maps to illustrate the impact on transportation infrastructure.</p></li>
+Finally, we will visualize the estimated damage using graphs and maps to illustrate the impact on transport infrastructure.</p></li>
 </ol>
-<div class="section" id="loading-the-required-packages">
-<h2>1. Loading the required Packages<a class="headerlink" href="#loading-the-required-packages" title="Permalink to this heading">#</a></h2>
+<section id="loading-the-required-packages">
+<h2>1. Loading the required Packages<a class="headerlink" href="#loading-the-required-packages" title="Link to this heading">#</a></h2>
 <p>To perform the assessment, we are going to make use of several <a class="reference external" href="https://docs.python.org/3/tutorial/modules.html#packages">python packages</a>.</p>
 <p>In case you run this in Google Colab, you will have to install the packages below <strong>(remove the hashtag in front of them)</strong>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="ch">#!pip install damagescanner==0.9b14</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># HIDE CODE</span>
+<span class="c1">#!pip install damagescanner==0.9b14</span>
 <span class="c1">#!pip install contextily</span>
 <span class="c1">#!pip install exactextract</span>
 <span class="c1">#!pip install lonboard</span>
@@ -520,8 +506,8 @@ Finally, we will visualize the estimated damage using graphs and maps to illustr
 </div>
 </div>
 </div>
-<div class="section" id="specify-the-country-of-interest">
-<h3>Specify the country of interest<a class="headerlink" href="#specify-the-country-of-interest" title="Permalink to this heading">#</a></h3>
+<section id="specify-the-country-of-interest">
+<h3>Specify the country of interest<a class="headerlink" href="#specify-the-country-of-interest" title="Link to this heading">#</a></h3>
 <p>Before we continue, we should specify the country for which we want to assess the damage. We use the ISO3 code for the country to download the OpenStreetMap data.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -531,10 +517,10 @@ Finally, we will visualize the estimated damage using graphs and maps to illustr
 </div>
 </div>
 </div>
-</div>
-</div>
-<div class="section" id="loading-the-data">
-<h2>2. Loading the Data<a class="headerlink" href="#loading-the-data" title="Permalink to this heading">#</a></h2>
+</section>
+</section>
+<section id="loading-the-data">
+<h2>2. Loading the Data<a class="headerlink" href="#loading-the-data" title="Link to this heading">#</a></h2>
 <p>In this step, we will load four key datasets:</p>
 <ol class="arabic simple">
 <li><p><strong>Infrastructure data:</strong><br />
@@ -546,9 +532,9 @@ Vulnerability curves define how the infrastructure’s damage increases with the
 <li><p><strong>Maximum damage values:</strong><br />
 This dataset contains the maximum possible damage (in monetary terms) that can be incurred by individual infrastructure assets. This is crucial for calculating total damage based on the vulnerability curves.</p></li>
 </ol>
-<div class="section" id="infrastructure-data">
-<h3>Infrastructure Data<a class="headerlink" href="#infrastructure-data" title="Permalink to this heading">#</a></h3>
-<p>We will perform this example analysis for Belgium. To start the analysis, we first download the OpenStreetMap data from GeoFabrik. In case of locally available data, one can load the shapefiles with <strong>Geopandas</strong>, with <code class="docutils literal notranslate"><span class="pre">gpd.read_file()</span></code>, as we show in the second cell within this section.</p>
+<section id="infrastructure-data">
+<h3>Infrastructure Data<a class="headerlink" href="#infrastructure-data" title="Link to this heading">#</a></h3>
+<p>We will perform this example analysis for Belgium. To start the analysis, we first download the OpenStreetMap data from GeoFabrik. In case of locally available data, one can load the shapefiles with <strong>GeoPandas</strong>, with <code class="docutils literal notranslate"><span class="pre">gpd.read_file()</span></code>, as we show in the second cell within this section.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">infrastructure_path</span> <span class="o">=</span> <span class="n">download</span><span class="o">.</span><span class="n">get_country_geofabrik</span><span class="p">(</span><span class="n">country_iso3</span><span class="p">)</span>
@@ -566,21 +552,21 @@ This dataset contains the maximum possible damage (in monetary terms) that can b
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 36.4 s, sys: 30.8 s, total: 1min 7s
-Wall time: 5min 20s
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 26.4 s, sys: 10.4 s, total: 36.8 s
+Wall time: 1min 24s
 </pre></div>
 </div>
 </div>
 </div>
-<blockquote>
-<div><p>[!NOTE]<br />
-Depending on the size of the country, loading the critical infrastructure might take some minutes. For this example, the run time takes approximately 2 minutes, depending on the local machine.</p>
-</div></blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Depending on the size of the country, loading the critical infrastructure might take some minutes. For this example, the run time takes approximately 2 minutes, depending on the local machine.</p>
+</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">sub_types</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;motorway&#39;</span><span class="p">,</span> <span class="s1">&#39;motorway_link&#39;</span><span class="p">,</span> <span class="s1">&#39;trunk&#39;</span><span class="p">,</span> <span class="s1">&#39;trunk_link&#39;</span><span class="p">,</span>
-                            <span class="s1">&#39;primary&#39;</span><span class="p">,</span> <span class="s1">&#39;primary_link&#39;</span><span class="p">,</span> <span class="s1">&#39;secondary&#39;</span><span class="p">,</span> <span class="s1">&#39;secondary_link&#39;</span><span class="p">,</span> <span class="s1">&#39;tertiary&#39;</span><span class="p">,</span>
-                            <span class="s1">&#39;tertiary_link&#39;</span><span class="p">,</span> <span class="s1">&#39;residential&#39;</span><span class="p">,</span> <span class="s1">&#39;road&#39;</span><span class="p">,</span> <span class="s1">&#39;unclassified&#39;</span><span class="p">,</span><span class="s1">&#39;track&#39;</span><span class="p">]</span>
+                        <span class="s1">&#39;primary&#39;</span><span class="p">,</span> <span class="s1">&#39;primary_link&#39;</span><span class="p">,</span> <span class="s1">&#39;secondary&#39;</span><span class="p">,</span> <span class="s1">&#39;secondary_link&#39;</span><span class="p">,</span> <span class="s1">&#39;tertiary&#39;</span><span class="p">,</span>
+                        <span class="s1">&#39;tertiary_link&#39;</span><span class="p">,</span> <span class="s1">&#39;residential&#39;</span><span class="p">,</span> <span class="s1">&#39;road&#39;</span><span class="p">,</span> <span class="s1">&#39;unclassified&#39;</span><span class="p">,</span><span class="s1">&#39;track&#39;</span><span class="p">]</span>
 </pre></div>
 </div>
 </div>
@@ -618,11 +604,11 @@ Depending on the size of the country, loading the critical infrastructure might 
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="hazard-data">
-<h3>Hazard Data<a class="headerlink" href="#hazard-data" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="hazard-data">
+<h3>Hazard Data<a class="headerlink" href="#hazard-data" title="Link to this heading">#</a></h3>
 <p>For this example, we make use of the flood data provided by <a class="reference external" href="https://giri.unepgrid.ch/map?list=explore">CDRI</a>.</p>
-<p>We use a flood hazard map with a probability of ocurrence of 1 in 100 years return period to showcase the approach.</p>
+<p>To showcase the approach, we use a flood hazard map for an event with a 100-year return period.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">hazard_map</span> <span class="o">=</span> <span class="n">xr</span><span class="o">.</span><span class="n">open_dataset</span><span class="p">(</span><span class="s2">&quot;https://hazards-data.unepgrid.ch/global_pc_h100glob.tif&quot;</span><span class="p">,</span> <span class="n">engine</span><span class="o">=</span><span class="s2">&quot;rasterio&quot;</span><span class="p">)</span>
@@ -732,6 +718,7 @@ body.vscode-dark {
   min-width: 300px;
   max-width: 700px;
   line-height: 1.6;
+  padding-bottom: 4px;
 }
 
 .xr-text-repr-fallback {
@@ -742,8 +729,11 @@ body.vscode-dark {
 .xr-header {
   padding-top: 6px;
   padding-bottom: 6px;
-  margin-bottom: 4px;
+}
+
+.xr-header {
   border-bottom: solid 1px var(--xr-border-color);
+  margin-bottom: 4px;
 }
 
 .xr-header > div,
@@ -754,20 +744,15 @@ body.vscode-dark {
 }
 
 .xr-obj-type,
-.xr-obj-name,
-.xr-group-name {
+.xr-obj-name {
   margin-left: 2px;
   margin-right: 10px;
 }
 
-.xr-group-name::before {
-  content: "📁";
-  padding-right: 0.3em;
-}
-
-.xr-group-name,
-.xr-obj-type {
+.xr-obj-type,
+.xr-group-box-contents > label {
   color: var(--xr-font-color2);
+  display: block;
 }
 
 .xr-sections {
@@ -782,28 +767,39 @@ body.vscode-dark {
   display: contents;
 }
 
-.xr-section-item input {
-  display: inline-block;
+.xr-section-item > input,
+.xr-group-box-contents > input,
+.xr-array-wrap > input {
+  display: block;
   opacity: 0;
   height: 0;
   margin: 0;
 }
 
-.xr-section-item input + label {
+.xr-section-item > input + label,
+.xr-var-item > input + label {
   color: var(--xr-disabled-color);
-  border: 2px solid transparent !important;
 }
 
-.xr-section-item input:enabled + label {
+.xr-section-item > input:enabled + label,
+.xr-var-item > input:enabled + label,
+.xr-array-wrap > input:enabled + label,
+.xr-group-box-contents > input:enabled + label {
   cursor: pointer;
   color: var(--xr-font-color2);
 }
 
-.xr-section-item input:focus + label {
-  border: 2px solid var(--xr-font-color0) !important;
+.xr-section-item > input:focus-visible + label,
+.xr-var-item > input:focus-visible + label,
+.xr-array-wrap > input:focus-visible + label,
+.xr-group-box-contents > input:focus-visible + label {
+  outline: auto;
 }
 
-.xr-section-item input:enabled + label:hover {
+.xr-section-item > input:enabled + label:hover,
+.xr-var-item > input:enabled + label:hover,
+.xr-array-wrap > input:enabled + label:hover,
+.xr-group-box-contents > input:enabled + label:hover {
   color: var(--xr-font-color0);
 }
 
@@ -811,11 +807,25 @@ body.vscode-dark {
   grid-column: 1;
   color: var(--xr-font-color2);
   font-weight: 500;
+  white-space: nowrap;
+}
+
+.xr-section-summary > em {
+  font-weight: normal;
+}
+
+.xr-span-grid {
+  grid-column-end: -1;
 }
 
 .xr-section-summary > span {
   display: inline-block;
-  padding-left: 0.5em;
+  padding-left: 0.3em;
+}
+
+.xr-group-box-contents > input:checked + label > span {
+  display: inline-block;
+  padding-left: 0.6em;
 }
 
 .xr-section-summary-in:disabled + label {
@@ -843,7 +853,8 @@ body.vscode-dark {
 }
 
 .xr-section-summary,
-.xr-section-inline-details {
+.xr-section-inline-details,
+.xr-group-box-contents > label {
   padding-top: 4px;
 }
 
@@ -852,20 +863,29 @@ body.vscode-dark {
 }
 
 .xr-section-details {
-  display: none;
   grid-column: 1 / -1;
   margin-top: 4px;
   margin-bottom: 5px;
+}
+
+.xr-section-summary-in ~ .xr-section-details {
+  display: none;
 }
 
 .xr-section-summary-in:checked ~ .xr-section-details {
   display: contents;
 }
 
+.xr-children {
+  display: inline-grid;
+  grid-template-columns: 100%;
+  grid-column: 1 / -1;
+  padding-top: 4px;
+}
+
 .xr-group-box {
   display: inline-grid;
-  grid-template-columns: 0px 20px auto;
-  width: 100%;
+  grid-template-columns: 0px 30px auto;
 }
 
 .xr-group-box-vline {
@@ -879,13 +899,43 @@ body.vscode-dark {
   grid-column-start: 2;
   grid-row-start: 1;
   height: 1em;
-  width: 20px;
+  width: 26px;
   border-bottom: 0.2em solid;
   border-color: var(--xr-border-color);
 }
 
 .xr-group-box-contents {
   grid-column-start: 3;
+  padding-bottom: 4px;
+}
+
+.xr-group-box-contents > label::before {
+  content: "📂";
+  padding-right: 0.3em;
+}
+
+.xr-group-box-contents > input:checked + label::before {
+  content: "📁";
+}
+
+.xr-group-box-contents > input:checked + label {
+  padding-bottom: 0px;
+}
+
+.xr-group-box-contents > input:checked ~ .xr-sections {
+  display: none;
+}
+
+.xr-group-box-contents > input + label > span {
+  display: none;
+}
+
+.xr-group-box-ellipsis {
+  font-size: 1.4em;
+  font-weight: 900;
+  color: var(--xr-font-color2);
+  letter-spacing: 0.15em;
+  cursor: default;
 }
 
 .xr-array-wrap {
@@ -1123,13 +1173,13 @@ Coordinates:
   * y            (y) float64 2MB 90.0 90.0 90.0 90.0 ... -90.0 -90.0 -90.0 -90.0
     spatial_ref  int64 8B ...
 Data variables:
-    band_data    (band, y, x) float64 746GB ...</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-828c5fa2-6391-44a6-99fb-f8aadaebd465' class='xr-section-summary-in' type='checkbox' disabled ><label for='section-828c5fa2-6391-44a6-99fb-f8aadaebd465' class='xr-section-summary'  title='Expand/collapse section'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>band</span>: 1</li><li><span class='xr-has-index'>x</span>: 432000</li><li><span class='xr-has-index'>y</span>: 216000</li></ul></div><div class='xr-section-details'></div></li><li class='xr-section-item'><input id='section-54c5e89c-5f3f-4673-8c0f-c01016503f97' class='xr-section-summary-in' type='checkbox'  checked><label for='section-54c5e89c-5f3f-4673-8c0f-c01016503f97' class='xr-section-summary' >Coordinates: <span>(4)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>band</span></div><div class='xr-var-dims'>(band)</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>1</div><input id='attrs-999848b8-82be-45b4-a7ab-b4b2938ad198' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-999848b8-82be-45b4-a7ab-b4b2938ad198' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-434c2db2-c0b5-4564-97f2-b105dd370b13' class='xr-var-data-in' type='checkbox'><label for='data-434c2db2-c0b5-4564-97f2-b105dd370b13' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([1])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>x</span></div><div class='xr-var-dims'>(x)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>-180.0 -180.0 ... 180.0 180.0</div><input id='attrs-23a62de5-d9a6-4dde-ada2-3a5fb7903d01' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-23a62de5-d9a6-4dde-ada2-3a5fb7903d01' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-d4f9f7f8-d997-4eff-b517-c59a4751ca70' class='xr-var-data-in' type='checkbox'><label for='data-d4f9f7f8-d997-4eff-b517-c59a4751ca70' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([-179.999583, -179.99875 , -179.997917, ...,  179.997917,  179.99875 ,
-        179.999583], shape=(432000,))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>y</span></div><div class='xr-var-dims'>(y)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>90.0 90.0 90.0 ... -90.0 -90.0</div><input id='attrs-7bf88db5-816a-450b-82ef-8c3d0829c846' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-7bf88db5-816a-450b-82ef-8c3d0829c846' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-8f667fca-dd4f-4eac-87b4-04c2fe194eb9' class='xr-var-data-in' type='checkbox'><label for='data-8f667fca-dd4f-4eac-87b4-04c2fe194eb9' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([ 89.999583,  89.99875 ,  89.997917, ..., -89.997917, -89.99875 ,
-       -89.999583], shape=(216000,))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>spatial_ref</span></div><div class='xr-var-dims'>()</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>...</div><input id='attrs-c7485963-ffd7-45a5-a7ce-925f2e2dfeac' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-c7485963-ffd7-45a5-a7ce-925f2e2dfeac' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-15968e90-459a-40bf-b54a-88c34f9e21f1' class='xr-var-data-in' type='checkbox'><label for='data-15968e90-459a-40bf-b54a-88c34f9e21f1' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>crs_wkt :</span></dt><dd>GEOGCS[&quot;WGS 84&quot;,DATUM[&quot;WGS_1984&quot;,SPHEROID[&quot;WGS 84&quot;,6378137,298.257223563,AUTHORITY[&quot;EPSG&quot;,&quot;7030&quot;]],AUTHORITY[&quot;EPSG&quot;,&quot;6326&quot;]],PRIMEM[&quot;Greenwich&quot;,0,AUTHORITY[&quot;EPSG&quot;,&quot;8901&quot;]],UNIT[&quot;degree&quot;,0.0174532925199433,AUTHORITY[&quot;EPSG&quot;,&quot;9122&quot;]],AXIS[&quot;Latitude&quot;,NORTH],AXIS[&quot;Longitude&quot;,EAST],AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]]</dd><dt><span>semi_major_axis :</span></dt><dd>6378137.0</dd><dt><span>semi_minor_axis :</span></dt><dd>6356752.314245179</dd><dt><span>inverse_flattening :</span></dt><dd>298.257223563</dd><dt><span>reference_ellipsoid_name :</span></dt><dd>WGS 84</dd><dt><span>longitude_of_prime_meridian :</span></dt><dd>0.0</dd><dt><span>prime_meridian_name :</span></dt><dd>Greenwich</dd><dt><span>geographic_crs_name :</span></dt><dd>WGS 84</dd><dt><span>horizontal_datum_name :</span></dt><dd>World Geodetic System 1984</dd><dt><span>grid_mapping_name :</span></dt><dd>latitude_longitude</dd><dt><span>spatial_ref :</span></dt><dd>GEOGCS[&quot;WGS 84&quot;,DATUM[&quot;WGS_1984&quot;,SPHEROID[&quot;WGS 84&quot;,6378137,298.257223563,AUTHORITY[&quot;EPSG&quot;,&quot;7030&quot;]],AUTHORITY[&quot;EPSG&quot;,&quot;6326&quot;]],PRIMEM[&quot;Greenwich&quot;,0,AUTHORITY[&quot;EPSG&quot;,&quot;8901&quot;]],UNIT[&quot;degree&quot;,0.0174532925199433,AUTHORITY[&quot;EPSG&quot;,&quot;9122&quot;]],AXIS[&quot;Latitude&quot;,NORTH],AXIS[&quot;Longitude&quot;,EAST],AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]]</dd><dt><span>GeoTransform :</span></dt><dd>-180.0 0.0008333333333333334 0.0 90.0 0.0 -0.0008333333333333334</dd></dl></div><div class='xr-var-data'><pre>[1 values with dtype=int64]</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-6ac13390-0553-4b46-961d-771c6b28ebe5' class='xr-section-summary-in' type='checkbox'  checked><label for='section-6ac13390-0553-4b46-961d-771c6b28ebe5' class='xr-section-summary' >Data variables: <span>(1)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>band_data</span></div><div class='xr-var-dims'>(band, y, x)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>...</div><input id='attrs-c3e4273f-4b46-43fb-a2c2-0d4704fccf7e' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-c3e4273f-4b46-43fb-a2c2-0d4704fccf7e' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-f2e591b6-9895-49b4-a2e7-29de1978579d' class='xr-var-data-in' type='checkbox'><label for='data-f2e591b6-9895-49b4-a2e7-29de1978579d' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>TIFFTAG_SOFTWARE :</span></dt><dd>GRASS GIS 7.8.6 with GDAL 3.4.0</dd><dt><span>AREA_OR_POINT :</span></dt><dd>Area</dd></dl></div><div class='xr-var-data'><pre>[93312000000 values with dtype=float64]</pre></div></li></ul></div></li></ul></div></div></div></div>
+    band_data    (band, y, x) float64 746GB ...</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-9a8d23e3-7807-4c09-a519-8565cb43cda3' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-9a8d23e3-7807-4c09-a519-8565cb43cda3' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>band</span>: 1</li><li><span class='xr-has-index'>x</span>: 432000</li><li><span class='xr-has-index'>y</span>: 216000</li></ul></div></li><li class='xr-section-item'><input id='section-b33e563e-e02b-45a4-8796-a0c07cd92ba7' class='xr-section-summary-in' type='checkbox' checked /><label for='section-b33e563e-e02b-45a4-8796-a0c07cd92ba7' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(4)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>band</span></div><div class='xr-var-dims'>(band)</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>1</div><input id='attrs-99002b78-83aa-432f-aa47-df2fd3019642' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-99002b78-83aa-432f-aa47-df2fd3019642' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-6c252640-3111-43ed-8603-f7056c1da908' class='xr-var-data-in' type='checkbox'><label for='data-6c252640-3111-43ed-8603-f7056c1da908' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([1])</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>x</span></div><div class='xr-var-dims'>(x)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>-180.0 -180.0 ... 180.0 180.0</div><input id='attrs-c7e1a8a8-b8cf-4d2a-a6eb-ca1dd727d419' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-c7e1a8a8-b8cf-4d2a-a6eb-ca1dd727d419' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-2f6d08d7-efb5-4420-ae34-cdb840f6bbfe' class='xr-var-data-in' type='checkbox'><label for='data-2f6d08d7-efb5-4420-ae34-cdb840f6bbfe' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([-179.999583, -179.99875 , -179.997917, ...,  179.997917,  179.99875 ,
+        179.999583], shape=(432000,))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>y</span></div><div class='xr-var-dims'>(y)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>90.0 90.0 90.0 ... -90.0 -90.0</div><input id='attrs-60bb101b-6bee-4cce-adee-87be403d7c32' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-60bb101b-6bee-4cce-adee-87be403d7c32' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-a132d9dd-495d-4de5-bd4c-97ae4dbaa56e' class='xr-var-data-in' type='checkbox'><label for='data-a132d9dd-495d-4de5-bd4c-97ae4dbaa56e' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([ 89.999583,  89.99875 ,  89.997917, ..., -89.997917, -89.99875 ,
+       -89.999583], shape=(216000,))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>spatial_ref</span></div><div class='xr-var-dims'>()</div><div class='xr-var-dtype'>int64</div><div class='xr-var-preview xr-preview'>...</div><input id='attrs-a4bdb526-f8c9-42ef-8dfe-b942cbd86c85' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-a4bdb526-f8c9-42ef-8dfe-b942cbd86c85' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-212a3698-6c40-4a66-b608-e25de22acbc8' class='xr-var-data-in' type='checkbox'><label for='data-212a3698-6c40-4a66-b608-e25de22acbc8' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>crs_wkt :</span></dt><dd>GEOGCS[&quot;WGS 84&quot;,DATUM[&quot;WGS_1984&quot;,SPHEROID[&quot;WGS 84&quot;,6378137,298.257223563,AUTHORITY[&quot;EPSG&quot;,&quot;7030&quot;]],AUTHORITY[&quot;EPSG&quot;,&quot;6326&quot;]],PRIMEM[&quot;Greenwich&quot;,0,AUTHORITY[&quot;EPSG&quot;,&quot;8901&quot;]],UNIT[&quot;degree&quot;,0.0174532925199433,AUTHORITY[&quot;EPSG&quot;,&quot;9122&quot;]],AXIS[&quot;Latitude&quot;,NORTH],AXIS[&quot;Longitude&quot;,EAST],AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]]</dd><dt><span>semi_major_axis :</span></dt><dd>6378137.0</dd><dt><span>semi_minor_axis :</span></dt><dd>6356752.314245179</dd><dt><span>inverse_flattening :</span></dt><dd>298.257223563</dd><dt><span>reference_ellipsoid_name :</span></dt><dd>WGS 84</dd><dt><span>longitude_of_prime_meridian :</span></dt><dd>0.0</dd><dt><span>prime_meridian_name :</span></dt><dd>Greenwich</dd><dt><span>geographic_crs_name :</span></dt><dd>WGS 84</dd><dt><span>horizontal_datum_name :</span></dt><dd>World Geodetic System 1984</dd><dt><span>grid_mapping_name :</span></dt><dd>latitude_longitude</dd><dt><span>spatial_ref :</span></dt><dd>GEOGCS[&quot;WGS 84&quot;,DATUM[&quot;WGS_1984&quot;,SPHEROID[&quot;WGS 84&quot;,6378137,298.257223563,AUTHORITY[&quot;EPSG&quot;,&quot;7030&quot;]],AUTHORITY[&quot;EPSG&quot;,&quot;6326&quot;]],PRIMEM[&quot;Greenwich&quot;,0,AUTHORITY[&quot;EPSG&quot;,&quot;8901&quot;]],UNIT[&quot;degree&quot;,0.0174532925199433,AUTHORITY[&quot;EPSG&quot;,&quot;9122&quot;]],AXIS[&quot;Latitude&quot;,NORTH],AXIS[&quot;Longitude&quot;,EAST],AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]]</dd><dt><span>GeoTransform :</span></dt><dd>-180.0 0.0008333333333333334 0.0 90.0 0.0 -0.0008333333333333334</dd></dl></div><div class='xr-var-data'><pre>[1 values with dtype=int64]</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-0b6c2479-d3dd-4cbb-8220-e5913e404f2e' class='xr-section-summary-in' type='checkbox' checked /><label for='section-0b6c2479-d3dd-4cbb-8220-e5913e404f2e' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(1)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>band_data</span></div><div class='xr-var-dims'>(band, y, x)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>...</div><input id='attrs-8f41304a-b8ae-43de-9e3e-420bfdfd1d75' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-8f41304a-b8ae-43de-9e3e-420bfdfd1d75' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-cd7b6a37-0da3-480e-b75a-51ce3f9ea6b2' class='xr-var-data-in' type='checkbox'><label for='data-cd7b6a37-0da3-480e-b75a-51ce3f9ea6b2' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>TIFFTAG_SOFTWARE :</span></dt><dd>GRASS GIS 7.8.6 with GDAL 3.4.0</dd><dt><span>AREA_OR_POINT :</span></dt><dd>Area</dd></dl></div><div class='xr-var-data'><pre>[93312000000 values with dtype=float64]</pre></div></li></ul></div></li></ul></div></div></div></div>
 </div>
-</div>
-<div class="section" id="maximum-damages">
-<h3>Maximum damages<a class="headerlink" href="#maximum-damages" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="maximum-damages">
+<h3>Maximum damages<a class="headerlink" href="#maximum-damages" title="Link to this heading">#</a></h3>
 <p>One of the most difficult parts of the assessment is to define the maximum reconstruction cost of particular assets. Here we provide a baseline set of values, but these should be updated through national consultations.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1143,7 +1193,7 @@ Data variables:
 </div>
 </div>
 </div>
-<p>To be used in our damage assessment, we convert this to a Pandas DataFrame</p>
+<p>To be used in our damage assessment, we convert this to a Pandas DataFrame.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">maxdam</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="o">.</span><span class="n">from_dict</span><span class="p">(</span><span class="n">maxdam_dict</span><span class="p">,</span><span class="n">orient</span><span class="o">=</span><span class="s1">&#39;index&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
@@ -1152,7 +1202,7 @@ Data variables:
 </div>
 </div>
 </div>
-<p>And check if any of the objects are missing from the dataframe.</p>
+<p>And check if any of the objects are missing from the DataFrame.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">missing</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">sub_types</span><span class="p">)</span> <span class="o">-</span> <span class="nb">set</span><span class="p">(</span><span class="n">maxdam</span><span class="o">.</span><span class="n">object_type</span><span class="p">)</span>
@@ -1163,9 +1213,9 @@ Data variables:
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="vulnerability-data">
-<h3>Vulnerability data<a class="headerlink" href="#vulnerability-data" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="vulnerability-data">
+<h3>Vulnerability data<a class="headerlink" href="#vulnerability-data" title="Link to this heading">#</a></h3>
 <p>Similarly to the maximum damages, specifying the vulnerability curves is complex. We generally have limited information about the quality of the assets, its level of deteriation and other asset-level characteristics. The study by <strong>Nirandjan et al. (2024)</strong> provides us with a baseline set of fragility and vulnerability curves that one can use. In the following cell, we load that data.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1798,9 +1848,9 @@ Data variables:
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="ancilliary-data-for-processing">
-<h3>Ancilliary data for processing<a class="headerlink" href="#ancilliary-data-for-processing" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="ancilliary-data-for-processing">
+<h3>Ancilliary data for processing<a class="headerlink" href="#ancilliary-data-for-processing" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">world</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s2">&quot;https://github.com/nvkelso/natural-earth-vector/raw/master/10m_cultural/ne_10m_admin_0_countries.shp&quot;</span><span class="p">)</span>
@@ -1816,11 +1866,11 @@ Data variables:
 </div>
 </div>
 </div>
-</div>
-</div>
-<div class="section" id="preparing-the-data">
-<h2>3. Preparing the Data<a class="headerlink" href="#preparing-the-data" title="Permalink to this heading">#</a></h2>
-<p>Change the column name of the object data, to ensure we can use the same functions across different infrastructure assets</p>
+</section>
+</section>
+<section id="preparing-the-data">
+<h2>3. Preparing the Data<a class="headerlink" href="#preparing-the-data" title="Link to this heading">#</a></h2>
+<p>Change the column name of the object data, to ensure we can use the same functions across different infrastructure assets.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">features</span> <span class="o">=</span> <span class="n">features</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;highway&#39;</span> <span class="p">:</span> <span class="s1">&#39;object_type&#39;</span><span class="p">})</span>
@@ -1828,7 +1878,7 @@ Data variables:
 </div>
 </div>
 </div>
-<p>Clip the hazard data to the country of interest. For Belgim, the <code class="docutils literal notranslate"><span class="pre">country_iso3</span></code> is <strong>BEL</strong></p>
+<p>Clip the hazard data to the country of interest. For Belgim, the <code class="docutils literal notranslate"><span class="pre">country_iso3</span></code> is <strong>BEL</strong>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">country_bounds</span> <span class="o">=</span> <span class="n">world</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">world</span><span class="o">.</span><span class="n">ADM0_ISO</span> <span class="o">==</span> <span class="n">country_iso3</span><span class="p">]</span><span class="o">.</span><span class="n">bounds</span>
@@ -1855,10 +1905,10 @@ Data variables:
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="performing-an-exposure-assessment">
-<h2>4. Performing an Exposure Assessment<a class="headerlink" href="#performing-an-exposure-assessment" title="Permalink to this heading">#</a></h2>
-<p>We will use the DamageScanner approach. This is a fully optimised damage calculation method, that can capture a wide range of inputs to perform a damage assessment. It also allows to only assess the potential exposure.</p>
+</section>
+<section id="performing-an-exposure-assessment">
+<h2>4. Performing an Exposure Assessment<a class="headerlink" href="#performing-an-exposure-assessment" title="Link to this heading">#</a></h2>
+<p>We will use the <code class="docutils literal notranslate"><span class="pre">DamageScanner</span></code> approach. This is a fully optimised damage calculation method, that can capture a wide range of inputs to perform a damage assessment. It also allows to only assess the potential exposure.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">exposure_results</span> <span class="o">=</span> <span class="n">DamageScanner</span><span class="p">(</span><span class="n">hazard_country</span><span class="p">,</span> <span class="n">features</span><span class="p">,</span> <span class="n">damage_curves</span><span class="p">,</span> <span class="n">maxdam</span><span class="p">)</span><span class="o">.</span><span class="n">exposure</span><span class="p">()</span>
@@ -1866,16 +1916,16 @@ Data variables:
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Overlay raster with vector: 100%|██████████| 40/40 [02:03&lt;00:00,  3.08s/it]
-convert coverage to meters: 100%|██████████| 720488/720488 [00:17&lt;00:00, 40972.56it/s]
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Overlay raster with vector: 100%|██████████| 40/40 [01:30&lt;00:00,  2.25s/it]
+convert coverage to meters: 100%|██████████| 721018/721018 [00:13&lt;00:00, 55373.73it/s]
 </pre></div>
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="performing-a-vulnerability-assessment">
-<h2>5. Performing a Vulnerability Assessment<a class="headerlink" href="#performing-a-vulnerability-assessment" title="Permalink to this heading">#</a></h2>
-<p>In some cases, the cost information is unavailable, or one wants to explore only the exposure and vulnerability. To do so, we simply run the DamageScanner, by setting the maximum costs to 1.</p>
+</section>
+<section id="performing-a-vulnerability-assessment">
+<h2>5. Performing a Vulnerability Assessment<a class="headerlink" href="#performing-a-vulnerability-assessment" title="Link to this heading">#</a></h2>
+<p>In some cases, the cost information is unavailable, or one wants to explore only the exposure and vulnerability. To do so, we simply run the <code class="docutils literal notranslate"><span class="pre">DamageScanner</span></code> function by setting the maximum costs to 1.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">vulnerability_maxdam</span> <span class="o">=</span> <span class="n">maxdam</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
@@ -1892,13 +1942,13 @@ convert coverage to meters: 100%|██████████| 720488/720488 [
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Overlay raster with vector: 100%|██████████| 40/40 [02:00&lt;00:00,  3.00s/it]
-convert coverage to meters: 100%|██████████| 720488/720488 [00:18&lt;00:00, 39709.88it/s]
-Calculating damage: 100%|██████████| 720488/720488 [00:24&lt;00:00, 29436.87it/s]
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Overlay raster with vector: 100%|██████████| 40/40 [01:23&lt;00:00,  2.08s/it]
+convert coverage to meters: 100%|██████████| 721018/721018 [00:12&lt;00:00, 55801.96it/s]
+Calculating damage: 100%|██████████| 721018/721018 [00:18&lt;00:00, 39326.46it/s]
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 2min 57s, sys: 6.81 s, total: 3min 4s
-Wall time: 3min 6s
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 2min 8s, sys: 1.32 s, total: 2min 10s
+Wall time: 2min 10s
 </pre></div>
 </div>
 <div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>
@@ -1906,10 +1956,10 @@ Wall time: 3min 6s
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="performing-the-damage-assessment">
-<h2>6. Performing the Damage Assessment<a class="headerlink" href="#performing-the-damage-assessment" title="Permalink to this heading">#</a></h2>
-<p>In case we do have cost values, we can fully assess the damages. The function <code class="docutils literal notranslate"><span class="pre">DamageScanner</span></code> uses four main inputs to assess t</p>
+</section>
+<section id="performing-the-damage-assessment">
+<h2>6. Performing the Damage Assessment<a class="headerlink" href="#performing-the-damage-assessment" title="Link to this heading">#</a></h2>
+<p>In case we do have cost values, we can fully assess the damages. The function <code class="docutils literal notranslate"><span class="pre">DamageScanner</span></code> uses four main inputs to provide the direct damages for the hazards in the country’s roads.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%%time</span>
@@ -1918,13 +1968,13 @@ Wall time: 3min 6s
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Overlay raster with vector: 100%|██████████| 40/40 [02:00&lt;00:00,  3.00s/it]
-convert coverage to meters: 100%|██████████| 720488/720488 [00:18&lt;00:00, 38031.58it/s]
-Calculating damage: 100%|██████████| 720488/720488 [00:24&lt;00:00, 28832.17it/s]
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Overlay raster with vector: 100%|██████████| 40/40 [01:23&lt;00:00,  2.08s/it]
+convert coverage to meters: 100%|██████████| 721018/721018 [00:12&lt;00:00, 56099.79it/s]
+Calculating damage: 100%|██████████| 721018/721018 [00:18&lt;00:00, 39422.91it/s]
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 2min 57s, sys: 6.57 s, total: 3min 4s
-Wall time: 3min 6s
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>CPU times: user 2min 8s, sys: 1.36 s, total: 2min 10s
+Wall time: 2min 10s
 </pre></div>
 </div>
 <div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>
@@ -1932,9 +1982,9 @@ Wall time: 3min 6s
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="save-the-results">
-<h2>7. Save the Results<a class="headerlink" href="#save-the-results" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="save-the-results">
+<h2>7. Save the Results<a class="headerlink" href="#save-the-results" title="Link to this heading">#</a></h2>
 <p>For further analysis, we can save the results in their full detail, or save summary estimates per subnational unit. We show how to do this using the damage results.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -2000,35 +2050,35 @@ Wall time: 3min 6s
       <td>Antwerp</td>
       <td>BEL-3480</td>
       <td>POLYGON ((4.76418 51.49624, 4.77865 51.49536, ...</td>
-      <td>1.135872e+08</td>
+      <td>1.136125e+08</td>
     </tr>
     <tr>
       <th>1</th>
       <td>Brussels</td>
       <td>BEL-3474</td>
       <td>POLYGON ((4.47975 50.79542, 4.39843 50.76779, ...</td>
-      <td>1.018201e+07</td>
+      <td>1.016225e+07</td>
     </tr>
     <tr>
       <th>2</th>
       <td>East Flanders</td>
       <td>BEL-3478</td>
       <td>POLYGON ((3.3988 51.2447, 3.42194 51.23798, 3....</td>
-      <td>2.312582e+08</td>
+      <td>2.310416e+08</td>
     </tr>
     <tr>
       <th>3</th>
       <td>Flemish Brabant</td>
       <td>BEL-3475</td>
       <td>POLYGON ((4.09974 50.70712, 4.07271 50.71291, ...</td>
-      <td>3.077080e+07</td>
+      <td>3.077078e+07</td>
     </tr>
     <tr>
       <th>4</th>
       <td>Hainaut</td>
       <td>BEL-2</td>
       <td>MULTIPOLYGON (((2.88688 50.69665, 2.87128 50.6...</td>
-      <td>4.586031e+07</td>
+      <td>4.586548e+07</td>
     </tr>
   </tbody>
 </table>
@@ -2041,9 +2091,9 @@ Wall time: 3min 6s
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="visualizing-the-results">
-<h2>8. Visualizing the Results<a class="headerlink" href="#visualizing-the-results" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="visualising-the-results">
+<h2>8. Visualising the Results<a class="headerlink" href="#visualising-the-results" title="Link to this heading">#</a></h2>
 <p>The results of the damage assessment can be visualized using charts and maps. This will provide a clear representation of which infrastructure is most affected by the hazard and the expected damage levels.</p>
 <p>Find the locations of the thirty most damaged roads.</p>
 <div class="cell docutils container">
@@ -2060,15 +2110,15 @@ Wall time: 3min 6s
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.legend.Legend at 0x328cdb390&gt;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.legend.Legend at 0x330d3c290&gt;
 </pre></div>
 </div>
-<img alt="../../../_images/98f94fbdc6a772e5f50822dfaf1386ec1962f4f3959c38cf485e5c28dcada636.png" src="../../../_images/98f94fbdc6a772e5f50822dfaf1386ec1962f4f3959c38cf485e5c28dcada636.png" />
+<img alt="../../../_images/52c97f15a3e6a9870261b59944d1478b60fcdf876ed2f00955d7a794cccae317.png" src="../../../_images/52c97f15a3e6a9870261b59944d1478b60fcdf876ed2f00955d7a794cccae317.png" />
 </div>
 </div>
-<div class="section" id="plot-map-with-damages-and-the-distribution">
-<h3>Plot map with damages and the distribution<a class="headerlink" href="#plot-map-with-damages-and-the-distribution" title="Permalink to this heading">#</a></h3>
-<p>To visualise the damages on the map and the histogram for all roads in Belgium, we first filter the database to exclude those transects that are not exposed to river flooding</p>
+<section id="plot-map-with-damages-and-the-distribution">
+<h3>Plot map with damages and the distribution<a class="headerlink" href="#plot-map-with-damages-and-the-distribution" title="Link to this heading">#</a></h3>
+<p>To visualise the damages on the map and the histogram for all roads in Belgium, we first filter the database to exclude those transects that are not exposed to river flooding.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">damage_results</span> <span class="o">=</span> <span class="n">damage_results</span><span class="p">[</span><span class="n">damage_results</span><span class="p">[</span><span class="s2">&quot;damage&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">]</span>
@@ -2090,7 +2140,7 @@ Wall time: 3min 6s
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../../_images/00e6eb8a2f87a291edecf5397fab64ea61d5a3e76a95d12efd9e59ef8e581b11.png" src="../../../_images/00e6eb8a2f87a291edecf5397fab64ea61d5a3e76a95d12efd9e59ef8e581b11.png" />
+<img alt="../../../_images/c0f26a18fc02372a13f564f0d7d3f4d04c085d951105ab8e61a2784f087d3d43.png" src="../../../_images/c0f26a18fc02372a13f564f0d7d3f4d04c085d951105ab8e61a2784f087d3d43.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -2100,7 +2150,7 @@ Wall time: 3min 6s
 </div>
 </div>
 <div class="cell_output docutils container">
-<script type="application/vnd.jupyter.widget-view+json">{"model_id": "71cf513efe0445308737c646624e6a4f", "version_major": 2, "version_minor": 0}</script></div>
+<script type="application/vnd.jupyter.widget-view+json">{"model_id": "1a017919b8fb43df95bb4af1b101228d", "version_major": 2, "version_minor": 0}</script></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -2114,13 +2164,13 @@ Wall time: 3min 6s
 <div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;Axes: xlabel=&#39;damage&#39;, ylabel=&#39;Count&#39;&gt;
 </pre></div>
 </div>
-<img alt="../../../_images/1d58a97b0a6b346f33d404bff6e30990960550d389945761a95bcd5549fb8464.png" src="../../../_images/1d58a97b0a6b346f33d404bff6e30990960550d389945761a95bcd5549fb8464.png" />
+<img alt="../../../_images/589e05fed8b7490d1dd2faf7169e64a26f291d8acde0f4d493ce85a1763000c7.png" src="../../../_images/589e05fed8b7490d1dd2faf7169e64a26f291d8acde0f4d493ce85a1763000c7.png" />
 </div>
 </div>
-</div>
-</div>
-<div class="section" id="performing-the-risk-assessment">
-<h2>9. Performing the Risk Assessment<a class="headerlink" href="#performing-the-risk-assessment" title="Permalink to this heading">#</a></h2>
+</section>
+</section>
+<section id="performing-the-risk-assessment">
+<h2>9. Performing the Risk Assessment<a class="headerlink" href="#performing-the-risk-assessment" title="Link to this heading">#</a></h2>
 <p>To do so, we need to select the return periods we want to include, and create a dictioniary as input. We will create this below.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -2140,6 +2190,10 @@ Wall time: 3min 6s
 </div>
 </div>
 </div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The Risk Assessment module in <code class="docutils literal notranslate"><span class="pre">DamageScanner</span></code> is computationally intensive, especially when applied at a country level.</p>
+</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">risk_results</span> <span class="o">=</span> <span class="n">DamageScanner</span><span class="p">(</span><span class="n">hazard_country</span><span class="p">,</span> <span class="n">features</span><span class="p">,</span> <span class="n">damage_curves</span><span class="p">,</span> <span class="n">maxdam</span><span class="p">)</span><span class="o">.</span><span class="n">risk</span><span class="p">(</span><span class="n">hazard_dict</span><span class="p">)</span>
@@ -2147,18 +2201,14 @@ Wall time: 3min 6s
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Risk Calculation: 100%|██████████| 8/8 [24:38&lt;00:00, 184.80s/it]
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Risk Calculation: 100%|██████████| 8/8 [17:41&lt;00:00, 132.75s/it]
 </pre></div>
 </div>
 </div>
 </div>
-<p>[!IMPORTANT]</p>
-<blockquote>
-<div><p>The Risk Assessment module in <code class="docutils literal notranslate"><span class="pre">DamageScanner</span></code> is computationally intensive, especially when applied at a country level.</p>
-</div></blockquote>
-</div>
-<div class="section" id="visualize-the-risk-assessment">
-<h2>10. Visualize the Risk Assessment<a class="headerlink" href="#visualize-the-risk-assessment" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="visualise-the-risk-assessment">
+<h2>10. Visualise the Risk Assessment<a class="headerlink" href="#visualise-the-risk-assessment" title="Link to this heading">#</a></h2>
 <p>To understand the relative shares of each component of the system, we create a pie chart with the percentages of risk to each component.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -2175,7 +2225,7 @@ Wall time: 3min 6s
 </div>
 </div>
 </div>
-<p>And create the figure</p>
+<p>And create the figure.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">labels</span> <span class="o">=</span> <span class="p">[</span><span class="n">x</span><span class="o">.</span><span class="n">capitalize</span><span class="p">()</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">list</span><span class="p">(</span><span class="n">risk_per_object</span><span class="o">.</span><span class="n">index</span><span class="p">)]</span>
@@ -2191,11 +2241,11 @@ Wall time: 3min 6s
 <div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Text(0.5, 1.0, &#39;River Flood Risk for Belgium&#39;)
 </pre></div>
 </div>
-<img alt="../../../_images/0f4e62c975160f0d1ced204b8b6e67388cdd739188d00d6053d040ebdda69838.png" src="../../../_images/0f4e62c975160f0d1ced204b8b6e67388cdd739188d00d6053d040ebdda69838.png" />
+<img alt="../../../_images/bba65aceff655fb607be18d859217ac3fac97737e3f294675ddd6b00474cd1e9.png" src="../../../_images/bba65aceff655fb607be18d859217ac3fac97737e3f294675ddd6b00474cd1e9.png" />
 </div>
 </div>
-</div>
-</div>
+</section>
+</section>
 
     <script type="text/x-thebe-config">
     {
@@ -2252,7 +2302,8 @@ Wall time: 3min 6s
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
   <div class="sidebar-secondary-item">
@@ -2278,12 +2329,12 @@ Wall time: 3min 6s
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#performing-a-vulnerability-assessment">5. Performing a Vulnerability Assessment</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#performing-the-damage-assessment">6. Performing the Damage Assessment</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#save-the-results">7. Save the Results</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualizing-the-results">8. Visualizing the Results</a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualising-the-results">8. Visualising the Results</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-map-with-damages-and-the-distribution">Plot map with damages and the distribution</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#performing-the-risk-assessment">9. Performing the Risk Assessment</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualize-the-risk-assessment">10. Visualize the Risk Assessment</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualise-the-risk-assessment">10. Visualise the Risk Assessment</a></li>
 </ul>
   </nav></div>
 
@@ -2332,8 +2383,8 @@ By MIRACA
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
 
   <footer class="bd-footer">
   </footer>

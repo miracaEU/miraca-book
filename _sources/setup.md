@@ -44,7 +44,7 @@ The analytical and geospatial operations within the notebooks rely on specific P
 
 Open your terminal (or Anaconda Prompt on Windows) and navigate to the root directory of the downloaded repository:
 ```bash
-cd path/to/miraca-book
+cd <path/to/miraca-book>
 ```
 
 First, construct the dedicated Conda environment using the provided YAML configuration file:
@@ -70,7 +70,7 @@ This command will automatically open a local web server interface in your defaul
 
 For users unfamiliar with the Jupyter architecture, please observe the following operational guidelines:
 
-* **Cell Structure:** Notebooks are segmented into "cells." Markdown cells contain formatted text and documentation, while Code cells contain executable Python syntax.
+* **Cell Structure:** Notebooks are segmented into "cells." Markdown cells contain formatted text and documentation, while code cells contain executable Python syntax.
 * **Execution Protocol:** To run a specific code cell, select it and press **`Shift + Enter`**. Alternatively, utilise the "Run" button located in the top navigation bar.
 * **Sequential Execution:** Code cells must be executed in sequential order (from top to bottom). Bypassing cells may result in undefined variable errors, as subsequent code often relies on data imported or transformed in preceding steps.
 * **Output Generation:** Upon executing a code cell, the resulting output (e.g., printed values, rendered maps, or graphical plots) will immediately render below the respective cell.

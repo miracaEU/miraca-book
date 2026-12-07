@@ -1,13 +1,13 @@
 
-
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="" >
+<html lang="en" data-content_root="./" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>Getting Started with the MIRACA Book &#8212; MIRACA Technical Workbench</title>
   
   
@@ -16,56 +16,60 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
   
+  <!-- So that users can add custom icons -->
+  <script src="_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
 
-    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
-    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="_static/doctools.js"></script>
-    <script src="_static/clipboard.min.js"></script>
-    <script src="_static/copybutton.js"></script>
-    <script src="_static/scripts/sphinx-book-theme.js"></script>
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js"></script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js"></script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script async="async" src="_static/sphinx-thebe.js"></script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'setup';</script>
-    <link rel="shortcut icon" href="_static/favicon.ico"/>
+    <link rel="icon" href="_static/favicon.ico"/>
     <link rel="author" title="About these documents" href="about.html" />
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="The Miraca Approach" href="riskassessment/miraca_approach.html" />
-    <link rel="prev" title="Adapting critical infrastructure to Climate Change" href="mission_adaptation.html" />
+    <link rel="prev" title="Adapting Critical Infrastructure to Climate Change" href="mission_adaptation.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
   </head>
   
   
@@ -81,19 +85,8 @@
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
 
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
-  
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
-  
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -101,7 +94,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -109,8 +101,8 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
@@ -126,7 +118,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -156,21 +149,17 @@
     
     
     <img src="_static/logo.png" class="logo__image only-light" alt="MIRACA Technical Workbench - Home"/>
-    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="MIRACA Technical Workbench - Home"/>`);</script>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt="MIRACA Technical Workbench - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -200,24 +189,22 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="usecases/introduction.html">Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="usecases/UC1/book/TENT_corridors_disruption_analysis.html">Use Case 1 - Flooding and Windstorms in the TEN-T corridor</a></li>
-<li class="toctree-l1"><a class="reference internal" href="usecases/UC2/book/Use_Case_2.html">Use Case 2 - Wildfires in Catalonia</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usecases/UC2/book/Use_Case_2_Risk.html">Use Case 2 - Wildfires in Catalonia</a></li>
 <li class="toctree-l1"><a class="reference internal" href="usecases/UC3/book/Use_Case_3.html">Use Case 3 - Flooding in Zuid-Holland</a></li>
 <li class="toctree-l1"><a class="reference internal" href="usecases/UC4/book/Use%20Case%204%20Notebook.html">Use Case 4 - Flooding &amp; Earthquakes in Greece</a></li>
 <li class="toctree-l1"><a class="reference internal" href="usecases/UC5/book/Use_Case_5_v1.html">Use Case 5 - Flooding &amp; Landslides in Slovenia</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Technical Background</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="background/Exposure_Miraca/book/intro.html">Exposure database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="background/Exposure_Miraca/book/Exposure_Miraca.html">Exploring the Critical Infrastructure Exposure Database</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="background/Exposure_Miraca/book/intro.html">Exposure Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="background/Vulnerability/book/intro.html">Vulnerability Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="background/Vulnerability/book/Vulnerability_workbench.html">Explore the Vulnerability Database</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="background/RoadFlowModelling/book/miraca_roads.html">Network Modelling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="background/CBAmodelling/book/miraca_cba.html">Cost-Benefit Analysis</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="background/Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="background/Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation Model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="background/Transport-Flows-Allocation/book/Air_Flow_Assignment.html">Air Flow Visualisation by Country</a></li>
 <li class="toctree-l2"><a class="reference internal" href="background/Transport-Flows-Allocation/book/IWW_Flow_Assignment.html">Inland Waterways Flow Visualisation by Country</a></li>
 <li class="toctree-l2"><a class="reference internal" href="background/Transport-Flows-Allocation/book/Maritime_Flow_Assignment.html">Maritime Flow Visualisation by Country</a></li>
@@ -225,13 +212,14 @@
 <li class="toctree-l2"><a class="reference internal" href="background/Transport-Flows-Allocation/book/Road_Flow_Assignment.html">Road Flow Visualisation by Country</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="background/AdaptationModelling/book/introduction.html">Adaptation strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="background/AdaptationModelling/book/introduction.html">Adaptation Strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="background/AdaptationModelling/book/01_direct_damages_baseline.html">Direct Damages</a></li>
 <li class="toctree-l2"><a class="reference internal" href="background/AdaptationModelling/book/02_indirect_damages_baseline.html">Indirect Losses</a></li>
 <li class="toctree-l2"><a class="reference internal" href="background/AdaptationModelling/book/03_batch_process_adaptations.html">Cost of Adaptation Strategies</a></li>
 <li class="toctree-l2"><a class="reference internal" href="background/AdaptationModelling/book/04_results_summary.html">Avoided Damages and Adaptation Costs</a></li>
 </ul>
 </details></li>
+<li class="toctree-l1"><a class="reference internal" href="background/Uncertainty-Modelling/book/Notebook%20Uncertainty%20Modelling.html">Uncertainty Modelling</a></li>
 </ul>
 
     </div>
@@ -240,9 +228,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -386,24 +379,16 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
+</button>
 <button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
@@ -449,27 +434,27 @@ document.write(`
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <div class="tex2jax_ignore mathjax_ignore section" id="getting-started-with-the-miraca-book">
-<h1>Getting Started with the MIRACA Book<a class="headerlink" href="#getting-started-with-the-miraca-book" title="Permalink to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="getting-started-with-the-miraca-book">
+<h1>Getting Started with the MIRACA Book<a class="headerlink" href="#getting-started-with-the-miraca-book" title="Link to this heading">#</a></h1>
 <p>The MIRACA Book is published as a GitHub repository, where the methodology and analysis is deployed in form of Jupyter Notebooks. These are interactive documents that combine explanatory text, Python code, and visualisations in a single interface. The repository is organised in different sections and sub-repositories, product of the joint collaboration between all participating partners of the MIRACA Project.</p>
 <p>Users can choose to review the pre-computed results via the web interface, or configure a local environment to execute and modify the code locally.</p>
-<div class="section" id="static-viewing-no-setup-required">
-<h2>Static Viewing (No Setup Required)<a class="headerlink" href="#static-viewing-no-setup-required" title="Permalink to this heading">#</a></h2>
+<section id="static-viewing-no-setup-required">
+<h2>Static Viewing (No Setup Required)<a class="headerlink" href="#static-viewing-no-setup-required" title="Link to this heading">#</a></h2>
 <p>One way of exploring the content of the repository is through this website, where all Jupiter Notebooks are pre-executed and published along with their outputs, that is, all results and visualisations of the code. You can navigate through the various Use Cases and Technical Background sections utilising the left-hand index.</p>
-</div>
-<div class="section" id="running-the-code-on-your-computer-local-setup">
-<h2>Running the Code on Your Computer (Local Setup)<a class="headerlink" href="#running-the-code-on-your-computer-local-setup" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="running-the-code-on-your-computer-local-setup">
+<h2>Running the Code on Your Computer (Local Setup)<a class="headerlink" href="#running-the-code-on-your-computer-local-setup" title="Link to this heading">#</a></h2>
 <p>To independently execute the scripts, modify input parameters, or apply the MIRACA models to custom datasets, users can set up a coding environment in their own local system.</p>
-<div class="section" id="step-1-install-prerequisites">
-<h3>Step 1: Install Prerequisites<a class="headerlink" href="#step-1-install-prerequisites" title="Permalink to this heading">#</a></h3>
+<section id="step-1-install-prerequisites">
+<h3>Step 1: Install Prerequisites<a class="headerlink" href="#step-1-install-prerequisites" title="Link to this heading">#</a></h3>
 <p>The codebase requires a functioning Python environment. We strongly recommend utilising <strong>Conda</strong> (via Miniconda or Anaconda) to manage the required software packages and isolate project dependencies.</p>
 <ul class="simple">
 <li><p>Download and install the appropriate distribution for your operating system (Windows, macOS, or Linux) from the <a class="reference external" href="https://docs.conda.io/en/latest/miniconda.html">official Miniconda repository</a>.</p></li>
 <li><p><strong>Note on Package Managers:</strong> Installing Miniconda automatically provisions your system with both the <code class="docutils literal notranslate"><span class="pre">conda</span></code> package manager and the standard Python package installer, <code class="docutils literal notranslate"><span class="pre">pip</span></code>. You will utilise both of these tools in Step 3; no separate installation is required for <code class="docutils literal notranslate"><span class="pre">pip</span></code>.</p></li>
 </ul>
-</div>
-<div class="section" id="step-2-download-the-miraca-code">
-<h3>Step 2: Download the MIRACA Code<a class="headerlink" href="#step-2-download-the-miraca-code" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="step-2-download-the-miraca-code">
+<h3>Step 2: Download the MIRACA Code<a class="headerlink" href="#step-2-download-the-miraca-code" title="Link to this heading">#</a></h3>
 <p>Next, you must download the source files to your local machine.</p>
 <p><strong>Via Git (Command Line):</strong>
 Execute the following command in your terminal to clone the repository:</p>
@@ -478,12 +463,12 @@ Execute the following command in your terminal to clone the repository:</p>
 </div>
 <p><strong>Via Direct Download:</strong>
 Navigate to the <a class="reference external" href="https://github.com/miracaEU/miraca-book">MIRACA GitHub Repository</a>, click the <strong>Code</strong> dropdown menu, and select <strong>Download ZIP</strong>. Extract the archive to a designated directory on your local system.</p>
-</div>
-<div class="section" id="step-3-install-required-packages">
-<h3>Step 3: Install Required Packages<a class="headerlink" href="#step-3-install-required-packages" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="step-3-install-required-packages">
+<h3>Step 3: Install Required Packages<a class="headerlink" href="#step-3-install-required-packages" title="Link to this heading">#</a></h3>
 <p>The analytical and geospatial operations within the notebooks rely on specific Python libraries. This project utilises a hybrid package management approach, leveraging <strong>Conda</strong> and <strong>pip</strong> for executing all the submodules’ dependencies.</p>
 <p>Open your terminal (or Anaconda Prompt on Windows) and navigate to the root directory of the downloaded repository:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>path/to/miraca-book
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>&lt;path/to/miraca-book&gt;
 </pre></div>
 </div>
 <p>First, construct the dedicated Conda environment using the provided YAML configuration file:</p>
@@ -494,28 +479,28 @@ Navigate to the <a class="reference external" href="https://github.com/miracaEU/
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>conda<span class="w"> </span>activate<span class="w"> </span>miraca
 </pre></div>
 </div>
-</div>
-<div class="section" id="step-4-launch-the-jupyter-interface">
-<h3>Step 4: Launch the Jupyter Interface<a class="headerlink" href="#step-4-launch-the-jupyter-interface" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="step-4-launch-the-jupyter-interface">
+<h3>Step 4: Launch the Jupyter Interface<a class="headerlink" href="#step-4-launch-the-jupyter-interface" title="Link to this heading">#</a></h3>
 <p>With the environment activated and all dependencies installed, initialise the Jupyter server by executing:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>jupyter<span class="w"> </span>notebook
 </pre></div>
 </div>
 <p>This command will automatically open a local web server interface in your default browser. Navigate through your directory structure and select any file with an <code class="docutils literal notranslate"><span class="pre">.ipynb</span></code> extension to begin.</p>
-<div class="section" id="how-to-use-a-jupyter-notebook">
-<h4>How to Use a Jupyter Notebook<a class="headerlink" href="#how-to-use-a-jupyter-notebook" title="Permalink to this heading">#</a></h4>
+<section id="how-to-use-a-jupyter-notebook">
+<h4>How to Use a Jupyter Notebook<a class="headerlink" href="#how-to-use-a-jupyter-notebook" title="Link to this heading">#</a></h4>
 <p>For users unfamiliar with the Jupyter architecture, please observe the following operational guidelines:</p>
 <ul class="simple">
-<li><p><strong>Cell Structure:</strong> Notebooks are segmented into “cells.” Markdown cells contain formatted text and documentation, while Code cells contain executable Python syntax.</p></li>
+<li><p><strong>Cell Structure:</strong> Notebooks are segmented into “cells.” Markdown cells contain formatted text and documentation, while code cells contain executable Python syntax.</p></li>
 <li><p><strong>Execution Protocol:</strong> To run a specific code cell, select it and press <strong><code class="docutils literal notranslate"><span class="pre">Shift</span> <span class="pre">+</span> <span class="pre">Enter</span></code></strong>. Alternatively, utilise the “Run” button located in the top navigation bar.</p></li>
 <li><p><strong>Sequential Execution:</strong> Code cells must be executed in sequential order (from top to bottom). Bypassing cells may result in undefined variable errors, as subsequent code often relies on data imported or transformed in preceding steps.</p></li>
 <li><p><strong>Output Generation:</strong> Upon executing a code cell, the resulting output (e.g., printed values, rendered maps, or graphical plots) will immediately render below the respective cell.</p></li>
 <li><p><strong>Modification:</strong> Users are encouraged to modify variable assignments, file paths, or parameters within the code cells. Simply adjust the text within the cell and re-execute it to observe the updated outputs.</p></li>
 </ul>
-</div>
-</div>
-</div>
-</div>
+</section>
+</section>
+</section>
+</section>
 
     <script type="text/x-thebe-config">
     {
@@ -553,7 +538,7 @@ Navigate to the <a class="reference external" href="https://github.com/miracaEU/
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Adapting critical infrastructure to Climate Change</p>
+        <p class="prev-next-title">Adapting Critical Infrastructure to Climate Change</p>
       </div>
     </a>
     <a class="right-next"
@@ -572,7 +557,8 @@ Navigate to the <a class="reference external" href="https://github.com/miracaEU/
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
   <div class="sidebar-secondary-item">
@@ -640,8 +626,8 @@ By MIRACA
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
 
   <footer class="bd-footer">
   </footer>

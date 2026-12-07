@@ -1,0 +1,1704 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>MIRACA – Exposure Database Statistics &#8212; MIRACA Technical Workbench</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- So that users can add custom icons -->
+  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+
+    <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../../../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../../../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'background/Exposure_Miraca/book/MIRACA_Statistics_Final';</script>
+    <link rel="icon" href="../../../_static/favicon.ico"/>
+    <link rel="author" title="About these documents" href="../../../about.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="MIRACA Technical Workbench - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="MIRACA Technical Workbench - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../../intro.html">
+                    Welcome to the MIRACA Book
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">About</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../about.html">The MIRACA Project</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../mission_adaptation.html">EU Mission on Adaptation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../setup.html">How to Start</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">The MIRACA Approach</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../riskassessment/miraca_approach.html">Description of the Framework</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../riskassessment/example.html">Example: Belgium Road Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../riskassessment/AssetRiskModelling/book/risk_assessment_belgium.html">Climate Risk Assessment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../riskassessment/Systemic-Economic-Impact/book/systemic_impacts_belgium.html">Systemic Economic Impacts</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Use Cases</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/introduction.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC1/book/TENT_corridors_disruption_analysis.html">Use Case 1 - Flooding and Windstorms in the TEN-T corridor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC2/book/Use_Case_2_Risk.html">Use Case 2 - Wildfires in Catalonia</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC3/book/Use_Case_3.html">Use Case 3 - Flooding in Zuid-Holland</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC4/book/Use%20Case%204%20Notebook.html">Use Case 4 - Flooding &amp; Earthquakes in Greece</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC5/book/Use_Case_5_v1.html">Use Case 5 - Flooding &amp; Landslides in Slovenia</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Technical Background</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="intro.html">Exposure Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../Vulnerability/book/intro.html">Vulnerability Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../Vulnerability/book/Vulnerability_workbench.html">Explore the Vulnerability Database</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../CBAmodelling/book/miraca_cba.html">Cost-Benefit Analysis</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation Model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/Air_Flow_Assignment.html">Air Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/IWW_Flow_Assignment.html">Inland Waterways Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/Maritime_Flow_Assignment.html">Maritime Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/Rail_Flow_Assignment.html">Railway Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/Road_Flow_Assignment.html">Road Flow Visualisation by Country</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../AdaptationModelling/book/introduction.html">Adaptation Strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../AdaptationModelling/book/01_direct_damages_baseline.html">Direct Damages</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../AdaptationModelling/book/02_indirect_damages_baseline.html">Indirect Losses</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../AdaptationModelling/book/03_batch_process_adaptations.html">Cost of Adaptation Strategies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../AdaptationModelling/book/04_results_summary.html">Avoided Damages and Adaptation Costs</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../Uncertainty-Modelling/book/Notebook%20Uncertainty%20Modelling.html">Uncertainty Modelling</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/miracaEU/miraca-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/miracaEU/miraca-book/issues/new?title=Issue%20on%20page%20%2Fbackground/Exposure_Miraca/book/MIRACA_Statistics_Final.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../../_sources/background/Exposure_Miraca/book/MIRACA_Statistics_Final.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>MIRACA – Exposure Database Statistics</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-0-setup">Section 0 – Setup</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-1-load-data">Section 1 – Load data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-2-summary-table-country-network">Section 2 – Summary table: Country × Network</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-4-bouquet-of-pies-paper-figure">Section 4 – Bouquet of Pies (paper figure)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-5-stacked-bar-charts-feature-counts-by-country">Section 5 – Stacked bar charts: feature counts by country</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-6-heatmap-country-network-overview">Section 6 – Heatmap: Country × Network overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-7-top-countries-per-network">Section 7 – Top countries per network</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="miraca-exposure-database-statistics">
+<h1>MIRACA – Exposure Database Statistics<a class="headerlink" href="#miraca-exposure-database-statistics" title="Link to this heading">#</a></h1>
+<p><strong>Pan-European harmonised exposure model | Deliverable D1.4</strong></p>
+<p>This notebook computes and visualises statistics for the critical infrastructure exposure database.
+Run cells top-to-bottom. All figures are saved automatically to <code class="docutils literal notranslate"><span class="pre">OUTPUT_DIR</span></code>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Section</p></th>
+<th class="head"><p>What it does</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>0 – Setup</p></td>
+<td><p>Paths, libraries, configuration</p></td>
+</tr>
+<tr class="row-odd"><td><p>1 – Load data</p></td>
+<td><p>Read all parquet files, count object types</p></td>
+</tr>
+<tr class="row-even"><td><p>2 – Summary table</p></td>
+<td><p>Country × Network totals → Excel + CSV</p></td>
+</tr>
+<tr class="row-odd"><td><p>3 – Detailed table</p></td>
+<td><p>Country × Network × Object type (subcolumns) → Excel + CSV</p></td>
+</tr>
+<tr class="row-even"><td><p>4 – Bouquet of pies</p></td>
+<td><p>All networks, Europe-wide composition (paper-ready figure)</p></td>
+</tr>
+<tr class="row-odd"><td><p>5 – Stacked bar charts</p></td>
+<td><p>Feature counts by country per network</p></td>
+</tr>
+<tr class="row-even"><td><p>6 – Heatmap</p></td>
+<td><p>Country × Network overview</p></td>
+</tr>
+<tr class="row-odd"><td><p>7 – Top-N bar charts</p></td>
+<td><p>Largest countries per network</p></td>
+</tr>
+<tr class="row-even"><td><p>8 – Dot plot</p></td>
+<td><p>Asset density comparison across networks</p></td>
+</tr>
+<tr class="row-odd"><td><p>9 – Quick lookup</p></td>
+<td><p>Single country / single network deep-dive</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<section id="section-0-setup">
+<h2>Section 0 – Setup<a class="headerlink" href="#section-0-setup" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="c1"># ── CHANGE THESE TWO PATHS IF NEEDED ─────────────────────────────────────────</span>
+<span class="n">BASE_DIR</span>   <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;C:</span><span class="se">\\</span><span class="s2">Users</span><span class="se">\\</span><span class="s2">Paraskevi Tsoumani</span><span class="se">\\</span><span class="s2">miraca_exposure_database</span><span class="se">\\</span><span class="s2">Final</span><span class="se">\\</span><span class="s2">Exposure_files&quot;</span><span class="p">)</span>
+<span class="n">OUTPUT_DIR</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;C:</span><span class="se">\\</span><span class="s2">Users</span><span class="se">\\</span><span class="s2">Paraskevi Tsoumani</span><span class="se">\\</span><span class="s2">miraca_exposure_database</span><span class="se">\\</span><span class="s2">Final&quot;</span><span class="p">)</span>
+<span class="c1"># ─────────────────────────────────────────────────────────────────────────────</span>
+<span class="n">OUTPUT_DIR</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Base dir  : </span><span class="si">{</span><span class="n">BASE_DIR</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Output dir: </span><span class="si">{</span><span class="n">OUTPUT_DIR</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Base dir  : C:\Users\Paraskevi Tsoumani\miraca_exposure_database\Final\Exposure_files
+Output dir: C:\Users\Paraskevi Tsoumani\miraca_exposure_database\Final
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
+<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">&quot;ignore&quot;</span><span class="p">)</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.gridspec</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gridspec</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.ticker</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">mticker</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.patches</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">mpatches</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">display</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">openpyxl</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">openpyxl.styles</span><span class="w"> </span><span class="kn">import</span> <span class="n">Font</span><span class="p">,</span> <span class="n">PatternFill</span><span class="p">,</span> <span class="n">Alignment</span><span class="p">,</span> <span class="n">Border</span><span class="p">,</span> <span class="n">Side</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">rcParams</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
+    <span class="s2">&quot;figure.dpi&quot;</span><span class="p">:</span> <span class="mi">150</span><span class="p">,</span>
+    <span class="s2">&quot;savefig.dpi&quot;</span><span class="p">:</span> <span class="mi">200</span><span class="p">,</span>
+    <span class="s2">&quot;font.family&quot;</span><span class="p">:</span> <span class="s2">&quot;DejaVu Sans&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;axes.spines.top&quot;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="s2">&quot;axes.spines.right&quot;</span><span class="p">:</span> <span class="kc">False</span><span class="p">,</span>
+<span class="p">})</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Libraries loaded ✓&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Libraries loaded ✓
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">EU_CODE_FULL</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;AD&quot;</span><span class="p">:</span><span class="s2">&quot;Andorra&quot;</span><span class="p">,</span>    <span class="s2">&quot;AL&quot;</span><span class="p">:</span><span class="s2">&quot;Albania&quot;</span><span class="p">,</span>     <span class="s2">&quot;AT&quot;</span><span class="p">:</span><span class="s2">&quot;Austria&quot;</span><span class="p">,</span>     <span class="s2">&quot;BE&quot;</span><span class="p">:</span><span class="s2">&quot;Belgium&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;BG&quot;</span><span class="p">:</span><span class="s2">&quot;Bulgaria&quot;</span><span class="p">,</span>   <span class="s2">&quot;CH&quot;</span><span class="p">:</span><span class="s2">&quot;Switzerland&quot;</span><span class="p">,</span> <span class="s2">&quot;CY&quot;</span><span class="p">:</span><span class="s2">&quot;Cyprus&quot;</span><span class="p">,</span>      <span class="s2">&quot;CZ&quot;</span><span class="p">:</span><span class="s2">&quot;Czechia&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;DE&quot;</span><span class="p">:</span><span class="s2">&quot;Germany&quot;</span><span class="p">,</span>    <span class="s2">&quot;DK&quot;</span><span class="p">:</span><span class="s2">&quot;Denmark&quot;</span><span class="p">,</span>     <span class="s2">&quot;EE&quot;</span><span class="p">:</span><span class="s2">&quot;Estonia&quot;</span><span class="p">,</span>     <span class="s2">&quot;EL&quot;</span><span class="p">:</span><span class="s2">&quot;Greece&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;ES&quot;</span><span class="p">:</span><span class="s2">&quot;Spain&quot;</span><span class="p">,</span>      <span class="s2">&quot;FI&quot;</span><span class="p">:</span><span class="s2">&quot;Finland&quot;</span><span class="p">,</span>     <span class="s2">&quot;FR&quot;</span><span class="p">:</span><span class="s2">&quot;France&quot;</span><span class="p">,</span>      <span class="s2">&quot;HR&quot;</span><span class="p">:</span><span class="s2">&quot;Croatia&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;HU&quot;</span><span class="p">:</span><span class="s2">&quot;Hungary&quot;</span><span class="p">,</span>    <span class="s2">&quot;IE&quot;</span><span class="p">:</span><span class="s2">&quot;Ireland&quot;</span><span class="p">,</span>     <span class="s2">&quot;IS&quot;</span><span class="p">:</span><span class="s2">&quot;Iceland&quot;</span><span class="p">,</span>     <span class="s2">&quot;IT&quot;</span><span class="p">:</span><span class="s2">&quot;Italy&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;LI&quot;</span><span class="p">:</span><span class="s2">&quot;Liechtenstein&quot;</span><span class="p">,</span><span class="s2">&quot;LT&quot;</span><span class="p">:</span><span class="s2">&quot;Lithuania&quot;</span><span class="p">,</span> <span class="s2">&quot;LU&quot;</span><span class="p">:</span><span class="s2">&quot;Luxembourg&quot;</span><span class="p">,</span>  <span class="s2">&quot;LV&quot;</span><span class="p">:</span><span class="s2">&quot;Latvia&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;MK&quot;</span><span class="p">:</span><span class="s2">&quot;North Macedonia&quot;</span><span class="p">,</span><span class="s2">&quot;MT&quot;</span><span class="p">:</span><span class="s2">&quot;Malta&quot;</span><span class="p">,</span>   <span class="s2">&quot;NL&quot;</span><span class="p">:</span><span class="s2">&quot;Netherlands&quot;</span><span class="p">,</span> <span class="s2">&quot;NO&quot;</span><span class="p">:</span><span class="s2">&quot;Norway&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;PL&quot;</span><span class="p">:</span><span class="s2">&quot;Poland&quot;</span><span class="p">,</span>     <span class="s2">&quot;PT&quot;</span><span class="p">:</span><span class="s2">&quot;Portugal&quot;</span><span class="p">,</span>    <span class="s2">&quot;RO&quot;</span><span class="p">:</span><span class="s2">&quot;Romania&quot;</span><span class="p">,</span>     <span class="s2">&quot;RS&quot;</span><span class="p">:</span><span class="s2">&quot;Serbia&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;SE&quot;</span><span class="p">:</span><span class="s2">&quot;Sweden&quot;</span><span class="p">,</span>     <span class="s2">&quot;SI&quot;</span><span class="p">:</span><span class="s2">&quot;Slovenia&quot;</span><span class="p">,</span>    <span class="s2">&quot;SK&quot;</span><span class="p">:</span><span class="s2">&quot;Slovakia&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="n">NETWORKS</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">&quot;Education&quot;</span><span class="p">,</span> <span class="s2">&quot;Healthcare&quot;</span><span class="p">,</span> <span class="s2">&quot;Airports&quot;</span><span class="p">,</span> <span class="s2">&quot;Ports&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Roadway&quot;</span><span class="p">,</span>   <span class="s2">&quot;Railway&quot;</span><span class="p">,</span>    <span class="s2">&quot;Telecom&quot;</span><span class="p">,</span>  <span class="s2">&quot;Power&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Gas&quot;</span><span class="p">,</span>       <span class="s2">&quot;Oil&quot;</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="c1"># Roadway uses road_class; everything else uses object_type</span>
+<span class="n">NETWORK_COL</span> <span class="o">=</span> <span class="p">{</span><span class="n">n</span><span class="p">:</span> <span class="s2">&quot;object_type&quot;</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">NETWORKS</span><span class="p">}</span>
+<span class="n">NETWORK_COL</span><span class="p">[</span><span class="s2">&quot;Roadway&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;road_class&quot;</span>
+
+<span class="c1"># Distinct colour palette for pie/bar slices</span>
+<span class="n">PALETTE</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">&quot;#1F4E79&quot;</span><span class="p">,</span> <span class="s2">&quot;#2E86AB&quot;</span><span class="p">,</span> <span class="s2">&quot;#A23B72&quot;</span><span class="p">,</span> <span class="s2">&quot;#F18F01&quot;</span><span class="p">,</span> <span class="s2">&quot;#C73E1D&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;#44BBA4&quot;</span><span class="p">,</span> <span class="s2">&quot;#E94F37&quot;</span><span class="p">,</span> <span class="s2">&quot;#393E41&quot;</span><span class="p">,</span> <span class="s2">&quot;#F5A623&quot;</span><span class="p">,</span> <span class="s2">&quot;#6A0572&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;#0D7377&quot;</span><span class="p">,</span> <span class="s2">&quot;#8E44AD&quot;</span><span class="p">,</span> <span class="s2">&quot;#E67E22&quot;</span><span class="p">,</span> <span class="s2">&quot;#27AE60&quot;</span><span class="p">,</span> <span class="s2">&quot;#3B1F2B&quot;</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="c1"># One accent colour per network (for heatmap / bar headers)</span>
+<span class="n">NET_COLOR</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;Education&quot;</span><span class="p">:</span><span class="s2">&quot;#1F4E79&quot;</span><span class="p">,</span> <span class="s2">&quot;Healthcare&quot;</span><span class="p">:</span><span class="s2">&quot;#C73E1D&quot;</span><span class="p">,</span> <span class="s2">&quot;Airports&quot;</span><span class="p">:</span><span class="s2">&quot;#2E86AB&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Ports&quot;</span><span class="p">:</span><span class="s2">&quot;#0D7377&quot;</span><span class="p">,</span>     <span class="s2">&quot;Roadway&quot;</span><span class="p">:</span><span class="s2">&quot;#393E41&quot;</span><span class="p">,</span>    <span class="s2">&quot;Railway&quot;</span><span class="p">:</span><span class="s2">&quot;#44BBA4&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Telecom&quot;</span><span class="p">:</span><span class="s2">&quot;#6A0572&quot;</span><span class="p">,</span>   <span class="s2">&quot;Power&quot;</span><span class="p">:</span><span class="s2">&quot;#F18F01&quot;</span><span class="p">,</span>      <span class="s2">&quot;Gas&quot;</span><span class="p">:</span><span class="s2">&quot;#A23B72&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Oil&quot;</span><span class="p">:</span><span class="s2">&quot;#E94F37&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Configuration ready ✓&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Configuration ready ✓
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="section-1-load-data">
+<h2>Section 1 – Load data<a class="headerlink" href="#section-1-load-data" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">load_counts_for_network</span><span class="p">(</span><span class="n">network</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+    <span class="n">net_dir</span> <span class="o">=</span> <span class="n">BASE_DIR</span> <span class="o">/</span> <span class="n">network</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">net_dir</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  [SKIP] </span><span class="si">{</span><span class="n">net_dir</span><span class="si">}</span><span class="s2"> not found&quot;</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">()</span>
+    <span class="n">files</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">net_dir</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">network</span><span class="si">}</span><span class="s2">_*.parquet&quot;</span><span class="p">))</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">files</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  [SKIP] no parquet files in </span><span class="si">{</span><span class="n">net_dir</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">()</span>
+    <span class="n">col</span> <span class="o">=</span> <span class="n">NETWORK_COL</span><span class="p">[</span><span class="n">network</span><span class="p">]</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">pf</span> <span class="ow">in</span> <span class="n">files</span><span class="p">:</span>
+        <span class="n">code_iso</span> <span class="o">=</span> <span class="n">pf</span><span class="o">.</span><span class="n">stem</span><span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="n">network</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">:]</span>
+        <span class="n">name</span>     <span class="o">=</span> <span class="n">EU_CODE_FULL</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">code_iso</span><span class="p">,</span> <span class="n">code_iso</span><span class="p">)</span>
+        <span class="n">label</span>    <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">code_iso</span><span class="si">}</span><span class="s2"> – </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">&quot;</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="n">gdf</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">pf</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  [WARN] </span><span class="si">{</span><span class="n">pf</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="k">continue</span>
+        <span class="n">use_col</span> <span class="o">=</span> <span class="n">col</span> <span class="k">if</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">gdf</span><span class="o">.</span><span class="n">columns</span> <span class="k">else</span> <span class="s2">&quot;object_type&quot;</span>
+        <span class="k">if</span> <span class="n">use_col</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">gdf</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+            <span class="k">continue</span>
+        <span class="n">counts</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">gdf</span><span class="p">[</span><span class="n">use_col</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+            <span class="o">.</span><span class="n">replace</span><span class="p">({</span><span class="s2">&quot;nan&quot;</span><span class="p">:</span><span class="s2">&quot;Unknown&quot;</span><span class="p">,</span><span class="s2">&quot;&quot;</span><span class="p">:</span><span class="s2">&quot;Unknown&quot;</span><span class="p">,</span><span class="s2">&quot;None&quot;</span><span class="p">:</span><span class="s2">&quot;Unknown&quot;</span><span class="p">})</span>
+            <span class="o">.</span><span class="n">value_counts</span><span class="p">(</span><span class="n">dropna</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+        <span class="p">)</span>
+        <span class="n">rows</span><span class="p">[</span><span class="n">label</span><span class="p">]</span> <span class="o">=</span> <span class="n">counts</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">rows</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">()</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span><span class="o">.</span><span class="n">T</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+    <span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s2">&quot;Country&quot;</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">index</span><span class="p">]</span>
+    <span class="n">df</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;TOTAL&quot;</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">&quot;TOTAL&quot;</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">df</span>
+
+<span class="n">all_tables</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">network</span> <span class="ow">in</span> <span class="n">NETWORKS</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">▶  </span><span class="si">{</span><span class="n">network</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">load_counts_for_network</span><span class="p">(</span><span class="n">network</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">df</span><span class="o">.</span><span class="n">empty</span><span class="p">:</span>
+        <span class="k">continue</span>
+    <span class="n">all_tables</span><span class="p">[</span><span class="n">network</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;   </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span><span class="si">}</span><span class="s2"> countries | </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="si">}</span><span class="s2"> object types | </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;TOTAL&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2"> features&quot;</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">✓ Done loading&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>▶  Education
+   35 countries | 4 object types | 346,674 features
+
+▶  Healthcare
+   35 countries | 2 object types | 39,614 features
+
+▶  Airports
+   35 countries | 4 object types | 25,391 features
+
+▶  Ports
+   35 countries | 2 object types | 33,904 features
+
+▶  Roadway
+   35 countries | 5 object types | 38,253,773 features
+
+▶  Railway
+   35 countries | 2 object types | 1,055,524 features
+
+▶  Telecom
+   35 countries | 3 object types | 160,826 features
+
+▶  Power
+   35 countries | 13 object types | 12,184,759 features
+
+▶  Gas
+   34 countries | 3 object types | 50,488 features
+
+▶  Oil
+   34 countries | 3 object types | 23,885 features
+
+✓ Done loading
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="section-2-summary-table-country-network">
+<h2>Section 2 – Summary table: Country × Network<a class="headerlink" href="#section-2-summary-table-country-network" title="Link to this heading">#</a></h2>
+<p>Wide table of <strong>total feature counts</strong> per country and network.
+Saved as <code class="docutils literal notranslate"><span class="pre">exposure_summary_table.xlsx</span></code> and <code class="docutils literal notranslate"><span class="pre">.csv</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">NET_LABEL</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;Airports&quot;</span><span class="p">:</span><span class="s2">&quot;Airports&quot;</span><span class="p">,</span><span class="s2">&quot;Education&quot;</span><span class="p">:</span><span class="s2">&quot;Education&quot;</span><span class="p">,</span><span class="s2">&quot;Gas&quot;</span><span class="p">:</span><span class="s2">&quot;Gas&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Healthcare&quot;</span><span class="p">:</span><span class="s2">&quot;Healthcare&quot;</span><span class="p">,</span><span class="s2">&quot;Oil&quot;</span><span class="p">:</span><span class="s2">&quot;Oil&quot;</span><span class="p">,</span><span class="s2">&quot;Power&quot;</span><span class="p">:</span><span class="s2">&quot;Power&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Railway&quot;</span><span class="p">:</span><span class="s2">&quot;Railway&quot;</span><span class="p">,</span><span class="s2">&quot;Roadway&quot;</span><span class="p">:</span><span class="s2">&quot;Road&quot;</span><span class="p">,</span><span class="s2">&quot;Telecom&quot;</span><span class="p">:</span><span class="s2">&quot;Telecom&quot;</span><span class="p">,</span><span class="s2">&quot;Ports&quot;</span><span class="p">:</span><span class="s2">&quot;Ports&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="n">col_order</span> <span class="o">=</span> <span class="p">[</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span>
+    <span class="p">[</span><span class="s2">&quot;Airports&quot;</span><span class="p">,</span><span class="s2">&quot;Education&quot;</span><span class="p">,</span><span class="s2">&quot;Gas&quot;</span><span class="p">,</span><span class="s2">&quot;Healthcare&quot;</span><span class="p">,</span><span class="s2">&quot;Oil&quot;</span><span class="p">,</span><span class="s2">&quot;Power&quot;</span><span class="p">,</span><span class="s2">&quot;Railway&quot;</span><span class="p">,</span><span class="s2">&quot;Roadway&quot;</span><span class="p">,</span><span class="s2">&quot;Telecom&quot;</span><span class="p">,</span><span class="s2">&quot;Ports&quot;</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">all_tables</span><span class="p">]</span>
+
+<span class="n">all_countries</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">({</span><span class="n">idx</span> <span class="k">for</span> <span class="n">df</span> <span class="ow">in</span> <span class="n">all_tables</span><span class="o">.</span><span class="n">values</span><span class="p">()</span> <span class="k">for</span> <span class="n">idx</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">})</span>
+
+<span class="n">records</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">country</span> <span class="ow">in</span> <span class="n">all_countries</span><span class="p">:</span>
+    <span class="n">row</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;Country&quot;</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;^[A-Z]</span><span class="si">{2}</span><span class="s2"> – &quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="n">country</span><span class="p">)}</span>
+    <span class="k">for</span> <span class="n">network</span> <span class="ow">in</span> <span class="n">col_order</span><span class="p">:</span>
+        <span class="n">df_net</span> <span class="o">=</span> <span class="n">all_tables</span><span class="p">[</span><span class="n">network</span><span class="p">]</span>
+        <span class="n">lbl</span>    <span class="o">=</span> <span class="n">NET_LABEL</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">network</span><span class="p">,</span> <span class="n">network</span><span class="p">)</span>
+        <span class="n">row</span><span class="p">[</span><span class="n">lbl</span><span class="p">]</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">df_net</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="n">country</span><span class="p">,</span> <span class="s2">&quot;TOTAL&quot;</span><span class="p">])</span> <span class="k">if</span> <span class="n">country</span> <span class="ow">in</span> <span class="n">df_net</span><span class="o">.</span><span class="n">index</span> <span class="k">else</span> <span class="mi">0</span>
+    <span class="n">records</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">)</span>
+
+<span class="n">summary_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">records</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">&quot;Country&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
+<span class="n">display</span><span class="p">(</span><span class="n">summary_table</span><span class="p">)</span>
+
+<span class="c1"># CSV</span>
+<span class="n">csv_out</span> <span class="o">=</span> <span class="n">OUTPUT_DIR</span> <span class="o">/</span> <span class="s2">&quot;exposure_summary_table.csv&quot;</span>
+<span class="n">summary_table</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">csv_out</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8-sig&quot;</span><span class="p">)</span>
+
+<span class="c1"># Excel</span>
+<span class="n">xlsx_out</span> <span class="o">=</span> <span class="n">OUTPUT_DIR</span> <span class="o">/</span> <span class="s2">&quot;exposure_summary_table.xlsx&quot;</span>
+<span class="n">thin</span> <span class="o">=</span> <span class="n">Side</span><span class="p">(</span><span class="n">style</span><span class="o">=</span><span class="s2">&quot;thin&quot;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;CCCCCC&quot;</span><span class="p">)</span>
+<span class="n">brd</span>  <span class="o">=</span> <span class="n">Border</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="n">thin</span><span class="p">,</span> <span class="n">right</span><span class="o">=</span><span class="n">thin</span><span class="p">,</span> <span class="n">top</span><span class="o">=</span><span class="n">thin</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="n">thin</span><span class="p">)</span>
+<span class="n">ctr</span>  <span class="o">=</span> <span class="n">Alignment</span><span class="p">(</span><span class="n">horizontal</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">,</span> <span class="n">vertical</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">)</span>
+<span class="k">with</span> <span class="n">pd</span><span class="o">.</span><span class="n">ExcelWriter</span><span class="p">(</span><span class="n">xlsx_out</span><span class="p">,</span> <span class="n">engine</span><span class="o">=</span><span class="s2">&quot;openpyxl&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">writer</span><span class="p">:</span>
+    <span class="n">summary_table</span><span class="o">.</span><span class="n">to_excel</span><span class="p">(</span><span class="n">writer</span><span class="p">,</span> <span class="n">sheet_name</span><span class="o">=</span><span class="s2">&quot;Summary&quot;</span><span class="p">)</span>
+    <span class="n">ws</span> <span class="o">=</span> <span class="n">writer</span><span class="o">.</span><span class="n">sheets</span><span class="p">[</span><span class="s2">&quot;Summary&quot;</span><span class="p">]</span>
+    <span class="n">hdr_fill</span> <span class="o">=</span> <span class="n">PatternFill</span><span class="p">(</span><span class="s2">&quot;solid&quot;</span><span class="p">,</span> <span class="n">fgColor</span><span class="o">=</span><span class="s2">&quot;1F4E79&quot;</span><span class="p">)</span>
+    <span class="n">alt_fill</span> <span class="o">=</span> <span class="n">PatternFill</span><span class="p">(</span><span class="s2">&quot;solid&quot;</span><span class="p">,</span> <span class="n">fgColor</span><span class="o">=</span><span class="s2">&quot;EBF3FB&quot;</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">r_i</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">ws</span><span class="o">.</span><span class="n">iter_rows</span><span class="p">(),</span> <span class="n">start</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">cell</span> <span class="ow">in</span> <span class="n">row</span><span class="p">:</span>
+            <span class="n">cell</span><span class="o">.</span><span class="n">border</span> <span class="o">=</span> <span class="n">brd</span><span class="p">;</span> <span class="n">cell</span><span class="o">.</span><span class="n">alignment</span> <span class="o">=</span> <span class="n">ctr</span><span class="p">;</span> <span class="n">cell</span><span class="o">.</span><span class="n">font</span> <span class="o">=</span> <span class="n">Font</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">r_i</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+                <span class="n">cell</span><span class="o">.</span><span class="n">fill</span> <span class="o">=</span> <span class="n">hdr_fill</span><span class="p">;</span> <span class="n">cell</span><span class="o">.</span><span class="n">font</span> <span class="o">=</span> <span class="n">Font</span><span class="p">(</span><span class="n">bold</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;FFFFFF&quot;</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+            <span class="k">elif</span> <span class="n">cell</span><span class="o">.</span><span class="n">column</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+                <span class="n">cell</span><span class="o">.</span><span class="n">font</span> <span class="o">=</span> <span class="n">Font</span><span class="p">(</span><span class="n">bold</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+            <span class="k">elif</span> <span class="n">r_i</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="n">cell</span><span class="o">.</span><span class="n">fill</span> <span class="o">=</span> <span class="n">alt_fill</span>
+    <span class="k">for</span> <span class="n">col_cells</span> <span class="ow">in</span> <span class="n">ws</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+        <span class="n">ws</span><span class="o">.</span><span class="n">column_dimensions</span><span class="p">[</span><span class="n">col_cells</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">column_letter</span><span class="p">]</span><span class="o">.</span><span class="n">width</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span>
+            <span class="nb">max</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">value</span> <span class="ow">or</span> <span class="s2">&quot;&quot;</span><span class="p">))</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">col_cells</span><span class="p">)</span> <span class="o">+</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">22</span><span class="p">)</span>
+    <span class="n">ws</span><span class="o">.</span><span class="n">freeze_panes</span> <span class="o">=</span> <span class="s2">&quot;B2&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;✔  Summary table saved → </span><span class="si">{</span><span class="n">xlsx_out</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Airports</th>
+      <th>Education</th>
+      <th>Gas</th>
+      <th>Healthcare</th>
+      <th>Oil</th>
+      <th>Power</th>
+      <th>Railway</th>
+      <th>Road</th>
+      <th>Telecom</th>
+      <th>Ports</th>
+    </tr>
+    <tr>
+      <th>Country</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Albania</th>
+      <td>75</td>
+      <td>1086</td>
+      <td>24</td>
+      <td>243</td>
+      <td>347</td>
+      <td>11547</td>
+      <td>637</td>
+      <td>100320</td>
+      <td>215</td>
+      <td>99</td>
+    </tr>
+    <tr>
+      <th>Andorra</th>
+      <td>1</td>
+      <td>28</td>
+      <td>1</td>
+      <td>16</td>
+      <td>0</td>
+      <td>639</td>
+      <td>0</td>
+      <td>3143</td>
+      <td>8</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>Austria</th>
+      <td>363</td>
+      <td>8199</td>
+      <td>3987</td>
+      <td>485</td>
+      <td>1513</td>
+      <td>407668</td>
+      <td>57631</td>
+      <td>1246158</td>
+      <td>3735</td>
+      <td>1159</td>
+    </tr>
+    <tr>
+      <th>Belgium</th>
+      <td>442</td>
+      <td>8498</td>
+      <td>1578</td>
+      <td>637</td>
+      <td>460</td>
+      <td>98880</td>
+      <td>26652</td>
+      <td>739373</td>
+      <td>1766</td>
+      <td>732</td>
+    </tr>
+    <tr>
+      <th>Bulgaria</th>
+      <td>482</td>
+      <td>3549</td>
+      <td>256</td>
+      <td>856</td>
+      <td>149</td>
+      <td>132414</td>
+      <td>9452</td>
+      <td>391037</td>
+      <td>421</td>
+      <td>76</td>
+    </tr>
+    <tr>
+      <th>Croatia</th>
+      <td>193</td>
+      <td>3220</td>
+      <td>404</td>
+      <td>384</td>
+      <td>587</td>
+      <td>40259</td>
+      <td>5980</td>
+      <td>300556</td>
+      <td>791</td>
+      <td>532</td>
+    </tr>
+    <tr>
+      <th>Cyprus</th>
+      <td>128</td>
+      <td>1028</td>
+      <td>1</td>
+      <td>255</td>
+      <td>64</td>
+      <td>8750</td>
+      <td>2</td>
+      <td>140102</td>
+      <td>345</td>
+      <td>24</td>
+    </tr>
+    <tr>
+      <th>Czechia</th>
+      <td>1091</td>
+      <td>7720</td>
+      <td>0</td>
+      <td>783</td>
+      <td>0</td>
+      <td>828084</td>
+      <td>65908</td>
+      <td>957890</td>
+      <td>3141</td>
+      <td>355</td>
+    </tr>
+    <tr>
+      <th>Denmark</th>
+      <td>419</td>
+      <td>4595</td>
+      <td>121</td>
+      <td>335</td>
+      <td>197</td>
+      <td>74932</td>
+      <td>7518</td>
+      <td>409206</td>
+      <td>1365</td>
+      <td>1855</td>
+    </tr>
+    <tr>
+      <th>Estonia</th>
+      <td>118</td>
+      <td>1201</td>
+      <td>208</td>
+      <td>118</td>
+      <td>160</td>
+      <td>91797</td>
+      <td>2753</td>
+      <td>141046</td>
+      <td>739</td>
+      <td>396</td>
+    </tr>
+    <tr>
+      <th>Finland</th>
+      <td>406</td>
+      <td>5203</td>
+      <td>524</td>
+      <td>840</td>
+      <td>152</td>
+      <td>234338</td>
+      <td>19754</td>
+      <td>876575</td>
+      <td>5977</td>
+      <td>4415</td>
+    </tr>
+    <tr>
+      <th>France</th>
+      <td>5709</td>
+      <td>66658</td>
+      <td>15366</td>
+      <td>4256</td>
+      <td>4226</td>
+      <td>2500227</td>
+      <td>156498</td>
+      <td>6591029</td>
+      <td>41707</td>
+      <td>1467</td>
+    </tr>
+    <tr>
+      <th>Germany</th>
+      <td>4214</td>
+      <td>78396</td>
+      <td>9913</td>
+      <td>4481</td>
+      <td>5583</td>
+      <td>1576419</td>
+      <td>240825</td>
+      <td>7585555</td>
+      <td>25662</td>
+      <td>3537</td>
+    </tr>
+    <tr>
+      <th>Greece</th>
+      <td>641</td>
+      <td>6335</td>
+      <td>510</td>
+      <td>725</td>
+      <td>611</td>
+      <td>64047</td>
+      <td>6464</td>
+      <td>1069551</td>
+      <td>964</td>
+      <td>1044</td>
+    </tr>
+    <tr>
+      <th>Hungary</th>
+      <td>428</td>
+      <td>5705</td>
+      <td>1573</td>
+      <td>635</td>
+      <td>2327</td>
+      <td>503718</td>
+      <td>23151</td>
+      <td>680979</td>
+      <td>3636</td>
+      <td>721</td>
+    </tr>
+    <tr>
+      <th>Iceland</th>
+      <td>320</td>
+      <td>502</td>
+      <td>0</td>
+      <td>50</td>
+      <td>55</td>
+      <td>56959</td>
+      <td>1</td>
+      <td>41092</td>
+      <td>97</td>
+      <td>181</td>
+    </tr>
+    <tr>
+      <th>Ireland</th>
+      <td>267</td>
+      <td>4362</td>
+      <td>862</td>
+      <td>742</td>
+      <td>1018</td>
+      <td>575823</td>
+      <td>5475</td>
+      <td>435977</td>
+      <td>1933</td>
+      <td>198</td>
+    </tr>
+    <tr>
+      <th>Italy</th>
+      <td>2413</td>
+      <td>28869</td>
+      <td>4177</td>
+      <td>4031</td>
+      <td>948</td>
+      <td>837290</td>
+      <td>94438</td>
+      <td>3811678</td>
+      <td>12931</td>
+      <td>1069</td>
+    </tr>
+    <tr>
+      <th>Latvia</th>
+      <td>200</td>
+      <td>1499</td>
+      <td>220</td>
+      <td>209</td>
+      <td>79</td>
+      <td>96703</td>
+      <td>6430</td>
+      <td>151457</td>
+      <td>1328</td>
+      <td>354</td>
+    </tr>
+    <tr>
+      <th>Liechtenstein</th>
+      <td>1</td>
+      <td>41</td>
+      <td>46</td>
+      <td>2</td>
+      <td>0</td>
+      <td>434</td>
+      <td>44</td>
+      <td>4073</td>
+      <td>28</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <th>Lithuania</th>
+      <td>213</td>
+      <td>1898</td>
+      <td>152</td>
+      <td>433</td>
+      <td>58</td>
+      <td>86913</td>
+      <td>4773</td>
+      <td>246851</td>
+      <td>1044</td>
+      <td>1048</td>
+    </tr>
+    <tr>
+      <th>Luxembourg</th>
+      <td>74</td>
+      <td>506</td>
+      <td>123</td>
+      <td>29</td>
+      <td>61</td>
+      <td>12354</td>
+      <td>2366</td>
+      <td>70365</td>
+      <td>300</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <th>Malta</th>
+      <td>39</td>
+      <td>195</td>
+      <td>0</td>
+      <td>45</td>
+      <td>61</td>
+      <td>7952</td>
+      <td>0</td>
+      <td>24205</td>
+      <td>10</td>
+      <td>13</td>
+    </tr>
+    <tr>
+      <th>Netherlands</th>
+      <td>398</td>
+      <td>8643</td>
+      <td>913</td>
+      <td>678</td>
+      <td>908</td>
+      <td>130927</td>
+      <td>27492</td>
+      <td>1026898</td>
+      <td>10301</td>
+      <td>3013</td>
+    </tr>
+    <tr>
+      <th>North Macedonia</th>
+      <td>57</td>
+      <td>654</td>
+      <td>5</td>
+      <td>146</td>
+      <td>9</td>
+      <td>8497</td>
+      <td>1599</td>
+      <td>66691</td>
+      <td>107</td>
+      <td>38</td>
+    </tr>
+    <tr>
+      <th>Norway</th>
+      <td>901</td>
+      <td>5482</td>
+      <td>146</td>
+      <td>236</td>
+      <td>43</td>
+      <td>383854</td>
+      <td>13309</td>
+      <td>498512</td>
+      <td>7140</td>
+      <td>4561</td>
+    </tr>
+    <tr>
+      <th>Poland</th>
+      <td>1208</td>
+      <td>25925</td>
+      <td>1982</td>
+      <td>3277</td>
+      <td>644</td>
+      <td>1179953</td>
+      <td>81835</td>
+      <td>2295596</td>
+      <td>11003</td>
+      <td>2259</td>
+    </tr>
+    <tr>
+      <th>Portugal</th>
+      <td>660</td>
+      <td>9872</td>
+      <td>699</td>
+      <td>2558</td>
+      <td>519</td>
+      <td>491524</td>
+      <td>9827</td>
+      <td>1118566</td>
+      <td>8588</td>
+      <td>353</td>
+    </tr>
+    <tr>
+      <th>Romania</th>
+      <td>408</td>
+      <td>5982</td>
+      <td>682</td>
+      <td>2021</td>
+      <td>531</td>
+      <td>167563</td>
+      <td>26264</td>
+      <td>703973</td>
+      <td>2583</td>
+      <td>260</td>
+    </tr>
+    <tr>
+      <th>Serbia</th>
+      <td>154</td>
+      <td>2445</td>
+      <td>108</td>
+      <td>717</td>
+      <td>315</td>
+      <td>50810</td>
+      <td>6721</td>
+      <td>399048</td>
+      <td>1533</td>
+      <td>473</td>
+    </tr>
+    <tr>
+      <th>Slovakia</th>
+      <td>468</td>
+      <td>4207</td>
+      <td>630</td>
+      <td>408</td>
+      <td>203</td>
+      <td>306653</td>
+      <td>23472</td>
+      <td>473734</td>
+      <td>2257</td>
+      <td>80</td>
+    </tr>
+    <tr>
+      <th>Slovenia</th>
+      <td>103</td>
+      <td>1370</td>
+      <td>121</td>
+      <td>177</td>
+      <td>32</td>
+      <td>63098</td>
+      <td>6869</td>
+      <td>245535</td>
+      <td>916</td>
+      <td>76</td>
+    </tr>
+    <tr>
+      <th>Spain</th>
+      <td>1393</td>
+      <td>24678</td>
+      <td>3629</td>
+      <td>6823</td>
+      <td>1589</td>
+      <td>718823</td>
+      <td>43013</td>
+      <td>3648743</td>
+      <td>2870</td>
+      <td>415</td>
+    </tr>
+    <tr>
+      <th>Sweden</th>
+      <td>964</td>
+      <td>9870</td>
+      <td>131</td>
+      <td>1301</td>
+      <td>106</td>
+      <td>229698</td>
+      <td>24817</td>
+      <td>952113</td>
+      <td>3257</td>
+      <td>1879</td>
+    </tr>
+    <tr>
+      <th>Switzerland</th>
+      <td>440</td>
+      <td>8253</td>
+      <td>1396</td>
+      <td>682</td>
+      <td>330</td>
+      <td>205212</td>
+      <td>53554</td>
+      <td>806146</td>
+      <td>2128</td>
+      <td>1207</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>✔  Summary table saved → C:\Users\Paraskevi Tsoumani\miraca_exposure_database\Final\exposure_summary_table.xlsx
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="section-4-bouquet-of-pies-paper-figure">
+<h2>Section 4 – Bouquet of Pies (paper figure)<a class="headerlink" href="#section-4-bouquet-of-pies-paper-figure" title="Link to this heading">#</a></h2>
+<p>2-column × 5-row layout. Each pie shows the Europe-wide share of object types for one network.
+Saved as <code class="docutils literal notranslate"><span class="pre">bouquet_of_pies.png</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib</span>
+<span class="n">matplotlib</span><span class="o">.</span><span class="n">rcParams</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
+    <span class="s2">&quot;font.family&quot;</span><span class="p">:</span> <span class="s2">&quot;Arial&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;font.sans-serif&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;Arial&quot;</span><span class="p">],</span>
+    <span class="s2">&quot;axes.titleweight&quot;</span><span class="p">:</span> <span class="s2">&quot;bold&quot;</span><span class="p">,</span>
+<span class="p">})</span>
+
+<span class="c1"># ── Short label mapping for long names ────────────────────────────────────────</span>
+<span class="n">LABEL_SHORT</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;Other roads&quot;</span><span class="p">:</span>           <span class="s2">&quot;Other roads&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Tertiary roads&quot;</span><span class="p">:</span>        <span class="s2">&quot;Tertiary&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Secondary roads&quot;</span><span class="p">:</span>       <span class="s2">&quot;Secondary&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Primary Roads&quot;</span><span class="p">:</span>         <span class="s2">&quot;Primary&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;Motorways and Trunks&quot;</span><span class="p">:</span>  <span class="s2">&quot;Motorways&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;communications_tower&quot;</span><span class="p">:</span>  <span class="s2">&quot;comm_tower&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;catenary_mast&quot;</span><span class="p">:</span>         <span class="s2">&quot;catenary&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;minor_line&quot;</span><span class="p">:</span>            <span class="s2">&quot;minor_line&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">get_europe_totals</span><span class="p">(</span><span class="n">network</span><span class="p">):</span>
+    <span class="n">df</span>   <span class="o">=</span> <span class="n">all_tables</span><span class="p">[</span><span class="n">network</span><span class="p">]</span>
+    <span class="n">cols</span> <span class="o">=</span> <span class="p">[</span><span class="n">c</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span> <span class="k">if</span> <span class="n">c</span> <span class="o">!=</span> <span class="s2">&quot;TOTAL&quot;</span><span class="p">]</span>
+    <span class="n">tot</span>  <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">cols</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">tot</span><span class="p">[</span><span class="n">tot</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">]</span>
+
+<span class="n">networks_avail</span> <span class="o">=</span> <span class="p">[</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">NETWORKS</span> <span class="k">if</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">all_tables</span><span class="p">]</span>
+<span class="n">MAX_SLICES</span> <span class="o">=</span> <span class="mi">8</span>
+
+<span class="n">NCOLS</span> <span class="o">=</span> <span class="mi">3</span>
+<span class="n">NROWS</span> <span class="o">=</span> <span class="o">-</span><span class="p">(</span><span class="o">-</span><span class="nb">len</span><span class="p">(</span><span class="n">networks_avail</span><span class="p">)</span> <span class="o">//</span> <span class="n">NCOLS</span><span class="p">)</span>
+
+<span class="c1"># ── BIGGER figure so fonts are readable ───────────────────────────────────────</span>
+<span class="n">FIG_W</span> <span class="o">=</span> <span class="mf">16.5</span>
+<span class="n">FIG_H</span> <span class="o">=</span> <span class="n">NROWS</span> <span class="o">+</span> <span class="mi">9</span>
+
+<span class="n">fig</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="n">FIG_W</span><span class="p">,</span> <span class="n">FIG_H</span><span class="p">),</span> <span class="n">facecolor</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">)</span>
+<span class="c1"># fig.text(0.5, 0.99,</span>
+<span class="c1">#          &quot;Critical Infrastructure Exposure Database\nEurope-wide feature composition by network&quot;,</span>
+<span class="c1">#          ha=&quot;center&quot;, va=&quot;top&quot;, fontsize=14, fontweight=&quot;bold&quot;, color=&quot;#1F3864&quot;)</span>
+
+<span class="n">cell_w</span>  <span class="o">=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">NCOLS</span>
+<span class="n">cell_h</span>  <span class="o">=</span> <span class="p">(</span><span class="n">FIG_H</span> <span class="o">-</span> <span class="mf">0.8</span><span class="p">)</span> <span class="o">/</span> <span class="n">FIG_H</span> <span class="o">/</span> <span class="n">NROWS</span>
+<span class="n">pie_w</span>   <span class="o">=</span> <span class="mf">0.18</span>
+<span class="n">pie_h</span>   <span class="o">=</span> <span class="n">pie_w</span> <span class="o">*</span> <span class="p">(</span><span class="n">FIG_W</span> <span class="o">/</span> <span class="n">FIG_H</span><span class="p">)</span>
+<span class="n">leg_w</span>   <span class="o">=</span> <span class="n">cell_w</span> <span class="o">-</span> <span class="n">pie_w</span> <span class="o">-</span> <span class="mf">0.01</span>
+<span class="n">pad_x</span>   <span class="o">=</span> <span class="mf">0.015</span>
+<span class="n">pad_y</span>   <span class="o">=</span> <span class="mf">0.03</span>
+
+<span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">network</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">networks_avail</span><span class="p">):</span>
+    <span class="n">row_i</span> <span class="o">=</span> <span class="n">idx</span> <span class="o">//</span> <span class="n">NCOLS</span>
+    <span class="n">col_i</span> <span class="o">=</span> <span class="n">idx</span>  <span class="o">%</span>  <span class="n">NCOLS</span>
+
+    <span class="n">totals</span> <span class="o">=</span> <span class="n">get_europe_totals</span><span class="p">(</span><span class="n">network</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">totals</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">MAX_SLICES</span><span class="p">:</span>
+        <span class="n">totals</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span>
+            <span class="n">totals</span><span class="o">.</span><span class="n">iloc</span><span class="p">[:</span><span class="n">MAX_SLICES</span><span class="p">],</span>
+            <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span><span class="s2">&quot;Other&quot;</span><span class="p">:</span> <span class="n">totals</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">MAX_SLICES</span><span class="p">:]</span><span class="o">.</span><span class="n">sum</span><span class="p">()})</span>
+        <span class="p">])</span>
+
+    <span class="c1"># Shorten labels</span>
+    <span class="n">short_index</span> <span class="o">=</span> <span class="p">[</span><span class="n">LABEL_SHORT</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">lbl</span><span class="p">,</span> <span class="n">lbl</span><span class="p">)</span> <span class="k">for</span> <span class="n">lbl</span> <span class="ow">in</span> <span class="n">totals</span><span class="o">.</span><span class="n">index</span><span class="p">]</span>
+    <span class="n">totals</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="n">short_index</span>
+
+    <span class="n">colors</span> <span class="o">=</span> <span class="n">PALETTE</span><span class="p">[:</span><span class="nb">len</span><span class="p">(</span><span class="n">totals</span><span class="p">)]</span>
+    <span class="n">grand</span>  <span class="o">=</span> <span class="n">totals</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+
+    <span class="c1">#title_frac = 0.8 / FIG_H</span>
+    <span class="n">row_bottom</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">title_frac</span> <span class="o">-</span> <span class="p">(</span><span class="n">row_i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="n">cell_h</span>
+    <span class="n">pie_left</span>   <span class="o">=</span> <span class="n">col_i</span> <span class="o">*</span> <span class="n">cell_w</span> <span class="o">+</span> <span class="n">pad_x</span>
+    <span class="n">pie_bottom</span> <span class="o">=</span> <span class="n">row_bottom</span> <span class="o">+</span> <span class="p">(</span><span class="n">cell_h</span> <span class="o">-</span> <span class="n">pie_h</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span>
+
+    <span class="n">ax_pie</span> <span class="o">=</span> <span class="n">fig</span><span class="o">.</span><span class="n">add_axes</span><span class="p">([</span><span class="n">pie_left</span><span class="p">,</span> <span class="n">pie_bottom</span><span class="p">,</span> <span class="n">pie_w</span><span class="p">,</span> <span class="n">pie_h</span><span class="p">])</span>
+    <span class="n">wedges</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">ax_pie</span><span class="o">.</span><span class="n">pie</span><span class="p">(</span>
+        <span class="n">totals</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">colors</span><span class="o">=</span><span class="n">colors</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">startangle</span><span class="o">=</span><span class="mi">90</span><span class="p">,</span>
+        <span class="n">autopct</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+        <span class="n">wedgeprops</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;edgecolor&quot;</span><span class="p">:</span> <span class="s2">&quot;white&quot;</span><span class="p">,</span> <span class="s2">&quot;linewidth&quot;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">},</span>
+    <span class="p">)</span>
+    <span class="n">ax_pie</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s2">&quot;equal&quot;</span><span class="p">)</span>
+
+    <span class="n">leg_left</span>   <span class="o">=</span> <span class="n">pie_left</span> <span class="o">+</span> <span class="n">pie_w</span> <span class="o">+</span> <span class="mf">0.004</span>
+    <span class="n">leg_bottom</span> <span class="o">=</span> <span class="n">row_bottom</span> <span class="o">+</span> <span class="n">pad_y</span>
+    <span class="n">leg_height</span> <span class="o">=</span> <span class="n">cell_h</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">pad_y</span>
+
+    <span class="n">ax_leg</span> <span class="o">=</span> <span class="n">fig</span><span class="o">.</span><span class="n">add_axes</span><span class="p">([</span><span class="n">leg_left</span><span class="p">,</span> <span class="n">leg_bottom</span><span class="p">,</span> <span class="n">leg_w</span> <span class="o">-</span> <span class="mf">0.015</span><span class="p">,</span> <span class="n">leg_height</span><span class="p">])</span>
+    <span class="n">ax_leg</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s2">&quot;off&quot;</span><span class="p">)</span>
+
+    <span class="n">legend_labels</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">lbl</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">v</span><span class="o">/</span><span class="n">grand</span><span class="o">*</span><span class="mi">100</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%)&quot;</span>
+        <span class="k">for</span> <span class="n">lbl</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">totals</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">totals</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
+    <span class="p">]</span>
+    <span class="n">leg</span> <span class="o">=</span> <span class="n">ax_leg</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span>
+        <span class="n">wedges</span><span class="p">,</span> <span class="n">legend_labels</span><span class="p">,</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">&quot;upper left&quot;</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="o">-</span><span class="mf">0.2</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">14.5</span><span class="p">,</span>
+        <span class="n">frameon</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">framealpha</span><span class="o">=</span><span class="mf">0.95</span><span class="p">,</span>
+        <span class="n">edgecolor</span><span class="o">=</span><span class="s2">&quot;#cccccc&quot;</span><span class="p">,</span> <span class="n">fancybox</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+        <span class="n">handlelength</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">handleheight</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span>
+        <span class="n">borderpad</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">labelspacing</span><span class="o">=</span><span class="mf">0.30</span><span class="p">,</span>
+        <span class="n">title</span><span class="o">=</span><span class="n">network</span><span class="p">,</span>
+        <span class="n">title_fontsize</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">leg</span><span class="o">.</span><span class="n">get_title</span><span class="p">()</span><span class="o">.</span><span class="n">set_fontweight</span><span class="p">(</span><span class="s2">&quot;bold&quot;</span><span class="p">)</span>
+    <span class="n">leg</span><span class="o">.</span><span class="n">get_title</span><span class="p">()</span><span class="o">.</span><span class="n">set_color</span><span class="p">(</span><span class="s2">&quot;#1F3864&quot;</span><span class="p">)</span>
+    <span class="n">leg</span><span class="o">.</span><span class="n">get_title</span><span class="p">()</span><span class="o">.</span><span class="n">set_ha</span><span class="p">(</span><span class="s2">&quot;left&quot;</span><span class="p">)</span>
+
+<span class="n">out_pie</span> <span class="o">=</span> <span class="n">OUTPUT_DIR</span> <span class="o">/</span> <span class="s2">&quot;bouquet_of_pies.png&quot;</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out_pie</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">300</span><span class="p">,</span> <span class="n">bbox_inches</span><span class="o">=</span><span class="s2">&quot;tight&quot;</span><span class="p">,</span> <span class="n">facecolor</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;✔  Saved at 300 dpi → </span><span class="si">{</span><span class="n">out_pie</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../../../_images/bdcf52b1c48a5a30c4e0f90cffa5a610a09c142c83355d3e2eaa6d6db112afe4.png" src="../../../_images/bdcf52b1c48a5a30c4e0f90cffa5a610a09c142c83355d3e2eaa6d6db112afe4.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>✔  Saved at 300 dpi → C:\Users\Paraskevi Tsoumani\miraca_exposure_database\Final\bouquet_of_pies.png
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="section-5-stacked-bar-charts-feature-counts-by-country">
+<h2>Section 5 – Stacked bar charts: feature counts by country<a class="headerlink" href="#section-5-stacked-bar-charts-feature-counts-by-country" title="Link to this heading">#</a></h2>
+<p>One chart per network. Bars are stacked by object type. Saved as <code class="docutils literal notranslate"><span class="pre">bar_{network}.png</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">network</span><span class="p">,</span> <span class="n">df</span> <span class="ow">in</span> <span class="n">all_tables</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="n">plot_df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;TOTAL&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="nb">min</span><span class="p">(</span><span class="mi">35</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)))</span>
+    <span class="k">if</span> <span class="n">plot_df</span><span class="o">.</span><span class="n">empty</span> <span class="ow">or</span> <span class="n">plot_df</span><span class="o">.</span><span class="n">values</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">continue</span>
+
+    <span class="c1"># Clean country labels</span>
+    <span class="n">plot_df</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="n">plot_df</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;^[A-Z]</span><span class="si">{2}</span><span class="s2"> – &quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="n">regex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">plot_df</span><span class="p">)</span> <span class="o">*</span> <span class="mf">0.32</span><span class="p">)))</span>
+    <span class="n">plot_df</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+        <span class="n">kind</span><span class="o">=</span><span class="s2">&quot;barh&quot;</span><span class="p">,</span> <span class="n">stacked</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">PALETTE</span><span class="p">[:</span><span class="nb">len</span><span class="p">(</span><span class="n">plot_df</span><span class="o">.</span><span class="n">columns</span><span class="p">)],</span>
+        <span class="n">width</span><span class="o">=</span><span class="mf">0.78</span><span class="p">,</span> <span class="n">edgecolor</span><span class="o">=</span><span class="s2">&quot;none&quot;</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">network</span><span class="si">}</span><span class="s2"> – Features by country and object type&quot;</span><span class="p">,</span>
+                 <span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">fontweight</span><span class="o">=</span><span class="s2">&quot;bold&quot;</span><span class="p">,</span> <span class="n">pad</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;#1F3864&quot;</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;Number of features&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">xaxis</span><span class="o">.</span><span class="n">set_major_formatter</span><span class="p">(</span><span class="n">mticker</span><span class="o">.</span><span class="n">FuncFormatter</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">,</span><span class="n">_</span><span class="p">:</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">))</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">tick_params</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="s2">&quot;y&quot;</span><span class="p">,</span> <span class="n">labelsize</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[</span><span class="s2">&quot;left&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">tick_params</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="s2">&quot;y&quot;</span><span class="p">,</span> <span class="n">length</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">&quot;Object type&quot;</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mf">1.01</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="n">loc</span><span class="o">=</span><span class="s2">&quot;upper left&quot;</span><span class="p">,</span>
+              <span class="n">fontsize</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">title_fontsize</span><span class="o">=</span><span class="mi">9</span><span class="p">,</span> <span class="n">frameon</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">edgecolor</span><span class="o">=</span><span class="s2">&quot;#dddddd&quot;</span><span class="p">)</span>
+    
+    <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">OUTPUT_DIR</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">&quot;bar_</span><span class="si">{</span><span class="n">network</span><span class="si">}</span><span class="s2">.png&quot;</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">bbox_inches</span><span class="o">=</span><span class="s2">&quot;tight&quot;</span><span class="p">,</span> <span class="n">facecolor</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  Saved: </span><span class="si">{</span><span class="n">out</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../../../_images/e2d49a3843182a09aebc9e6e42101ac8d0b92737fc7de372df438a554075bc89.png" src="../../../_images/e2d49a3843182a09aebc9e6e42101ac8d0b92737fc7de372df438a554075bc89.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Education.png
+</pre></div>
+</div>
+<img alt="../../../_images/fd231200d9edb207ce825d262525886a6c322981f5c06c75ecff5f3f837502ea.png" src="../../../_images/fd231200d9edb207ce825d262525886a6c322981f5c06c75ecff5f3f837502ea.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Healthcare.png
+</pre></div>
+</div>
+<img alt="../../../_images/24f5f19456f337dc29f9380705db08c037fe9fc948282ef1271224f43b623214.png" src="../../../_images/24f5f19456f337dc29f9380705db08c037fe9fc948282ef1271224f43b623214.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Airports.png
+</pre></div>
+</div>
+<img alt="../../../_images/19d613ee3a6559f260f3de770f9c690f91f95b34941286d2dbc77181d6f6866c.png" src="../../../_images/19d613ee3a6559f260f3de770f9c690f91f95b34941286d2dbc77181d6f6866c.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Ports.png
+</pre></div>
+</div>
+<img alt="../../../_images/17e50b849abec7675782aea7bafd53117266f878758e9fed8ba652d48cfa67e3.png" src="../../../_images/17e50b849abec7675782aea7bafd53117266f878758e9fed8ba652d48cfa67e3.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Roadway.png
+</pre></div>
+</div>
+<img alt="../../../_images/603e5d6fa77d252feaed9c28708845224736db46c9867b2c4ce64dcc21b2c79e.png" src="../../../_images/603e5d6fa77d252feaed9c28708845224736db46c9867b2c4ce64dcc21b2c79e.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Railway.png
+</pre></div>
+</div>
+<img alt="../../../_images/ea60fdfc591a7617289198df283f2a6455c4053eef6ccb28046d2021d3588fe7.png" src="../../../_images/ea60fdfc591a7617289198df283f2a6455c4053eef6ccb28046d2021d3588fe7.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Telecom.png
+</pre></div>
+</div>
+<img alt="../../../_images/b1b50b37398b39ef1b212bb4282f9b4dd52ee0db9ded7a722cb47710474b3844.png" src="../../../_images/b1b50b37398b39ef1b212bb4282f9b4dd52ee0db9ded7a722cb47710474b3844.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Power.png
+</pre></div>
+</div>
+<img alt="../../../_images/46f3ac6004b94d8ea3ebeaa8bb21489b7482fd59ee09ddf6bc861b0edc6a2772.png" src="../../../_images/46f3ac6004b94d8ea3ebeaa8bb21489b7482fd59ee09ddf6bc861b0edc6a2772.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Gas.png
+</pre></div>
+</div>
+<img alt="../../../_images/5b09fd6c69a0d7a5a53218bca0b08f15d9ab8128aef6de8e848327b48145b39a.png" src="../../../_images/5b09fd6c69a0d7a5a53218bca0b08f15d9ab8128aef6de8e848327b48145b39a.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: bar_Oil.png
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="section-6-heatmap-country-network-overview">
+<h2>Section 6 – Heatmap: Country × Network overview<a class="headerlink" href="#section-6-heatmap-country-network-overview" title="Link to this heading">#</a></h2>
+<p>Colour encodes relative intensity (normalised per network so all networks are comparable).
+Numbers show actual feature counts. Saved as <code class="docutils literal notranslate"><span class="pre">heatmap_country_network.png</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">summary_heat</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="n">net</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">&quot;TOTAL&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">net</span><span class="p">,</span> <span class="n">df</span> <span class="ow">in</span> <span class="n">all_tables</span><span class="o">.</span><span class="n">items</span><span class="p">()</span>
+<span class="p">})</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+<span class="n">summary_heat</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="n">summary_heat</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;^[A-Z]</span><span class="si">{2}</span><span class="s2"> – &quot;</span><span class="p">,</span><span class="s2">&quot;&quot;</span><span class="p">,</span><span class="n">regex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">summary_heat</span> <span class="o">=</span> <span class="n">summary_heat</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
+
+<span class="n">norm_heat</span> <span class="o">=</span> <span class="n">summary_heat</span><span class="o">.</span><span class="n">div</span><span class="p">(</span><span class="n">summary_heat</span><span class="o">.</span><span class="n">max</span><span class="p">())</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">13</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">summary_heat</span><span class="p">)</span><span class="o">*</span><span class="mf">0.30</span><span class="p">)))</span>
+<span class="n">im</span> <span class="o">=</span> <span class="n">ax</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">norm_heat</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">aspect</span><span class="o">=</span><span class="s2">&quot;auto&quot;</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">&quot;Blues&quot;</span><span class="p">)</span>
+
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xticks</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">summary_heat</span><span class="o">.</span><span class="n">columns</span><span class="p">)))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xticklabels</span><span class="p">(</span><span class="n">summary_heat</span><span class="o">.</span><span class="n">columns</span><span class="p">,</span> <span class="n">rotation</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s2">&quot;right&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">fontweight</span><span class="o">=</span><span class="s2">&quot;bold&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_yticks</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">summary_heat</span><span class="o">.</span><span class="n">index</span><span class="p">)))</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_yticklabels</span><span class="p">(</span><span class="n">summary_heat</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">summary_heat</span><span class="o">.</span><span class="n">index</span><span class="p">)):</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">summary_heat</span><span class="o">.</span><span class="n">columns</span><span class="p">)):</span>
+        <span class="n">val</span> <span class="o">=</span> <span class="n">summary_heat</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">i</span><span class="p">,</span><span class="n">j</span><span class="p">]</span>
+        <span class="k">if</span> <span class="n">val</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">j</span><span class="p">,</span> <span class="n">i</span><span class="p">,</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">val</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">,</span> <span class="n">va</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">,</span>
+                    <span class="n">fontsize</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span>
+                    <span class="n">color</span><span class="o">=</span><span class="s2">&quot;white&quot;</span> <span class="k">if</span> <span class="n">norm_heat</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">i</span><span class="p">,</span><span class="n">j</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mf">0.6</span> <span class="k">else</span> <span class="s2">&quot;#1F3864&quot;</span><span class="p">)</span>
+
+<span class="c1">#ax.set_title(&quot;Total features per Country × Network&quot;,</span>
+             <span class="c1">#fontsize=13, fontweight=&quot;bold&quot;, pad=10, color=&quot;#1F3864&quot;)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">colorbar</span><span class="p">(</span><span class="n">im</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Relative intensity (per network)&quot;</span><span class="p">,</span> <span class="n">shrink</span><span class="o">=</span><span class="mf">0.4</span><span class="p">,</span> <span class="n">pad</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+
+
+<span class="c1"># Black border around the whole heatmap</span>
+<span class="k">for</span> <span class="n">spine</span> <span class="ow">in</span> <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="o">.</span><span class="n">values</span><span class="p">():</span>
+    <span class="n">spine</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">spine</span><span class="o">.</span><span class="n">set_edgecolor</span><span class="p">(</span><span class="s2">&quot;grey&quot;</span><span class="p">)</span>
+    <span class="n">spine</span><span class="o">.</span><span class="n">set_linewidth</span><span class="p">(</span><span class="mf">1.2</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">out_hm</span> <span class="o">=</span> <span class="n">OUTPUT_DIR</span> <span class="o">/</span> <span class="s2">&quot;heatmap_country_network.png&quot;</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out_hm</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">bbox_inches</span><span class="o">=</span><span class="s2">&quot;tight&quot;</span><span class="p">,</span> <span class="n">facecolor</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;✔  Saved → </span><span class="si">{</span><span class="n">out_hm</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../../../_images/577be5bb4cc4802a91c90fd20f4540251bbe082aaa6d8f2e1eb745645a4bea01.png" src="../../../_images/577be5bb4cc4802a91c90fd20f4540251bbe082aaa6d8f2e1eb745645a4bea01.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>✔  Saved → C:\Users\Paraskevi Tsoumani\miraca_exposure_database\Final\heatmap_country_network.png
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="section-7-top-countries-per-network">
+<h2>Section 7 – Top countries per network<a class="headerlink" href="#section-7-top-countries-per-network" title="Link to this heading">#</a></h2>
+<p>Horizontal bar chart showing the <strong>top 15 countries</strong> by total feature count for each network.
+Clean, minimal style — ready to paste directly into a paper.
+Saved as <code class="docutils literal notranslate"><span class="pre">topN_{network}.png</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">TOP_N</span> <span class="o">=</span> <span class="mi">15</span>
+
+<span class="k">for</span> <span class="n">network</span><span class="p">,</span> <span class="n">df</span> <span class="ow">in</span> <span class="n">all_tables</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="n">top</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">&quot;TOTAL&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="n">TOP_N</span><span class="p">)</span><span class="o">.</span><span class="n">sort_values</span><span class="p">()</span>
+    <span class="n">labels</span> <span class="o">=</span> <span class="n">top</span><span class="o">.</span><span class="n">index</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;^[A-Z]</span><span class="si">{2}</span><span class="s2"> – &quot;</span><span class="p">,</span><span class="s2">&quot;&quot;</span><span class="p">,</span><span class="n">regex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">color</span>  <span class="o">=</span> <span class="n">NET_COLOR</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">network</span><span class="p">,</span> <span class="s2">&quot;#2E86AB&quot;</span><span class="p">)</span>
+
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mf">4.5</span><span class="p">))</span>
+    <span class="n">bars</span> <span class="o">=</span> <span class="n">ax</span><span class="o">.</span><span class="n">barh</span><span class="p">(</span><span class="n">labels</span><span class="p">,</span> <span class="n">top</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">color</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.88</span><span class="p">,</span>
+                   <span class="n">edgecolor</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.4</span><span class="p">)</span>
+
+    <span class="c1"># Value labels at end of each bar</span>
+    <span class="k">for</span> <span class="n">bar</span><span class="p">,</span> <span class="n">val</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">bars</span><span class="p">,</span> <span class="n">top</span><span class="o">.</span><span class="n">values</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">bar</span><span class="o">.</span><span class="n">get_width</span><span class="p">()</span> <span class="o">+</span> <span class="n">top</span><span class="o">.</span><span class="n">values</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="o">*</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">bar</span><span class="o">.</span><span class="n">get_y</span><span class="p">()</span> <span class="o">+</span> <span class="n">bar</span><span class="o">.</span><span class="n">get_height</span><span class="p">()</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span>
+                <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">val</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">va</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s2">&quot;left&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;#333333&quot;</span><span class="p">)</span>
+
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;Total features&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">network</span><span class="si">}</span><span class="s2"> – Top </span><span class="si">{</span><span class="n">TOP_N</span><span class="si">}</span><span class="s2"> countries by feature count&quot;</span><span class="p">,</span>
+                 <span class="n">fontsize</span><span class="o">=</span><span class="mi">11</span><span class="p">,</span> <span class="n">fontweight</span><span class="o">=</span><span class="s2">&quot;bold&quot;</span><span class="p">,</span> <span class="n">pad</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;#1F3864&quot;</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">xaxis</span><span class="o">.</span><span class="n">set_major_formatter</span><span class="p">(</span><span class="n">mticker</span><span class="o">.</span><span class="n">FuncFormatter</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">,</span><span class="n">_</span><span class="p">:</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">))</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">tick_params</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="s2">&quot;y&quot;</span><span class="p">,</span> <span class="n">labelsize</span><span class="o">=</span><span class="mi">9</span><span class="p">,</span> <span class="n">length</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[</span><span class="s2">&quot;left&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[</span><span class="s2">&quot;top&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[</span><span class="s2">&quot;right&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">top</span><span class="o">.</span><span class="n">values</span><span class="o">.</span><span class="n">max</span><span class="p">()</span> <span class="o">*</span> <span class="mf">1.15</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">OUTPUT_DIR</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">&quot;topN_</span><span class="si">{</span><span class="n">network</span><span class="si">}</span><span class="s2">.png&quot;</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">bbox_inches</span><span class="o">=</span><span class="s2">&quot;tight&quot;</span><span class="p">,</span> <span class="n">facecolor</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">)</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  Saved: </span><span class="si">{</span><span class="n">out</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../../../_images/ce42c0f06916cc603f171352bb87a5606b5d2f7df8e6ae6e6e179286f3945265.png" src="../../../_images/ce42c0f06916cc603f171352bb87a5606b5d2f7df8e6ae6e6e179286f3945265.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Education.png
+</pre></div>
+</div>
+<img alt="../../../_images/04c8990cc540062708ef9b997dafd6d1a1290922401d04af0b26e2433806db20.png" src="../../../_images/04c8990cc540062708ef9b997dafd6d1a1290922401d04af0b26e2433806db20.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Healthcare.png
+</pre></div>
+</div>
+<img alt="../../../_images/871dc425415c56178db390449a99202d1f77b761a45e1b5d7abd5e3a091c85cf.png" src="../../../_images/871dc425415c56178db390449a99202d1f77b761a45e1b5d7abd5e3a091c85cf.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Airports.png
+</pre></div>
+</div>
+<img alt="../../../_images/ebb8a2b515ad30af4ae868278aa8db6e20e0e308e040826c131ce6a403ef6e9b.png" src="../../../_images/ebb8a2b515ad30af4ae868278aa8db6e20e0e308e040826c131ce6a403ef6e9b.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Ports.png
+</pre></div>
+</div>
+<img alt="../../../_images/968e57b2f766c4371956d6dab6e73c52e64a3479a372055c4b482c969004651b.png" src="../../../_images/968e57b2f766c4371956d6dab6e73c52e64a3479a372055c4b482c969004651b.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Roadway.png
+</pre></div>
+</div>
+<img alt="../../../_images/97d6fd20ce99c044ac345b5daf1467dcc9f6feb396ab2d6f2fa618a7792edb53.png" src="../../../_images/97d6fd20ce99c044ac345b5daf1467dcc9f6feb396ab2d6f2fa618a7792edb53.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Railway.png
+</pre></div>
+</div>
+<img alt="../../../_images/b8b1b37cfc49ec6293f034cfbed8ba3f040e89a9b2764d605b3c106f6cefd171.png" src="../../../_images/b8b1b37cfc49ec6293f034cfbed8ba3f040e89a9b2764d605b3c106f6cefd171.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Telecom.png
+</pre></div>
+</div>
+<img alt="../../../_images/45da175d2d647ff29d8bfb71e8a6ad33013ee426c300e878948d78eac6db129d.png" src="../../../_images/45da175d2d647ff29d8bfb71e8a6ad33013ee426c300e878948d78eac6db129d.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Power.png
+</pre></div>
+</div>
+<img alt="../../../_images/d312af3cbd5ed1cb42736987a1d3c47797f3430de3cfbfbbe5cda2737403d06a.png" src="../../../_images/d312af3cbd5ed1cb42736987a1d3c47797f3430de3cfbfbbe5cda2737403d06a.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Gas.png
+</pre></div>
+</div>
+<img alt="../../../_images/7c6d53d52c5bebfaae287c9c5716f5624b445b6a59d70b7dbf201bcd3df85378.png" src="../../../_images/7c6d53d52c5bebfaae287c9c5716f5624b445b6a59d70b7dbf201bcd3df85378.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Saved: topN_Oil.png
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./background/Exposure_Miraca/book"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-0-setup">Section 0 – Setup</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-1-load-data">Section 1 – Load data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-2-summary-table-country-network">Section 2 – Summary table: Country × Network</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-4-bouquet-of-pies-paper-figure">Section 4 – Bouquet of Pies (paper figure)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-5-stacked-bar-charts-feature-counts-by-country">Section 5 – Stacked bar charts: feature counts by country</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-6-heatmap-country-network-overview">Section 6 – Heatmap: Country × Network overview</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#section-7-top-countries-per-network">Section 7 – Top countries per network</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By MIRACA
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,1109 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Uncertainty and Sensitivity of Critical Infrastructure Risk Assessments &#8212; MIRACA Technical Workbench</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- So that users can add custom icons -->
+  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+
+    <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../../../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../../../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'background/Uncertainty-Modelling/book/Notebook Uncertainty Modelling';</script>
+    <link rel="icon" href="../../../_static/favicon.ico"/>
+    <link rel="author" title="About these documents" href="../../../about.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="prev" title="Summary" href="../../AdaptationModelling/book/04_results_summary.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt="MIRACA Technical Workbench - Home"/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="MIRACA Technical Workbench - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../../../intro.html">
+                    Welcome to the MIRACA Book
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">About</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../about.html">The MIRACA Project</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../mission_adaptation.html">EU Mission on Adaptation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../setup.html">How to Start</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">The MIRACA Approach</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../riskassessment/miraca_approach.html">Description of the Framework</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../riskassessment/example.html">Example: Belgium Road Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../riskassessment/AssetRiskModelling/book/risk_assessment_belgium.html">Climate Risk Assessment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../riskassessment/Systemic-Economic-Impact/book/systemic_impacts_belgium.html">Systemic Economic Impacts</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Use Cases</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/introduction.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC1/book/TENT_corridors_disruption_analysis.html">Use Case 1 - Flooding and Windstorms in the TEN-T corridor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC2/book/Use_Case_2_Risk.html">Use Case 2 - Wildfires in Catalonia</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC3/book/Use_Case_3.html">Use Case 3 - Flooding in Zuid-Holland</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC4/book/Use%20Case%204%20Notebook.html">Use Case 4 - Flooding &amp; Earthquakes in Greece</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../usecases/UC5/book/Use_Case_5_v1.html">Use Case 5 - Flooding &amp; Landslides in Slovenia</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Technical Background</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../Exposure_Miraca/book/intro.html">Exposure Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../Vulnerability/book/intro.html">Vulnerability Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../Vulnerability/book/Vulnerability_workbench.html">Explore the Vulnerability Database</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../CBAmodelling/book/miraca_cba.html">Cost-Benefit Analysis</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation Model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/Air_Flow_Assignment.html">Air Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/IWW_Flow_Assignment.html">Inland Waterways Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/Maritime_Flow_Assignment.html">Maritime Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/Rail_Flow_Assignment.html">Railway Flow Visualisation by Country</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../Transport-Flows-Allocation/book/Road_Flow_Assignment.html">Road Flow Visualisation by Country</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../AdaptationModelling/book/introduction.html">Adaptation Strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../AdaptationModelling/book/01_direct_damages_baseline.html">Direct Damages</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../AdaptationModelling/book/02_indirect_damages_baseline.html">Indirect Losses</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../AdaptationModelling/book/03_batch_process_adaptations.html">Cost of Adaptation Strategies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../AdaptationModelling/book/04_results_summary.html">Avoided Damages and Adaptation Costs</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Uncertainty Modelling</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/miracaEU/miraca-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/miracaEU/miraca-book/issues/new?title=Issue%20on%20page%20%2Fbackground/Uncertainty-Modelling/book/Notebook Uncertainty Modelling.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../../../_sources/background/Uncertainty-Modelling/book/Notebook Uncertainty Modelling.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Uncertainty and Sensitivity of Critical Infrastructure Risk Assessments</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#setup">1. Setup</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#setting-the-scope">Setting the Scope</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-data">2. The Data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-uncertainty-factors">3. The Uncertainty Factors</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#running-the-experiments">4. Running the Experiments</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-uncertain-is-the-expected-annual-damage">5. How Uncertain Is the Expected Annual Damage?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-drives-the-uncertainty">6. What Drives the Uncertainty?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#additional-sources-of-uncertainty">7. Additional Sources of Uncertainty</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="uncertainty-and-sensitivity-of-critical-infrastructure-risk-assessments">
+<h1>Uncertainty and Sensitivity of Critical Infrastructure Risk Assessments<a class="headerlink" href="#uncertainty-and-sensitivity-of-critical-infrastructure-risk-assessments" title="Link to this heading">#</a></h1>
+<p>Risk assessments for critical infrastructure, especially at a continental scale, come with significant uncertainties, stemming for instance from incomplete data, modelling assumptions and uncertainties regarding climate change.</p>
+<p><strong>Uncertainty analysis</strong> helps to understand the range of plausible risk outcomes by rerunning the risk model under various assumptions. For this, all parameters with a known range are varied within this range.</p>
+<p><strong>Sensitivity analysis</strong> attributes the spread of the output to the input parameters. This way it helps to understand where uncertainty is coming from and how it can be reduced in future risk assessments.</p>
+<p>This notebook illustrates the uncertainty and sensitivity analysis carried out within MIRACA using the multi-hazard risk to the railway, the power grid and hospitals in Greece as an example.</p>
+<p>The MIRACA risk model estimates the <strong>expected annual damage (EAD)</strong> by overlaying hazard maps with the infrastructure and turning hazard intensity into damage with damage curves. The factors varied here are the choice of damage curve, the repair cost, the flood protection standard, the hazard intensity, climate change and the way damage is aggregated over a feature. The runs are set up with the <a class="reference external" href="https://emaworkbench.readthedocs.io">EMA Workbench</a>, and the sensitivity is measured with Sobol indices from <a class="reference external" href="https://salib.readthedocs.io">SALib</a>.</p>
+<p><strong>See also:</strong> <a class="reference external" href="https://workbench.miraca-project.eu/riskassessment/AssetRiskModelling/book/risk_assessment_belgium.html">Climate risk assessment for transport infrastructure</a> for the damage model, <a class="reference external" href="https://workbench.miraca-project.eu/background/Vulnerability/book/Vulnerability_workbench.html">Explore the Vulnerability Database</a> for the damage curves, and <a class="reference external" href="https://workbench.miraca-project.eu/usecases/UC4/book/Use%20Case%204%20Notebook.html">Use Case 4</a> for flooding and earthquakes in Greece.</p>
+<section id="setup">
+<h2>1. Setup<a class="headerlink" href="#setup" title="Link to this heading">#</a></h2>
+<p>We import the required libraries. As input, the model needs the preprocessed exposure files with assigned hazard intensities, which are provided in <code class="docutils literal notranslate"><span class="pre">book/data</span></code>. The overlay of the infrastructure with the hazard maps is demonstrated in <a class="reference external" href="https://workbench.miraca-project.eu/riskassessment/AssetRiskModelling/book/risk_assessment_belgium.html">Climate risk assessment for transport infrastructure</a>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span><span class="o">.</span><span class="n">parent</span><span class="p">))</span>   <span class="c1"># the repository root, so that `src` can be imported</span>
+<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">&quot;ignore&quot;</span><span class="p">,</span> <span class="n">message</span><span class="o">=</span><span class="s2">&quot;ipyparallel not installed&quot;</span><span class="p">)</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">src</span><span class="w"> </span><span class="kn">import</span> <span class="n">workbench</span> <span class="k">as</span> <span class="n">wb</span>
+
+<span class="o">%</span><span class="k">matplotlib</span> inline
+<span class="o">%</span><span class="k">config</span> InlineBackend.figure_formats = [&quot;retina&quot;]   # figures at twice the resolution
+
+<span class="n">cfg</span> <span class="o">=</span> <span class="n">wb</span><span class="o">.</span><span class="n">use_book_data</span><span class="p">()</span>   <span class="c1"># read the preprocessed inputs from book/data</span>
+</pre></div>
+</div>
+</div>
+</div>
+<section id="setting-the-scope">
+<h3>Setting the Scope<a class="headerlink" href="#setting-the-scope" title="Link to this heading">#</a></h3>
+<p>Everything the notebook does is set in the next cell.</p>
+<ul>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">COUNTRY</span></code></strong> and <strong><code class="docutils literal notranslate"><span class="pre">ASSETS</span></code></strong> need their exposure files in <code class="docutils literal notranslate"><span class="pre">book/data/stage1</span></code> (section 2). For another country or infrastructure type, export them from the study data with <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">src.export_book_data</span> <span class="pre">--country</span> <span class="pre">HRV</span> <span class="pre">--assets</span> <span class="pre">power</span> <span class="pre">rail</span></code>, or run the hazard overlay (<code class="docutils literal notranslate"><span class="pre">src/preprocess.py</span></code>) with the public hazard maps listed in <a class="reference external" href="https://github.com/miracaEU/Uncertainty-Modelling/blob/main/book/data/README.md"><code class="docutils literal notranslate"><span class="pre">book/data/README.md</span></code></a>.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">SCENARIOS</span></code></strong> maps each hazard to one model scenario. A scenario fixes which factors vary and over which ranges. The ones chosen here are:</p>
+<ul class="simple">
+<li><p><strong>River flood:</strong> the recorded protection standard is multiplied by 0.5-2, flood depth by 0.9-1.1, and warming ranges from today to +4 °C. FLOPROS gives almost every Greek asset a 50-year standard, and we assume the true value may be anywhere from half to double that. The multiplier is drawn so that halving and doubling are equally likely.</p></li>
+<li><p><strong>Coastal flood:</strong> the COASTPROS-EU standard is likewise multiplied by 0.5-2, and sea level rises along the CoCliCo scenarios to 2100.</p></li>
+<li><p><strong>Earthquake:</strong> ground shaking (PGA) is multiplied by 0.9-1.1.</p></li>
+<li><p><strong>Windstorm:</strong> the 50-year design standard is fixed, and gust speed is multiplied by 0.9-1.1.</p></li>
+</ul>
+<p>Other scenarios test, for example, a uniform protection standard of 5-200 years instead of the recorded one (<code class="docutils literal notranslate"><span class="pre">&quot;flood_absprot_ds&quot;</span></code>). <code class="docutils literal notranslate"><span class="pre">wb.SCENARIO_HAZARD</span></code> lists them all.</p>
+</li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">N</span></code></strong> is the base sample size of the Saltelli design. A model with k factors is run N × (k + 2) times. N = 8,192 is chosen to ensure convergence of the results: for every model, the 95% confidence interval of every ST is narrower than ±0.10 (the widest is ±0.065).</p></li>
+</ul>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">COUNTRY</span> <span class="o">=</span> <span class="s2">&quot;GRC&quot;</span>
+<span class="n">ASSETS</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;power&quot;</span><span class="p">,</span> <span class="s2">&quot;rail&quot;</span><span class="p">,</span> <span class="s2">&quot;healthcare&quot;</span><span class="p">]</span>
+<span class="n">SCENARIOS</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">&quot;river&quot;</span><span class="p">:</span> <span class="s2">&quot;flood_baseline_ds_sc0p5to2p0&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;coastal&quot;</span><span class="p">:</span> <span class="s2">&quot;coastal_baseline_ds_slr_sc0p5to2p0&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;earthquake&quot;</span><span class="p">:</span> <span class="s2">&quot;earthquake_pga0p9to1p1&quot;</span><span class="p">,</span>
+    <span class="s2">&quot;windstorm&quot;</span><span class="p">:</span> <span class="s2">&quot;windstorm&quot;</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="n">N</span> <span class="o">=</span> <span class="mi">8192</span>
+<span class="n">WORKERS</span> <span class="o">=</span> <span class="n">wb</span><span class="o">.</span><span class="n">default_workers</span><span class="p">()</span>   <span class="c1"># parallel processes</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="the-data">
+<h2>2. The Data<a class="headerlink" href="#the-data" title="Link to this heading">#</a></h2>
+<p>The infrastructure comes from the MIRACA critical infrastructure exposure database (OpenStreetMap-based):</p>
+<ul class="simple">
+<li><p><strong>power:</strong> lines, substations, plants and towers;</p></li>
+<li><p><strong>rail:</strong> track;</p></li>
+<li><p><strong>healthcare:</strong> hospitals and clinics.</p></li>
+</ul>
+<p>For every feature, the overlay with each hazard map recorded how much of it is exposed (metres of line, square metres of building, or a point) at which intensity, for every return period. The table counts the features each hazard reaches at any return period. Earthquakes and windstorms reach the whole country, while floods reach only a fraction.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">wb</span><span class="o">.</span><span class="n">available</span><span class="p">(</span><span class="n">COUNTRY</span><span class="p">)</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ASSETS</span><span class="p">]</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>features</th>
+      <th>exposed: River flood</th>
+      <th>exposed: Coastal flood</th>
+      <th>exposed: Earthquake</th>
+      <th>exposed: Windstorm</th>
+    </tr>
+    <tr>
+      <th>asset</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>power</th>
+      <td>64047</td>
+      <td>4680</td>
+      <td>358</td>
+      <td>64047</td>
+      <td>64047</td>
+    </tr>
+    <tr>
+      <th>rail</th>
+      <td>6464</td>
+      <td>1695</td>
+      <td>46</td>
+      <td>6464</td>
+      <td>6464</td>
+    </tr>
+    <tr>
+      <th>healthcare</th>
+      <td>725</td>
+      <td>22</td>
+      <td>6</td>
+      <td>725</td>
+      <td>725</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+</section>
+<section id="the-uncertainty-factors">
+<h2>3. The Uncertainty Factors<a class="headerlink" href="#the-uncertainty-factors" title="Link to this heading">#</a></h2>
+<p>Uncertainty in risk assessments stems from various sources. Some apply to all hazards in the same way, for instance the replacement cost of damaged assets. Others are hazard-specific, for instance the number of damage curves per asset type. The table below lists the uncertainty factors for the power grid as an example.</p>
+<ul class="simple">
+<li><p><strong>Damage curves:</strong> for floods, the power grid has three groups of objects with more than one curve: power plants (seven curves), substations, transformers and similar equipment (three), and lines, poles and towers (two). Each run picks one curve per group. Groups with a single curve are not a factor.</p></li>
+<li><p><strong>Hazard intensity:</strong> we apply a multiplier to the hazard map intensities, because the maps contain considerable uncertainty whose precise size is not known.</p></li>
+<li><p><strong>Climate change:</strong> windstorms may also change with a warming climate, but windstorm return-period maps for future conditions are not yet available. The windstorm model therefore has no climate factor.</p></li>
+</ul>
+<div class="cell tag_hide-input docutils container">
+<details class="admonition hide above-input">
+<summary aria-label="Toggle hidden content">
+<p class="collapsed admonition-title">Show code cell source</p>
+<p class="expanded admonition-title">Hide code cell source</p>
+</summary>
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">hazard_cols</span> <span class="o">=</span> <span class="p">[</span><span class="n">wb</span><span class="o">.</span><span class="n">HAZARD_NAMES</span><span class="p">[</span><span class="n">h</span><span class="p">]</span> <span class="k">for</span> <span class="n">h</span> <span class="ow">in</span> <span class="n">SCENARIOS</span><span class="p">]</span>
+<span class="p">(</span><span class="n">wb</span><span class="o">.</span><span class="n">factor_table</span><span class="p">(</span><span class="s2">&quot;power&quot;</span><span class="p">,</span> <span class="n">SCENARIOS</span><span class="p">,</span> <span class="n">COUNTRY</span><span class="p">)</span>
+   <span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">hide</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="s2">&quot;index&quot;</span><span class="p">)</span>
+   <span class="o">.</span><span class="n">set_properties</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="n">hazard_cols</span><span class="p">,</span> <span class="o">**</span><span class="p">{</span><span class="s2">&quot;text-align&quot;</span><span class="p">:</span> <span class="s2">&quot;center&quot;</span><span class="p">})</span>
+   <span class="o">.</span><span class="n">set_properties</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;meaning&quot;</span><span class="p">],</span> <span class="o">**</span><span class="p">{</span><span class="s2">&quot;white-space&quot;</span><span class="p">:</span> <span class="s2">&quot;normal&quot;</span><span class="p">}))</span>
+</pre></div>
+</div>
+</div>
+</details>
+<div class="cell_output docutils container">
+<div class="output text_html"><style type="text/css">
+#T_9b3ce_row0_col2, #T_9b3ce_row0_col3, #T_9b3ce_row0_col4, #T_9b3ce_row0_col5, #T_9b3ce_row1_col2, #T_9b3ce_row1_col3, #T_9b3ce_row1_col4, #T_9b3ce_row1_col5, #T_9b3ce_row2_col2, #T_9b3ce_row2_col3, #T_9b3ce_row2_col4, #T_9b3ce_row2_col5, #T_9b3ce_row3_col2, #T_9b3ce_row3_col3, #T_9b3ce_row3_col4, #T_9b3ce_row3_col5, #T_9b3ce_row4_col2, #T_9b3ce_row4_col3, #T_9b3ce_row4_col4, #T_9b3ce_row4_col5, #T_9b3ce_row5_col2, #T_9b3ce_row5_col3, #T_9b3ce_row5_col4, #T_9b3ce_row5_col5, #T_9b3ce_row6_col2, #T_9b3ce_row6_col3, #T_9b3ce_row6_col4, #T_9b3ce_row6_col5, #T_9b3ce_row7_col2, #T_9b3ce_row7_col3, #T_9b3ce_row7_col4, #T_9b3ce_row7_col5 {
+  text-align: center;
+}
+#T_9b3ce_row0_col6, #T_9b3ce_row1_col6, #T_9b3ce_row2_col6, #T_9b3ce_row3_col6, #T_9b3ce_row4_col6, #T_9b3ce_row5_col6, #T_9b3ce_row6_col6, #T_9b3ce_row7_col6 {
+  white-space: normal;
+}
+</style>
+<table id="T_9b3ce">
+  <thead>
+    <tr>
+      <th id="T_9b3ce_level0_col0" class="col_heading level0 col0" >factor</th>
+      <th id="T_9b3ce_level0_col1" class="col_heading level0 col1" >values</th>
+      <th id="T_9b3ce_level0_col2" class="col_heading level0 col2" >River flood</th>
+      <th id="T_9b3ce_level0_col3" class="col_heading level0 col3" >Coastal flood</th>
+      <th id="T_9b3ce_level0_col4" class="col_heading level0 col4" >Earthquake</th>
+      <th id="T_9b3ce_level0_col5" class="col_heading level0 col5" >Windstorm</th>
+      <th id="T_9b3ce_level0_col6" class="col_heading level0 col6" >meaning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td id="T_9b3ce_row0_col0" class="data row0 col0" >Damage curve choice</td>
+      <td id="T_9b3ce_row0_col1" class="data row0 col1" >2 to 10 curves per group</td>
+      <td id="T_9b3ce_row0_col2" class="data row0 col2" >3</td>
+      <td id="T_9b3ce_row0_col3" class="data row0 col3" >3</td>
+      <td id="T_9b3ce_row0_col4" class="data row0 col4" >5</td>
+      <td id="T_9b3ce_row0_col5" class="data row0 col5" >3</td>
+      <td id="T_9b3ce_row0_col6" class="data row0 col6" >One factor per group of objects that share a set of damage curves (e.g. towers, substations); each run picks one curve per group.</td>
+    </tr>
+    <tr>
+      <td id="T_9b3ce_row1_col0" class="data row1 col0" >Repair cost level</td>
+      <td id="T_9b3ce_row1_col1" class="data row1 col1" >-1 to 1</td>
+      <td id="T_9b3ce_row1_col2" class="data row1 col2" >1</td>
+      <td id="T_9b3ce_row1_col3" class="data row1 col3" >1</td>
+      <td id="T_9b3ce_row1_col4" class="data row1 col4" >1</td>
+      <td id="T_9b3ce_row1_col5" class="data row1 col5" >1</td>
+      <td id="T_9b3ce_row1_col6" class="data row1 col6" >Unit repair cost, from the minimum (-1) through the mean (0) to the maximum (+1) estimate.</td>
+    </tr>
+    <tr>
+      <td id="T_9b3ce_row2_col0" class="data row2 col0" >Aggregation over a feature</td>
+      <td id="T_9b3ce_row2_col1" class="data row2 col1" >per_cell, mean_depth</td>
+      <td id="T_9b3ce_row2_col2" class="data row2 col2" >1</td>
+      <td id="T_9b3ce_row2_col3" class="data row2 col3" >1</td>
+      <td id="T_9b3ce_row2_col4" class="data row2 col4" >1</td>
+      <td id="T_9b3ce_row2_col5" class="data row2 col5" >1</td>
+      <td id="T_9b3ce_row2_col6" class="data row2 col6" >per_cell applies the damage curve to each hazard-map cell and sums; mean_depth applies it once, to the mean intensity over the feature.</td>
+    </tr>
+    <tr>
+      <td id="T_9b3ce_row3_col0" class="data row3 col0" >Hazard intensity (x)</td>
+      <td id="T_9b3ce_row3_col1" class="data row3 col1" >0.9 to 1.1</td>
+      <td id="T_9b3ce_row3_col2" class="data row3 col2" >1</td>
+      <td id="T_9b3ce_row3_col3" class="data row3 col3" >1</td>
+      <td id="T_9b3ce_row3_col4" class="data row3 col4" >1</td>
+      <td id="T_9b3ce_row3_col5" class="data row3 col5" >1</td>
+      <td id="T_9b3ce_row3_col6" class="data row3 col6" >Multiplier on the hazard map: flood depth, peak ground acceleration or 3-second gust speed.</td>
+    </tr>
+    <tr>
+      <td id="T_9b3ce_row4_col0" class="data row4 col0" >Protection standard (x)</td>
+      <td id="T_9b3ce_row4_col1" class="data row4 col1" >0.5 to 2</td>
+      <td id="T_9b3ce_row4_col2" class="data row4 col2" >1</td>
+      <td id="T_9b3ce_row4_col3" class="data row4 col3" >1</td>
+      <td id="T_9b3ce_row4_col4" class="data row4 col4" ></td>
+      <td id="T_9b3ce_row4_col5" class="data row4 col5" ></td>
+      <td id="T_9b3ce_row4_col6" class="data row4 col6" >Multiplier on the recorded flood protection standard (FLOPROS for river, COASTPROS-EU for coastal floods).</td>
+    </tr>
+    <tr>
+      <td id="T_9b3ce_row5_col0" class="data row5 col0" >Global warming level</td>
+      <td id="T_9b3ce_row5_col1" class="data row5 col1" >today, +1.5 °C, +2.0 °C, +3.0 °C, +4.0 °C</td>
+      <td id="T_9b3ce_row5_col2" class="data row5 col2" >1</td>
+      <td id="T_9b3ce_row5_col3" class="data row5 col3" ></td>
+      <td id="T_9b3ce_row5_col4" class="data row5 col4" ></td>
+      <td id="T_9b3ce_row5_col5" class="data row5 col5" ></td>
+      <td id="T_9b3ce_row5_col6" class="data row5 col6" >Shifts the return periods of river floods to those expected at this level of warming.</td>
+    </tr>
+    <tr>
+      <td id="T_9b3ce_row6_col0" class="data row6 col0" >Sea-level-rise state</td>
+      <td id="T_9b3ce_row6_col1" class="data row6 col1" >10 options</td>
+      <td id="T_9b3ce_row6_col2" class="data row6 col2" ></td>
+      <td id="T_9b3ce_row6_col3" class="data row6 col3" >1</td>
+      <td id="T_9b3ce_row6_col4" class="data row6 col4" ></td>
+      <td id="T_9b3ce_row6_col5" class="data row6 col5" ></td>
+      <td id="T_9b3ce_row6_col6" class="data row6 col6" >Sea level: the CoCliCo coastal flood maps for today, and for 2030, 2050 and 2100 under SSP1-2.6, SSP2-4.5 and SSP5-8.5.</td>
+    </tr>
+    <tr>
+      <td id="T_9b3ce_row7_col0" class="data row7 col0" >All factors (k)</td>
+      <td id="T_9b3ce_row7_col1" class="data row7 col1" ></td>
+      <td id="T_9b3ce_row7_col2" class="data row7 col2" >8</td>
+      <td id="T_9b3ce_row7_col3" class="data row7 col3" >8</td>
+      <td id="T_9b3ce_row7_col4" class="data row7 col4" >8</td>
+      <td id="T_9b3ce_row7_col5" class="data row7 col5" >6</td>
+      <td id="T_9b3ce_row7_col6" class="data row7 col6" ></td>
+    </tr>
+  </tbody>
+</table>
+</div></div>
+</div>
+</section>
+<section id="running-the-experiments">
+<h2>4. Running the Experiments<a class="headerlink" href="#running-the-experiments" title="Link to this heading">#</a></h2>
+<p>For each infrastructure type and hazard, <code class="docutils literal notranslate"><span class="pre">run_many</span></code> builds the model, draws a Saltelli sample of the factors, runs the damage model for every row (in parallel), and saves the results. This gives tens of thousands of evaluations per model (49,152 to 81,920, depending on k). Each run has its own EAD, and each is a plausible combination of factor values.</p>
+<p>The Saltelli design serves two purposes. Its 2N base draws come from a Sobol sequence, which, like a Latin hypercube, spreads the samples evenly over the factor ranges; section 5 uses them for the distribution of EAD. The remaining runs swap one factor at a time between these draws, and section 6 computes the Sobol indices from them.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">runs</span> <span class="o">=</span> <span class="n">wb</span><span class="o">.</span><span class="n">run_many</span><span class="p">(</span><span class="n">COUNTRY</span><span class="p">,</span> <span class="n">ASSETS</span><span class="p">,</span> <span class="n">SCENARIOS</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="n">N</span><span class="p">,</span> <span class="n">workers</span><span class="o">=</span><span class="n">WORKERS</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>power       river      k=8, 81,920 model runs ... 27.9 min (reloaded)
+power       coastal    k=8, 81,920 model runs ... 6.2 min (reloaded)
+power       earthquake k=8, 81,920 model runs ... 17.5 min (reloaded)
+power       windstorm  k=6, 65,536 model runs ... 14.8 min (reloaded)
+rail        river      k=6, 65,536 model runs ... 2.1 min (reloaded)
+rail        coastal    k=6, 65,536 model runs ... 1.0 min (reloaded)
+rail        earthquake k=4, 49,152 model runs ... 0.9 min (reloaded)
+rail        windstorm  k=4, 49,152 model runs ... 0.9 min (reloaded)
+healthcare  river      k=6, 65,536 model runs ... 0.8 min (reloaded)
+healthcare  coastal    k=6, 65,536 model runs ... 0.9 min (reloaded)
+healthcare  earthquake k=4, 49,152 model runs ... 0.7 min (reloaded)
+healthcare  windstorm  k=4, 49,152 model runs ... 0.5 min (reloaded)
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="how-uncertain-is-the-expected-annual-damage">
+<h2>5. How Uncertain Is the Expected Annual Damage?<a class="headerlink" href="#how-uncertain-is-the-expected-annual-damage" title="Link to this heading">#</a></h2>
+<p>The figure and table below summarise the runs from section 4 as one distribution of EAD per infrastructure type and hazard. They use only the 2N independent draws, because the other runs of the Saltelli design repeat these draws with one factor changed.</p>
+<p>To focus on the most plausible outcomes, we report the range from the 5th to the 95th percentile, the interquartile range (25th to 75th percentile), the median and the mean.</p>
+<p>The axis is logarithmic, so runs without any damage are drawn at 0.0001 million EUR per year.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">wb</span><span class="o">.</span><span class="n">plot_ead_ranges</span><span class="p">(</span><span class="n">runs</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../../../_images/0827070fd2d22287939b3fc77a8f727cf4015c59f6749d0ce98fa2cf89d312f3.png" src="../../../_images/0827070fd2d22287939b3fc77a8f727cf4015c59f6749d0ce98fa2cf89d312f3.png" />
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="n">wb</span><span class="o">.</span><span class="n">summary_table</span><span class="p">(</span><span class="n">runs</span><span class="p">)</span>
+   <span class="o">.</span><span class="n">style</span><span class="o">.</span><span class="n">format</span><span class="p">({</span><span class="n">c</span><span class="p">:</span> <span class="n">wb</span><span class="o">.</span><span class="n">significant</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">&quot;p5&quot;</span><span class="p">,</span> <span class="s2">&quot;p25&quot;</span><span class="p">,</span> <span class="s2">&quot;median&quot;</span><span class="p">,</span> <span class="s2">&quot;p75&quot;</span><span class="p">,</span> <span class="s2">&quot;p95&quot;</span><span class="p">,</span> <span class="s2">&quot;mean&quot;</span><span class="p">]}</span>
+                 <span class="o">|</span> <span class="p">{</span><span class="s2">&quot;runs with no damage&quot;</span><span class="p">:</span> <span class="s2">&quot;</span><span class="si">{:.0%}</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;(p95 - p5) / mean&quot;</span><span class="p">:</span> <span class="s2">&quot;</span><span class="si">{:,.1f}</span><span class="s2">&quot;</span><span class="p">},</span> <span class="n">na_rep</span><span class="o">=</span><span class="s2">&quot;-&quot;</span><span class="p">)</span>
+   <span class="o">.</span><span class="n">set_caption</span><span class="p">(</span><span class="s2">&quot;Expected annual damage (EAD) in million EUR per year&quot;</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><style type="text/css">
+</style>
+<table id="T_7148b">
+  <caption>Expected annual damage (EAD) in million EUR per year</caption>
+  <thead>
+    <tr>
+      <th class="blank" >&nbsp;</th>
+      <th class="blank level0" >&nbsp;</th>
+      <th id="T_7148b_level0_col0" class="col_heading level0 col0" >p5</th>
+      <th id="T_7148b_level0_col1" class="col_heading level0 col1" >p25</th>
+      <th id="T_7148b_level0_col2" class="col_heading level0 col2" >median</th>
+      <th id="T_7148b_level0_col3" class="col_heading level0 col3" >p75</th>
+      <th id="T_7148b_level0_col4" class="col_heading level0 col4" >p95</th>
+      <th id="T_7148b_level0_col5" class="col_heading level0 col5" >mean</th>
+      <th id="T_7148b_level0_col6" class="col_heading level0 col6" >runs with no damage</th>
+      <th id="T_7148b_level0_col7" class="col_heading level0 col7" >(p95 - p5) / mean</th>
+    </tr>
+    <tr>
+      <th class="index_name level0" >asset</th>
+      <th class="index_name level1" >hazard</th>
+      <th class="blank col0" >&nbsp;</th>
+      <th class="blank col1" >&nbsp;</th>
+      <th class="blank col2" >&nbsp;</th>
+      <th class="blank col3" >&nbsp;</th>
+      <th class="blank col4" >&nbsp;</th>
+      <th class="blank col5" >&nbsp;</th>
+      <th class="blank col6" >&nbsp;</th>
+      <th class="blank col7" >&nbsp;</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th id="T_7148b_level0_row0" class="row_heading level0 row0" rowspan="4">power</th>
+      <th id="T_7148b_level1_row0" class="row_heading level1 row0" >River flood</th>
+      <td id="T_7148b_row0_col0" class="data row0 col0" >2.2</td>
+      <td id="T_7148b_row0_col1" class="data row0 col1" >10</td>
+      <td id="T_7148b_row0_col2" class="data row0 col2" >27</td>
+      <td id="T_7148b_row0_col3" class="data row0 col3" >86</td>
+      <td id="T_7148b_row0_col4" class="data row0 col4" >340</td>
+      <td id="T_7148b_row0_col5" class="data row0 col5" >83</td>
+      <td id="T_7148b_row0_col6" class="data row0 col6" >0%</td>
+      <td id="T_7148b_row0_col7" class="data row0 col7" >4.0</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row1" class="row_heading level1 row1" >Coastal flood</th>
+      <td id="T_7148b_row1_col0" class="data row1 col0" >0.20</td>
+      <td id="T_7148b_row1_col1" class="data row1 col1" >1.3</td>
+      <td id="T_7148b_row1_col2" class="data row1 col2" >3.5</td>
+      <td id="T_7148b_row1_col3" class="data row1 col3" >12</td>
+      <td id="T_7148b_row1_col4" class="data row1 col4" >51</td>
+      <td id="T_7148b_row1_col5" class="data row1 col5" >12</td>
+      <td id="T_7148b_row1_col6" class="data row1 col6" >0%</td>
+      <td id="T_7148b_row1_col7" class="data row1 col7" >4.2</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row2" class="row_heading level1 row2" >Earthquake</th>
+      <td id="T_7148b_row2_col0" class="data row2 col0" >190</td>
+      <td id="T_7148b_row2_col1" class="data row2 col1" >350</td>
+      <td id="T_7148b_row2_col2" class="data row2 col2" >580</td>
+      <td id="T_7148b_row2_col3" class="data row2 col3" >1,600</td>
+      <td id="T_7148b_row2_col4" class="data row2 col4" >3,100</td>
+      <td id="T_7148b_row2_col5" class="data row2 col5" >1,100</td>
+      <td id="T_7148b_row2_col6" class="data row2 col6" >0%</td>
+      <td id="T_7148b_row2_col7" class="data row2 col7" >2.8</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row3" class="row_heading level1 row3" >Windstorm</th>
+      <td id="T_7148b_row3_col0" class="data row3 col0" >0.34</td>
+      <td id="T_7148b_row3_col1" class="data row3 col1" >0.82</td>
+      <td id="T_7148b_row3_col2" class="data row3 col2" >1.7</td>
+      <td id="T_7148b_row3_col3" class="data row3 col3" >3.7</td>
+      <td id="T_7148b_row3_col4" class="data row3 col4" >9.6</td>
+      <td id="T_7148b_row3_col5" class="data row3 col5" >2.9</td>
+      <td id="T_7148b_row3_col6" class="data row3 col6" >0%</td>
+      <td id="T_7148b_row3_col7" class="data row3 col7" >3.2</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level0_row4" class="row_heading level0 row4" rowspan="4">rail</th>
+      <th id="T_7148b_level1_row4" class="row_heading level1 row4" >River flood</th>
+      <td id="T_7148b_row4_col0" class="data row4 col0" >3.1</td>
+      <td id="T_7148b_row4_col1" class="data row4 col1" >7.6</td>
+      <td id="T_7148b_row4_col2" class="data row4 col2" >17</td>
+      <td id="T_7148b_row4_col3" class="data row4 col3" >39</td>
+      <td id="T_7148b_row4_col4" class="data row4 col4" >87</td>
+      <td id="T_7148b_row4_col5" class="data row4 col5" >28</td>
+      <td id="T_7148b_row4_col6" class="data row4 col6" >0%</td>
+      <td id="T_7148b_row4_col7" class="data row4 col7" >3.0</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row5" class="row_heading level1 row5" >Coastal flood</th>
+      <td id="T_7148b_row5_col0" class="data row5 col0" >0.026</td>
+      <td id="T_7148b_row5_col1" class="data row5 col1" >0.067</td>
+      <td id="T_7148b_row5_col2" class="data row5 col2" >0.15</td>
+      <td id="T_7148b_row5_col3" class="data row5 col3" >0.35</td>
+      <td id="T_7148b_row5_col4" class="data row5 col4" >0.84</td>
+      <td id="T_7148b_row5_col5" class="data row5 col5" >0.26</td>
+      <td id="T_7148b_row5_col6" class="data row5 col6" >0%</td>
+      <td id="T_7148b_row5_col7" class="data row5 col7" >3.1</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row6" class="row_heading level1 row6" >Earthquake</th>
+      <td id="T_7148b_row6_col0" class="data row6 col0" >2.8</td>
+      <td id="T_7148b_row6_col1" class="data row6 col1" >7.0</td>
+      <td id="T_7148b_row6_col2" class="data row6 col2" >15</td>
+      <td id="T_7148b_row6_col3" class="data row6 col3" >36</td>
+      <td id="T_7148b_row6_col4" class="data row6 col4" >75</td>
+      <td id="T_7148b_row6_col5" class="data row6 col5" >25</td>
+      <td id="T_7148b_row6_col6" class="data row6 col6" >0%</td>
+      <td id="T_7148b_row6_col7" class="data row6 col7" >2.9</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row7" class="row_heading level1 row7" >Windstorm</th>
+      <td id="T_7148b_row7_col0" class="data row7 col0" ><0.001</td>
+      <td id="T_7148b_row7_col1" class="data row7 col1" >0.0064</td>
+      <td id="T_7148b_row7_col2" class="data row7 col2" >0.10</td>
+      <td id="T_7148b_row7_col3" class="data row7 col3" >1.3</td>
+      <td id="T_7148b_row7_col4" class="data row7 col4" >11</td>
+      <td id="T_7148b_row7_col5" class="data row7 col5" >1.9</td>
+      <td id="T_7148b_row7_col6" class="data row7 col6" >0%</td>
+      <td id="T_7148b_row7_col7" class="data row7 col7" >5.9</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level0_row8" class="row_heading level0 row8" rowspan="4">healthcare</th>
+      <th id="T_7148b_level1_row8" class="row_heading level1 row8" >River flood</th>
+      <td id="T_7148b_row8_col0" class="data row8 col0" >0.13</td>
+      <td id="T_7148b_row8_col1" class="data row8 col1" >0.23</td>
+      <td id="T_7148b_row8_col2" class="data row8 col2" >0.35</td>
+      <td id="T_7148b_row8_col3" class="data row8 col3" >0.53</td>
+      <td id="T_7148b_row8_col4" class="data row8 col4" >0.95</td>
+      <td id="T_7148b_row8_col5" class="data row8 col5" >0.42</td>
+      <td id="T_7148b_row8_col6" class="data row8 col6" >0%</td>
+      <td id="T_7148b_row8_col7" class="data row8 col7" >2.0</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row9" class="row_heading level1 row9" >Coastal flood</th>
+      <td id="T_7148b_row9_col0" class="data row9 col0" >0.030</td>
+      <td id="T_7148b_row9_col1" class="data row9 col1" >0.054</td>
+      <td id="T_7148b_row9_col2" class="data row9 col2" >0.082</td>
+      <td id="T_7148b_row9_col3" class="data row9 col3" >0.13</td>
+      <td id="T_7148b_row9_col4" class="data row9 col4" >0.23</td>
+      <td id="T_7148b_row9_col5" class="data row9 col5" >0.10</td>
+      <td id="T_7148b_row9_col6" class="data row9 col6" >0%</td>
+      <td id="T_7148b_row9_col7" class="data row9 col7" >2.0</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row10" class="row_heading level1 row10" >Earthquake</th>
+      <td id="T_7148b_row10_col0" class="data row10 col0" >6.9</td>
+      <td id="T_7148b_row10_col1" class="data row10 col1" >12</td>
+      <td id="T_7148b_row10_col2" class="data row10 col2" >18</td>
+      <td id="T_7148b_row10_col3" class="data row10 col3" >27</td>
+      <td id="T_7148b_row10_col4" class="data row10 col4" >49</td>
+      <td id="T_7148b_row10_col5" class="data row10 col5" >21</td>
+      <td id="T_7148b_row10_col6" class="data row10 col6" >0%</td>
+      <td id="T_7148b_row10_col7" class="data row10 col7" >2.0</td>
+    </tr>
+    <tr>
+      <th id="T_7148b_level1_row11" class="row_heading level1 row11" >Windstorm</th>
+      <td id="T_7148b_row11_col0" class="data row11 col0" >0</td>
+      <td id="T_7148b_row11_col1" class="data row11 col1" >0</td>
+      <td id="T_7148b_row11_col2" class="data row11 col2" ><0.001</td>
+      <td id="T_7148b_row11_col3" class="data row11 col3" >0.0091</td>
+      <td id="T_7148b_row11_col4" class="data row11 col4" >0.35</td>
+      <td id="T_7148b_row11_col5" class="data row11 col5" >0.057</td>
+      <td id="T_7148b_row11_col6" class="data row11 col6" >41%</td>
+      <td id="T_7148b_row11_col7" class="data row11 col7" >6.2</td>
+    </tr>
+  </tbody>
+</table>
+</div></div>
+</div>
+<p><strong>What the Distributions Show</strong></p>
+<ul class="simple">
+<li><p><strong>The uncertainty is very wide.</strong> The highest plausible damage is often tens to hundreds of times the lowest. River floods, for example, cause between about 2 and 340 million EUR per year of damage to the power grid, depending on the assumptions.</p></li>
+<li><p><strong>How wide depends on the asset and the hazard.</strong> The spread is largest where the damage curves disagree most. The seven flood damage curves for power plants differ so strongly that they alone stretch the range of flood damage to the power grid over two orders of magnitude. Hospitals, whose curves agree more closely, show the narrowest ranges. Windstorms stand out because their damage can be anything from zero to substantial: in two of five runs hospitals suffer no windstorm damage at all, and for rail a single curve that starts damaging at much lower gust speeds than the others drives the upper end. The absolute losses also differ widely, from well under 1 million EUR per year for flooding of hospitals to hundreds of millions for earthquake damage to the power grid.</p></li>
+<li><p><strong>The distributions are right-skewed:</strong> the mean lies above the median in all cases, often well above it. A single best estimate, for instance using the most likely set of parameters, may therefore conceal that actual losses can be much more severe.</p></li>
+</ul>
+</section>
+<section id="what-drives-the-uncertainty">
+<h2>6. What Drives the Uncertainty?<a class="headerlink" href="#what-drives-the-uncertainty" title="Link to this heading">#</a></h2>
+<p>Section 5 showed how wide the uncertainty is. The next question is where this spread comes from, and therefore how it could best be narrowed in future assessments, for example by collecting new data on the factors that matter most. The Sobol indices split the variance of EAD among the factors.</p>
+<ul class="simple">
+<li><p><strong>The first-order index S1</strong> is the share of the variance a factor causes on its own. It is also how much the variance would shrink, on average, if this one factor were known exactly: an S1 of 0.34 means that knowing the factor would remove 34% of the variance.</p></li>
+<li><p><strong>The total-effect index ST</strong> is S1 plus every interaction the factor takes part in, so it is the share of the variance the factor is involved in at all. Learning the factor alone removes only its S1. The interaction part disappears only once the other factors in the interaction are known as well. A factor with an ST near 0 can be fixed at any value without changing the result.</p></li>
+</ul>
+<p>The S1 of all factors add up to at most 1; the remainder comes from interactions. The ST can add up to more than 1, because an interaction between two factors is counted in the ST of both.</p>
+<p>The heatmap shows the total-effect index ST per hazard for each infrastructure type. Factors with the same role share a row: hazard intensity is flood depth, ground shaking or gust speed, and climate change is warming for river floods and sea-level rise for coastal floods. The damage curve row shows the most influential curve group.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">wb</span><span class="o">.</span><span class="n">plot_sobol_heatmap</span><span class="p">(</span><span class="n">runs</span><span class="p">,</span> <span class="s2">&quot;ST&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<a class="reference internal image-reference" href="../../../_images/146fe506b8cbf55349e98aaa95ccd952db8936516c1bd5cecdab60441759e685.png"><img alt="../../../_images/146fe506b8cbf55349e98aaa95ccd952db8936516c1bd5cecdab60441759e685.png" src="../../../_images/146fe506b8cbf55349e98aaa95ccd952db8936516c1bd5cecdab60441759e685.png" style="width: 789px; height: 479px;" />
+</a>
+</div>
+</div>
+<p><strong>What the Sobol Indices Show</strong></p>
+<ul class="simple">
+<li><p><strong>The repair cost level and the choice of damage curve explain most of the uncertainty almost everywhere.</strong> Cost leads for flood and earthquake damage to rail and for earthquake damage to the power grid, where it is involved in 70-90% of the variance (ST 0.7-0.9). The curve choice leads for flood damage to the power grid (the power-plant curves, ST about 0.7), for earthquake damage to hospitals, and for windstorm damage to rail and hospitals.</p></li>
+<li><p><strong>The flood protection standard matters, most of all for hospitals.</strong> Halving or doubling the recorded standard is the largest factor for flood damage to hospitals (ST 0.45-0.48, ahead of cost at 0.35-0.38), and reaches 0.2-0.3 for rail and 0.17-0.18 for power. Where the damage curves disagree less, the protection standard decides more of the result.</p></li>
+<li><p><strong>Climate change comes next.</strong> Sea-level rise reaches ST 0.21 for rail and 0.11 for hospitals on the coast. Warming stays below 0.1 for river floods.</p></li>
+<li><p><strong>The assumed hazard map uncertainties matter only for windstorms.</strong> Flood depth and ground shaking have ST of 0.02 or less. Gust speed is the exception (ST about 0.3): gusts in Greece are close to where the windstorm curves start to rise, so a 10% change in gust speed moves the damage a lot.</p></li>
+<li><p><strong>The aggregation method hardly matters.</strong> Its ST is close to 0 everywhere, so either aggregation method can be used without significantly changing the results.</p></li>
+<li><p><strong>Some factors act alone, others only together.</strong> For earthquake damage to the power grid, the repair cost acts almost on its own: knowing it would remove 79% of the variance (S1 0.79), close to the 87% it is involved in (ST 0.87). For river flood damage to the power grid, knowing the power-plant curve would remove only 34% of the variance (S1 0.34), although it is involved in 71% (ST 0.71); for cost, the figures are 20% and 52%. About half of their influence comes from their interaction, because cost scales whatever damage a curve produces. Counted in both factors’ ST, this interaction is why the ST for river flood damage to the power grid add up to about 1.5. To narrow this flood risk, both the plant curves and the repair cost would need better data.</p></li>
+</ul>
+</section>
+<section id="additional-sources-of-uncertainty">
+<h2>7. Additional Sources of Uncertainty<a class="headerlink" href="#additional-sources-of-uncertainty" title="Link to this heading">#</a></h2>
+<p>While the uncertainty assessment aims to be comprehensive, there are several additional sources of uncertainty that cannot be directly incorporated into the model, so the true uncertainty is wider than shown here.</p>
+<ul class="simple">
+<li><p><strong>Exposure:</strong> the OpenStreetMap-based inventory is taken as complete and correct, while some infrastructure types, such as telecommunications, may not be fully mapped there.</p></li>
+<li><p><strong>Hazard models:</strong> each hazard uses a single set of maps, perturbed only by a multiplier. Other flood, earthquake or windstorm models, and the uncertainty in how often an event of a given size occurs, are not included.</p></li>
+<li><p><strong>Flood protection:</strong> protection is a return-period threshold below which no damage occurs. Defence failures, such as dike breaches during smaller floods, are not modelled.</p></li>
+<li><p><strong>Vulnerability:</strong> the damage curves are drawn from a fixed set of published curves. The true behaviour of an asset may lie outside that set, and its age, condition and design are not taken into account.</p></li>
+<li><p><strong>Climate and exposure change:</strong> climate change is included only for floods, and the infrastructure itself is kept as it is today.</p></li>
+<li><p><strong>Interactions between hazards and systems:</strong> each hazard is assessed on its own, without compound events. Only direct physical damage is counted, not service disruption or failures cascading through connected infrastructure.</p></li>
+</ul>
+</section>
+<section id="references">
+<h2>References<a class="headerlink" href="#references" title="Link to this heading">#</a></h2>
+<p><strong>Method</strong></p>
+<ul class="simple">
+<li><p>Herman, J. and Usher, W. (2017). SALib: an open-source Python library for sensitivity analysis. <em>Journal of Open Source Software</em>, 2(9).</p></li>
+<li><p>Kwakkel, J. H. (2017). The Exploratory Modeling Workbench: an open source toolkit for exploratory modeling, scenario discovery, and (multi-objective) robust decision making. <em>Environmental Modelling &amp; Software</em>, 96, 239-250.</p></li>
+<li><p>Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M. and Tarantola, S. (2010). Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index. <em>Computer Physics Communications</em>, 181, 259-270.</p></li>
+<li><p>Sarrazin, F., Pianosi, F. and Wagener, T. (2016). Global sensitivity analysis of environmental models: convergence and validation. <em>Environmental Modelling &amp; Software</em>, 79, 135-152.</p></li>
+</ul>
+<p><strong>Data</strong></p>
+<p>The hazard, protection, exposure and vulnerability sources are listed, with their licences, in <a class="reference external" href="https://github.com/miracaEU/Uncertainty-Modelling/blob/main/book/data/README.md"><code class="docutils literal notranslate"><span class="pre">book/data/README.md</span></code></a>.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./background/Uncertainty-Modelling/book"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../../AdaptationModelling/book/04_results_summary.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Summary</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#setup">1. Setup</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#setting-the-scope">Setting the Scope</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-data">2. The Data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#the-uncertainty-factors">3. The Uncertainty Factors</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#running-the-experiments">4. Running the Experiments</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-uncertain-is-the-expected-annual-damage">5. How Uncertain Is the Expected Annual Damage?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-drives-the-uncertainty">6. What Drives the Uncertainty?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#additional-sources-of-uncertainty">7. Additional Sources of Uncertainty</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By MIRACA
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

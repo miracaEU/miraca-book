@@ -1,13 +1,13 @@
 
-
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="" >
+<html lang="en" data-content_root="../../../" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>Use Case 1 - Adaptation to Flood and Windstorm on the Trans-European Transport Network (TEN-T) &#8212; MIRACA Technical Workbench</title>
   
   
@@ -16,56 +16,60 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
-  
-  <link href="../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
   
+  <!-- So that users can add custom icons -->
+  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
 
-    <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
-    <script src="../../../_static/jquery.js"></script>
-    <script src="../../../_static/underscore.js"></script>
-    <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="../../../_static/doctools.js"></script>
-    <script src="../../../_static/clipboard.min.js"></script>
-    <script src="../../../_static/copybutton.js"></script>
-    <script src="../../../_static/scripts/sphinx-book-theme.js"></script>
+    <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../../_static/togglebutton.js"></script>
+    <script src="../../../_static/togglebutton.js?v=4a39c7ea"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../../_static/design-tabs.js"></script>
+    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script async="async" src="../../../_static/sphinx-thebe.js"></script>
+    <script async="async" src="../../../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'usecases/UC1/book/TENT_corridors_disruption_analysis';</script>
-    <link rel="shortcut icon" href="../../../_static/favicon.ico"/>
+    <link rel="icon" href="../../../_static/favicon.ico"/>
     <link rel="author" title="About these documents" href="../../../about.html" />
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
-    <link rel="next" title="Use Case 2 - Wildfires in Catalonia, Spain" href="../../UC2/book/Use_Case_2.html" />
+    <link rel="next" title="Use Case 2 - Wildfire Risk Assessment in Catalonia" href="../../UC2/book/Use_Case_2_Risk.html" />
     <link rel="prev" title="Introduction to the Use Cases" href="../../introduction.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
   </head>
   
   
@@ -81,19 +85,8 @@
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
 
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
-  
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
-  
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../../../search.html"
       method="get">
@@ -101,7 +94,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -109,8 +101,8 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
@@ -126,7 +118,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -156,21 +149,17 @@
     
     
     <img src="../../../_static/logo.png" class="logo__image only-light" alt="MIRACA Technical Workbench - Home"/>
-    <script>document.write(`<img src="../../../_static/logo.png" class="logo__image only-dark" alt="MIRACA Technical Workbench - Home"/>`);</script>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt="MIRACA Technical Workbench - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -200,24 +189,22 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../../introduction.html">Introduction</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Use Case 1 - Flooding and Windstorms in the TEN-T corridor</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../UC2/book/Use_Case_2.html">Use Case 2 - Wildfires in Catalonia</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../UC2/book/Use_Case_2_Risk.html">Use Case 2 - Wildfires in Catalonia</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../UC3/book/Use_Case_3.html">Use Case 3 - Flooding in Zuid-Holland</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../UC4/book/Use%20Case%204%20Notebook.html">Use Case 4 - Flooding &amp; Earthquakes in Greece</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../UC5/book/Use_Case_5_v1.html">Use Case 5 - Flooding &amp; Landslides in Slovenia</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Technical Background</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Exposure_Miraca/book/intro.html">Exposure database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../../background/Exposure_Miraca/book/Exposure_Miraca.html">Exploring the Critical Infrastructure Exposure Database</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Exposure_Miraca/book/intro.html">Exposure Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="simple">
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Vulnerability/book/intro.html">Vulnerability Database</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Vulnerability/book/Vulnerability_workbench.html">Explore the Vulnerability Database</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../../background/RoadFlowModelling/book/miraca_roads.html">Network Modelling</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../background/CBAmodelling/book/miraca_cba.html">Cost-Benefit Analysis</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/intro.html">Transport and Flow Allocation Model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/Air_Flow_Assignment.html">Air Flow Visualisation by Country</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/IWW_Flow_Assignment.html">Inland Waterways Flow Visualisation by Country</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/Maritime_Flow_Assignment.html">Maritime Flow Visualisation by Country</a></li>
@@ -225,13 +212,14 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../background/Transport-Flows-Allocation/book/Road_Flow_Assignment.html">Road Flow Visualisation by Country</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/AdaptationModelling/book/introduction.html">Adaptation strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../background/AdaptationModelling/book/introduction.html">Adaptation Strategies for Critical Infrastructure</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/AdaptationModelling/book/01_direct_damages_baseline.html">Direct Damages</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/AdaptationModelling/book/02_indirect_damages_baseline.html">Indirect Losses</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/AdaptationModelling/book/03_batch_process_adaptations.html">Cost of Adaptation Strategies</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../background/AdaptationModelling/book/04_results_summary.html">Avoided Damages and Adaptation Costs</a></li>
 </ul>
 </details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../background/Uncertainty-Modelling/book/Notebook%20Uncertainty%20Modelling.html">Uncertainty Modelling</a></li>
 </ul>
 
     </div>
@@ -240,9 +228,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -386,24 +379,16 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
+</button>
 <button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
@@ -450,8 +435,8 @@ document.write(`
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <div class="tex2jax_ignore mathjax_ignore section" id="use-case-1-adaptation-to-flood-and-windstorm-on-the-trans-european-transport-network-ten-t">
-<h1>Use Case 1 - Adaptation to Flood and Windstorm on the Trans-European Transport Network (TEN-T)<a class="headerlink" href="#use-case-1-adaptation-to-flood-and-windstorm-on-the-trans-european-transport-network-ten-t" title="Permalink to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="use-case-1-adaptation-to-flood-and-windstorm-on-the-trans-european-transport-network-ten-t">
+<h1>Use Case 1 - Adaptation to Flood and Windstorm on the Trans-European Transport Network (TEN-T)<a class="headerlink" href="#use-case-1-adaptation-to-flood-and-windstorm-on-the-trans-european-transport-network-ten-t" title="Link to this heading">#</a></h1>
 <p>This analysis examines the risk and expected damages of TEN-T corridor infrastructure to climate hazards, with specific focus on:</p>
 <ol class="arabic simple">
 <li><p><strong>Spatial distribution of exposed assets</strong>: Mapping the location and extent of TEN-T infrastructure across different transport modes.</p></li>
@@ -459,8 +444,8 @@ document.write(`
 <li><p><strong>Hazard exposure quantification</strong>: Assessing infrastructure exposure to flooding and wind storm events across different return periods.</p></li>
 <li><p><strong>Economic impact evaluation</strong>: Quantifying direct damages and expected annual damage (EAD) under current and future climate scenarios.</p></li>
 </ol>
-<div class="section" id="setup-and-configuration">
-<h2>1. Setup and Configuration<a class="headerlink" href="#setup-and-configuration" title="Permalink to this heading">#</a></h2>
+<section id="setup-and-configuration">
+<h2>1. Setup and Configuration<a class="headerlink" href="#setup-and-configuration" title="Link to this heading">#</a></h2>
 <p>The TEN-T (Trans-European Transport Network) connects major European cities and ports through dedicated freight and passenger corridors.</p>
 <p>This section imports required libraries and loads foundational data:</p>
 <ul class="simple">
@@ -569,9 +554,9 @@ Loaded 51 European countries
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="load-infrastructure-data">
-<h2>2. Load Infrastructure Data<a class="headerlink" href="#load-infrastructure-data" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="load-infrastructure-data">
+<h2>2. Load Infrastructure Data<a class="headerlink" href="#load-infrastructure-data" title="Link to this heading">#</a></h2>
 <p>Loads geospatial infrastructure datasets from parquet files, including:</p>
 <ul class="simple">
 <li><p><strong>Ports</strong>: Maritime terminals with cargo and passenger statistics.</p></li>
@@ -607,9 +592,9 @@ Loaded 51 European countries
 </div>
 </div>
 </div>
-</div>
-<div class="section" id="visualise-all-assets-by-corridor">
-<h2>3. Visualise All Assets by Corridor<a class="headerlink" href="#visualise-all-assets-by-corridor" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="visualise-all-assets-by-corridor">
+<h2>3. Visualise All Assets by Corridor<a class="headerlink" href="#visualise-all-assets-by-corridor" title="Link to this heading">#</a></h2>
 <p>This overview reveals the geographic extent of each corridor and identifies key multimodal hubs where different transport modes intersect.</p>
 <p>Comprehensive map showing the spatial distribution of all TEN-T infrastructure coloured by corridor:</p>
 <ul class="simple">
@@ -702,9 +687,9 @@ Loaded 51 European countries
 <img alt="../../../_images/9edb296d30e0cb683b1f7feec5f982a2a1dea5a2ee30b667c919646427088b18.png" src="../../../_images/9edb296d30e0cb683b1f7feec5f982a2a1dea5a2ee30b667c919646427088b18.png" />
 </div>
 </div>
-</div>
-<div class="section" id="freight-flows-visualisation">
-<h2>4. Freight Flows Visualisation<a class="headerlink" href="#freight-flows-visualisation" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="freight-flows-visualisation">
+<h2>4. Freight Flows Visualisation<a class="headerlink" href="#freight-flows-visualisation" title="Link to this heading">#</a></h2>
 <p>This visualisation identifies critical freight arteries and bottlenecks. Major corridors like Rhine-Danube show high volumes due to their central European location and connection to key industrial regions.</p>
 <p>Maps showing annual freight volumes across TEN-T corridors, measured in megatonnes (MT/year):</p>
 <ul class="simple">
@@ -810,9 +795,9 @@ Loaded 51 European countries
 <img alt="../../../_images/a5004bdb6f91c8fd0432fe0a5a657eb18cab10a7f18c17c8e9fc57cf7a5b30e8.png" src="../../../_images/a5004bdb6f91c8fd0432fe0a5a657eb18cab10a7f18c17c8e9fc57cf7a5b30e8.png" />
 </div>
 </div>
-</div>
-<div class="section" id="passenger-flows-visualisation">
-<h2>5. Passenger Flows Visualisation<a class="headerlink" href="#passenger-flows-visualisation" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="passenger-flows-visualisation">
+<h2>5. Passenger Flows Visualisation<a class="headerlink" href="#passenger-flows-visualisation" title="Link to this heading">#</a></h2>
 <p>Passenger flows concentrate around major metropolitan areas and tourist destinations. Disruptions to these high-volume routes have significant socioeconomic impacts.</p>
 <p>Maps showing annual passenger volumes across TEN-T corridors, measured in millions of trips per year:</p>
 <ul class="simple">
@@ -900,9 +885,9 @@ Loaded 51 European countries
 <img alt="../../../_images/5ddc925cd292a6984a1ace110788d8a395333e5ee0d59d03ac805879c599ba04.png" src="../../../_images/5ddc925cd292a6984a1ace110788d8a395333e5ee0d59d03ac805879c599ba04.png" />
 </div>
 </div>
-</div>
-<div class="section" id="hazard-exposure-quantification">
-<h2>6. Hazard Exposure Quantification<a class="headerlink" href="#hazard-exposure-quantification" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="hazard-exposure-quantification">
+<h2>6. Hazard Exposure Quantification<a class="headerlink" href="#hazard-exposure-quantification" title="Link to this heading">#</a></h2>
 <p>Visualisation of climate hazard intensities across Europe using raster data:</p>
 <p>These maps reveal which geographic areas face the highest hazard intensities. Overlaying infrastructure on these maps (next sections) identifies exposed assets and quantifies climate risks.</p>
 <ul class="simple">
@@ -1018,9 +1003,9 @@ Processing wind raster...
 <img alt="../../../_images/ef409ab4a94acce3a4f818a72d1b773b1518502c0d23200e764269a7d7736d8a.png" src="../../../_images/ef409ab4a94acce3a4f818a72d1b773b1518502c0d23200e764269a7d7736d8a.png" />
 </div>
 </div>
-</div>
-<div class="section" id="railway-flood-risk-analysis">
-<h2>7. Railway Flood Risk Analysis<a class="headerlink" href="#railway-flood-risk-analysis" title="Permalink to this heading">#</a></h2>
+</section>
+<section id="railway-flood-risk-analysis">
+<h2>7. Railway Flood Risk Analysis<a class="headerlink" href="#railway-flood-risk-analysis" title="Link to this heading">#</a></h2>
 <p>This section analyses the direct economic impacts of river flooding on railway infrastructure. We examine:</p>
 <ol class="arabic simple">
 <li><p><strong>Exposure metrics</strong>: Length of railway infrastructure exposed to flooding at different return periods.</p></li>
@@ -1080,8 +1065,8 @@ Total EAD: €447.02 million
 </div>
 </div>
 </div>
-<div class="section" id="current-conditions">
-<h3>Current Conditions<a class="headerlink" href="#current-conditions" title="Permalink to this heading">#</a></h3>
+<section id="current-conditions">
+<h3>Current Conditions<a class="headerlink" href="#current-conditions" title="Link to this heading">#</a></h3>
 <p>Visualization of railway flood risk under current climate conditions:</p>
 <ul class="simple">
 <li><p><strong>Direct Damage</strong>: Monetary cost of repairs/replacement in euros for 100-year return period events.</p></li>
@@ -1182,9 +1167,9 @@ Total EAD: €447.02 million
 <img alt="../../../_images/118e56a020ef602b4d4f290f3b458b4cd23a339cf68d33b6f890b7564912edbc.png" src="../../../_images/118e56a020ef602b4d4f290f3b458b4cd23a339cf68d33b6f890b7564912edbc.png" />
 </div>
 </div>
-</div>
-<div class="section" id="climate-change-scenarios-interpolated-damages">
-<h3>Climate Change Scenarios - Interpolated Damages<a class="headerlink" href="#climate-change-scenarios-interpolated-damages" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="climate-change-scenarios-interpolated-damages">
+<h3>Climate Change Scenarios - Interpolated Damages<a class="headerlink" href="#climate-change-scenarios-interpolated-damages" title="Link to this heading">#</a></h3>
 <p>This shows how the same infrastructure faces higher damages as climate change increases flood frequency.</p>
 <p>Under climate change, the frequency of extreme flooding increases. A flood that currently occurs once every 100 years may become more frequent - occurring every 50, 30, or even 20 years under warmer scenarios.</p>
 <p>This section interpolates damages by:</p>
@@ -1283,9 +1268,9 @@ Damage interpolation completed
 <img alt="../../../_images/f40df696ed79aba44890738a2ef100f2aa2904242c468458a034e0f8b6f3cb2a.png" src="../../../_images/f40df696ed79aba44890738a2ef100f2aa2904242c468458a034e0f8b6f3cb2a.png" />
 </div>
 </div>
-</div>
-<div class="section" id="climate-change-scenarios-expected-annual-damage-ead">
-<h3>Climate Change Scenarios - Expected Annual Damage (EAD)<a class="headerlink" href="#climate-change-scenarios-expected-annual-damage-ead" title="Permalink to this heading">#</a></h3>
+</section>
+<section id="climate-change-scenarios-expected-annual-damage-ead">
+<h3>Climate Change Scenarios - Expected Annual Damage (EAD)<a class="headerlink" href="#climate-change-scenarios-expected-annual-damage-ead" title="Link to this heading">#</a></h3>
 <p>EAD is crucial for long-term infrastructure planning and climate adaptation investment decisions. It translates probabilistic risk into actionable financial metrics.</p>
 <p>EAD (Expected Annual Damage) integrates damages across all return periods to estimate average annual costs:</p>
 <ul class="simple">
@@ -1363,9 +1348,9 @@ Damage interpolation completed
 <img alt="../../../_images/0ca5d1abf8c5a285bfc8f98447c4839a759c8a131134259676a25fa2aa34aed3.png" src="../../../_images/0ca5d1abf8c5a285bfc8f98447c4839a759c8a131134259676a25fa2aa34aed3.png" />
 </div>
 </div>
-</div>
-</div>
-</div>
+</section>
+</section>
+</section>
 
     <script type="text/x-thebe-config">
     {
@@ -1407,11 +1392,11 @@ Damage interpolation completed
       </div>
     </a>
     <a class="right-next"
-       href="../../UC2/book/Use_Case_2.html"
+       href="../../UC2/book/Use_Case_2_Risk.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Use Case 2 - Wildfires in Catalonia, Spain</p>
+        <p class="prev-next-title">Use Case 2 - Wildfire Risk Assessment in Catalonia</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -1422,7 +1407,8 @@ Damage interpolation completed
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
   <div class="sidebar-secondary-item">
@@ -1491,8 +1477,8 @@ By MIRACA
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
 
   <footer class="bd-footer">
   </footer>
