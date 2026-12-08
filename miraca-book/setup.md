@@ -5,9 +5,9 @@ The MIRACA Book is published as a GitHub repository, where the methodology and a
 Users can choose to review the pre-computed results via the web interface, or configure a local environment to execute and modify the code locally.
 
 
-## Static Viewing (No Setup Required)
+## Static Viewing (No setup required)
 
-One way of exploring the content of the repository is through this website, where all Jupiter Notebooks are pre-executed and published along with their outputs, that is, all results and visualisations of the code. You can navigate through the various Use Cases and Technical Background sections utilising the left-hand index.
+One way of exploring the content of the repository is through this website, where all Jupiter Notebooks are pre-executed and published along with their outputs, that is, all results and visualisations of the code. You can navigate through the various Use Cases and Technical Background sections using the left-hand index.
 
 
 

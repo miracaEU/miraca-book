@@ -1,4 +1,4 @@
-# The Miraca Approach
+# The MIRACA Approach
 
 The MIRACA approach consists of the development of a layered decision-support tool that enhances resilience through adaptation at different levels. The flowchart below describes in detail what the building blocks of the methodology are.
 
