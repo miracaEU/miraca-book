@@ -451,11 +451,11 @@
 <p>This notebook presents an example to demonstarte the systemic economic effects of a transportation corridor (road) failure in Belgium. We will follow the steps outlined below:</p>
 <ol class="arabic simple">
 <li><p><strong>Data preparation:</strong><br />
-We will first download and create a network graph of the road network of Belgium. Next, we idealise the network into 11 nodes (corresponding to 11 NUTS-2 regions of Belgium) and 20 corridors b/w them.</p></li>
-<li><p><strong>Baseline distance b/w the regions:</strong><br />
+We will first download and create a network graph of the road network of Belgium. Next, we idealise the network into 11 nodes (corresponding to 11 NUTS-2 regions of Belgium) and 20 corridors between them.</p></li>
+<li><p><strong>Baseline distance between the regions:</strong><br />
 We estimate the distances between the nodes using shortest-path under a no disruption scenario.</p></li>
-<li><p><strong>Distance b/w the regions under disruption:</strong><br />
-For this example, we assume the road between Limburg (BE-22) and Liege (BE-33) is disrupted. Now we estimate the additional distances travelled b/w regions because of the disrupted corridor.</p></li>
+<li><p><strong>Distance between the regions under disruption:</strong><br />
+For this example, we assume the road between Limburg (BE-22) and Liege (BE-33) is disrupted. Now we estimate the additional distances travelled between regions because of the disrupted corridor.</p></li>
 <li><p><strong>Input-Output Table aggregation:</strong><br />
 Next, we read the input-output table for Belgium and aggregate land-transportation sector into a value-added category. Also, we perform a basic input-output check.</p></li>
 <li><p><strong>System-level economic effects:</strong><br />
@@ -924,7 +924,7 @@ Edges: 755191
 <h2>5. Baseline distance between the regions<a class="headerlink" href="#baseline-distance-between-the-regions" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># An empty DataFrame of size regions x regions to store the distance b/w them</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># An empty DataFrame of size regions x regions to store the distance between them</span>
 <span class="n">distance_base</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">nuts_ids</span><span class="p">,</span> <span class="n">columns</span> <span class="o">=</span> <span class="n">nuts_ids</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -967,7 +967,7 @@ Edges: 755191
     <span class="n">square</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
     <span class="n">cbar_kws</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;label&quot;</span><span class="p">:</span> <span class="s2">&quot;Distance (km)&quot;</span><span class="p">,</span> <span class="s2">&quot;orientation&quot;</span><span class="p">:</span> <span class="s2">&quot;horizontal&quot;</span><span class="p">,</span><span class="s2">&quot;pad&quot;</span><span class="p">:</span> <span class="mf">0.2</span><span class="p">,</span><span class="s2">&quot;fraction&quot;</span><span class="p">:</span> <span class="mf">0.04</span><span class="p">})</span>
 
-<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">&quot;Baseline distance b/w Belgium NUTS-2 regions&quot;</span><span class="p">,</span> <span class="n">fontsize</span> <span class="o">=</span> <span class="mi">10</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">&quot;Baseline distance between Belgium NUTS-2 regions&quot;</span><span class="p">,</span> <span class="n">fontsize</span> <span class="o">=</span> <span class="mi">10</span><span class="p">)</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -995,7 +995,7 @@ Edges: 755191
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">edge_removed_graph</span><span class="p">(</span><span class="n">G_fn</span><span class="p">,</span> <span class="n">province1</span><span class="p">,</span> <span class="n">province2</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Function to create a new network graph by removing the edge b/w two NUTS-2 regions</span>
+<span class="sd">    Function to create a new network graph by removing the edge between two NUTS-2 regions</span>
 <span class="sd">    ----------</span>
 <span class="sd">    G_fn : network-x graph with all roads</span>
 <span class="sd">    province1: The NUTS-2 IDs representing the start node of the failed corridor</span>
@@ -1003,7 +1003,7 @@ Edges: 755191
 <span class="sd">    </span>
 <span class="sd">    Returns</span>
 <span class="sd">    -------</span>
-<span class="sd">    an updated network graph with the edge b/w the nodes of interest removed</span>
+<span class="sd">    an updated network graph with the edge between the nodes of interest removed</span>
 <span class="sd">    &quot;&quot;&quot;</span>
 
     <span class="n">G_new</span> <span class="o">=</span> <span class="n">G_fn</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
@@ -1060,10 +1060,10 @@ Edges: 755191
 <img alt="../../../_images/02788cdee904216710f4623962bab191515ca5e2681b5bcca7fb384bc9eba4bb.png" src="../../../_images/02788cdee904216710f4623962bab191515ca5e2681b5bcca7fb384bc9eba4bb.png" />
 </div>
 </div>
-<p>Since a corridor is removed, the shortest distance b/w some of the regions might increase. Next, we estimate the increased distances b/w the regions.</p>
+<p>Since a corridor is removed, the shortest distance between some of the regions might increase. Next, we estimate the increased distances between the regions.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># An empty DataFrame to hold the distance b/w regions after disruption</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># An empty DataFrame to hold the distance between regions after disruption</span>
 <span class="n">distance_disrupt</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">nuts_ids</span><span class="p">,</span> <span class="n">columns</span> <span class="o">=</span> <span class="n">nuts_ids</span><span class="p">)</span>
 
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">nuts_be_point</span><span class="p">)):</span>
